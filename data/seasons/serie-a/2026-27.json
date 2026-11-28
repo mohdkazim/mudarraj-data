@@ -5804,13 +5804,47 @@
    "away": "it-genoa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/inter-genoa-4-0-lautaro-e-thuram-lanciano-i-nerazzurri/"
+   ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Lautaro Martinez",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Petar Sucic",
+     "type": "penalty"
+    },
+    {
+     "minute": 54,
+     "side": "home",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T22:41:59.028Z"
   },
   {
    "id": "serie-a-2026-27-regular-r13-it-udinese-it-fiorentina",

@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T20:37:42.389Z",
+ "generatedAt": "2026-11-28T22:41:59.264Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1031,
+  "results": 1032,
   "pending": 6
  },
  "teams": [
@@ -73507,8 +73507,15 @@
    "away": "it-genoa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "San Siro",
@@ -73521,8 +73528,35 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128&limit=37"
+    "https://www.365scores.com/it/news/serie-a/inter-genoa-4-0-lautaro-e-thuram-lanciano-i-nerazzurri/"
    ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Lautaro Martinez",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Petar Sucic",
+     "type": "penalty"
+    },
+    {
+     "minute": 54,
+     "side": "home",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T22:41:59.028Z",
    "venueFrom": "home-ground"
   },
   {

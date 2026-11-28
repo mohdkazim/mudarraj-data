@@ -1,0 +1,14 @@
+{
+  "run": "2026-11-28T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r13-it-inter-milan-it-genoa", "status": "FT", "score": [4,0], "ht": [3,0],
+      "goals": [
+        { "minute": 30, "side": "home", "player": "Lautaro Martinez", "type": "goal" },
+        { "minute": 40, "side": "home", "player": "Marcus Thuram", "type": "goal" },
+        { "minute": 45, "side": "home", "player": "Petar Sucic", "type": "penalty" },
+        { "minute": 54, "side": "home", "player": "Marcus Thuram", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/inter-genoa-4-0-lautaro-e-thuram-lanciano-i-nerazzurri/"] }
+  ],
+  "unconfirmed": []
+}

@@ -4969,3 +4969,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r11-de-vfb-stuttgart-de-eintracht-frankfurt 2-2 FT
   - ✓ result laliga-2026-27-regular-r14-es-elche-es-atletico-madrid 2-3 FT
   - ✓ correction laliga-2026-27-regular-r14-es-malaga-es-athletic-club 3-4 FT
+
+## 2026-11-29 (2026-11-28T22:35:00Z)
+- 1 change(s) applied, 0 rejected, 6 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r13-it-inter-milan-it-genoa 4-0 FT
