@@ -4941,3 +4941,11 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 4 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r13-it-frosinone-it-parma 3-0 FT
   - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-hazem-sa-al-nassr 0-1 FT
+
+## 2026-11-28 (2026-11-28T17:35:00Z)
+- 5 change(s) applied, 0 rejected, 7 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r11-de-fc-koln-de-sv-elversberg 5-0 FT
+  - ✓ result bundesliga-2026-27-regular-r11-de-hamburger-sv-de-bayern-munich 0-0 FT
+  - ✓ result bundesliga-2026-27-regular-r11-de-mainz-05-de-union-berlin 2-1 FT
+  - ✓ result bundesliga-2026-27-regular-r11-de-sc-paderborn-de-schalke-04 8-1 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-manchester-united-gb-eng-brentford 0-4 FT

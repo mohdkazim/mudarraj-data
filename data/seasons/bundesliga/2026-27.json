@@ -4950,14 +4950,18 @@
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-11-28T17:43:14.999Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-hamburger-sv-de-bayern-munich",
@@ -4973,14 +4977,18 @@
    "away": "de-bayern-munich",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-11-28T17:43:14.999Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-mainz-05-de-union-berlin",
@@ -4996,14 +5004,18 @@
    "away": "de-union-berlin",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-11-28T17:43:14.999Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-sc-paderborn-de-schalke-04",
@@ -5019,14 +5031,18 @@
    "away": "de-schalke-04",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 8,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-11-28T17:43:14.999Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-vfb-stuttgart-de-eintracht-frankfurt",

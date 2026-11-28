@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T16:37:46.131Z",
+ "generatedAt": "2026-11-28T17:43:15.147Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1019,
-  "pending": 4
+  "results": 1024,
+  "pending": 7
  },
  "teams": [
   {
@@ -72835,8 +72835,11 @@
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "RheinEnergieStadion",
@@ -72849,9 +72852,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "updatedAt": "2026-11-28T17:43:14.999Z",
    "venueFrom": "home-ground"
   },
   {
@@ -72870,8 +72874,11 @@
    "away": "de-bayern-munich",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Volksparkstadion",
@@ -72884,9 +72891,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "updatedAt": "2026-11-28T17:43:14.999Z",
    "venueFrom": "home-ground"
   },
   {
@@ -72905,8 +72913,11 @@
    "away": "de-union-berlin",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "MEWA Arena",
@@ -72919,9 +72930,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "updatedAt": "2026-11-28T17:43:14.999Z",
    "venueFrom": "home-ground"
   },
   {
@@ -72940,14 +72952,18 @@
    "away": "de-schalke-04",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 8,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-11-28T17:43:14.999Z"
   },
   {
    "competition": "epl",
@@ -73000,8 +73016,11 @@
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Old Trafford",
@@ -73014,9 +73033,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.skysports.com/football/man-utd-vs-brentford/report/559561",
+    "https://gulfnews.com/sport/football/man-utd-thrashed-4-0-by-brentford-inpochettinos-home-debut-1.500764489"
    ],
+   "updatedAt": "2026-11-28T17:43:14.999Z",
    "venueFrom": "home-ground"
   },
   {

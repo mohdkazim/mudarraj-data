@@ -1,0 +1,16 @@
+{
+  "run": "2026-11-28T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-fc-koln-de-sv-elversberg", "status": "FT", "score": [5,0], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-hamburger-sv-de-bayern-munich", "status": "FT", "score": [0,0], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-mainz-05-de-union-berlin", "status": "FT", "score": [2,1], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-sc-paderborn-de-schalke-04", "status": "FT", "score": [8,1], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "epl-2026-27-regular-r12-gb-eng-manchester-united-gb-eng-brentford", "status": "FT", "score": [0,4],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.skysports.com/football/man-utd-vs-brentford/report/559561", "https://gulfnews.com/sport/football/man-utd-thrashed-4-0-by-brentford-inpochettinos-home-debut-1.500764489"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r12-gb-eng-leeds-united-gb-eng-coventry-city", "claim": "3-0", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "laliga-2026-27-regular-r14-es-real-betis-es-rayo-vallecano", "claim": "0-1", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "saudi-pro-league-2026-27-regular-r13-sa-al-ettifaq-sa-al-hilal", "claim": "1-3", "sources": ["https://www.arabnews.com/saudi-pro-league/watkins-double-lifts-al-hilal-back-to-spl-summit-3014405"] }
+  ]
+}
