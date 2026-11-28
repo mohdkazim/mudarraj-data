@@ -4936,3 +4936,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-11-28 (2026-11-28T14:35:00Z)
 - 0 change(s) applied, 0 rejected, 5 waiting for a second source
+
+## 2026-11-28 (2026-11-28T16:35:00Z)
+- 2 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r13-it-frosinone-it-parma 3-0 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-hazem-sa-al-nassr 0-1 FT

@@ -1,0 +1,16 @@
+{
+  "run": "2026-11-28T16:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r13-it-frosinone-it-parma", "status": "FT", "score": [3,0], "ht": [0,0],
+      "goals": [
+        { "minute": 55, "side": "home", "player": "Tomas Bobcek", "type": "goal" },
+        { "minute": 61, "side": "home", "player": "Tomas Bobcek", "type": "goal" },
+        { "minute": 79, "side": "home", "player": "Tomas Bobcek", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/frosinone-parma-3-0-tripletta-di-bobcek-raimondo-resta-fuori/"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r13-sa-al-hazem-sa-al-nassr", "status": "FT", "score": [0,1],
+      "sources": ["https://www.arabnews.com/saudi-pro-league/costa-strike-sees-al-nassr-past-al-hazem-to-draw-level-with-al-qadsiah-at-spl-summit-3014383",
+                  "https://www.365scores.com/en-us/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649"] }
+  ],
+  "unconfirmed": []
+}

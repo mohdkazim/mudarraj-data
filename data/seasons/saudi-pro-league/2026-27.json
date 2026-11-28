@@ -5285,18 +5285,18 @@
    "away": "sa-al-nassr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/es-mx/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569",
-    "https://www.365scores.com/football/league/saudi-league-649"
-   ]
+    "https://www.arabnews.com/saudi-pro-league/costa-strike-sees-al-nassr-past-al-hazem-to-draw-level-with-al-qadsiah-at-spl-summit-3014383",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649"
+   ],
+   "updatedAt": "2026-11-28T16:37:45.983Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-ettifaq-sa-al-hilal",

@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T14:37:21.463Z",
+ "generatedAt": "2026-11-28T16:37:46.131Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1017,
-  "pending": 5
+  "results": 1019,
+  "pending": 4
  },
  "teams": [
   {
@@ -72661,8 +72661,11 @@
    "away": "sa-al-nassr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Al Hazem Club Stadium",
@@ -72675,13 +72678,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/es-mx/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.arabnews.com/saudi-pro-league/costa-strike-sees-al-nassr-past-al-hazem-to-draw-level-with-al-qadsiah-at-spl-summit-3014383",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649"
    ],
+   "updatedAt": "2026-11-28T16:37:45.983Z",
    "venueFrom": "home-ground"
   },
   {
@@ -72736,8 +72736,15 @@
    "away": "it-parma",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Benito Stirpe",
@@ -72750,8 +72757,29 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128&limit=37"
+    "https://www.365scores.com/it/news/serie-a/frosinone-parma-3-0-tripletta-di-bobcek-raimondo-resta-fuori/"
    ],
+   "goals": [
+    {
+     "minute": 55,
+     "side": "home",
+     "player": "Tomas Bobcek",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Tomas Bobcek",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "home",
+     "player": "Tomas Bobcek",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T16:37:45.983Z",
    "venueFrom": "home-ground"
   },
   {
