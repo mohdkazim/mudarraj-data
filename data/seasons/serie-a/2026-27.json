@@ -5754,13 +5754,41 @@
    "away": "it-lazio",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/torino-lazio-1-2-zaccagni-e-provstgaard-la-capolista-allunga/"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Oliver Provstgaard",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Gustav Isaksen",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "home",
+     "player": "Che Adams",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T19:42:39.802Z"
   },
   {
    "id": "serie-a-2026-27-regular-r13-it-inter-milan-it-genoa",

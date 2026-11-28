@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T18:42:18.784Z",
+ "generatedAt": "2026-11-28T19:42:40.021Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1025,
-  "pending": 6
+  "results": 1029,
+  "pending": 5
  },
  "teams": [
   {
@@ -72700,8 +72700,11 @@
    "away": "es-rayo-vallecano",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Estadio La Cartuja",
@@ -72714,10 +72717,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/en-us/football/match/laliga-11/atletico-madrid-elche-134-156-11"
    ],
+   "updatedAt": "2026-11-28T19:42:39.802Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73050,15 +73053,78 @@
    "status": "FT",
    "score": {
     "home": 8,
-    "away": 1
+    "away": 1,
+    "ht": [
+     3,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/sc-paderborn-07-vs-fc-schalke-04/liveticker"
    ],
-   "updatedAt": "2026-11-28T17:43:14.999Z"
+   "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Jano ter Horst",
+     "type": "goal"
+    },
+    {
+     "minute": 39,
+     "side": "home",
+     "player": "Stefano Marino",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "side": "home",
+     "player": "Stefano Marino",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "home",
+     "player": "Steffen Tigges",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "home",
+     "player": "Stefano Marino",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "away",
+     "player": "Adil Aouchiche",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Deniz Zeitler",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Gabriel Vidović",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Felix Götze",
+     "type": "goal"
+    }
+   ]
   },
   {
    "competition": "epl",
@@ -73151,8 +73217,15 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "ht": [
+     1,
+     4
+    ]
+   },
    "venue": {
     "name": {
      "en": "La Rosaleda",
@@ -73165,10 +73238,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/en-us/football/match/laliga-11/athletic-bilbao-malaga-144-152-11"
    ],
+   "updatedAt": "2026-11-28T19:42:39.802Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73187,8 +73259,15 @@
    "away": "it-lazio",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Olimpico Grande Torino",
@@ -73201,8 +73280,29 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128&limit=37"
+    "https://www.365scores.com/it/news/serie-a/torino-lazio-1-2-zaccagni-e-provstgaard-la-capolista-allunga/"
    ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Oliver Provstgaard",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Gustav Isaksen",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "home",
+     "player": "Che Adams",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T19:42:39.802Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73327,8 +73427,15 @@
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "King Abdullah Sports City Stadium",
@@ -73341,12 +73448,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649"
+    "https://www.365scores.com/es-mx/football/match/saudi-league-649/al-ahli-jeddah-al-taawoun-8941-8946-649"
    ],
+   "updatedAt": "2026-11-28T19:42:39.802Z",
    "venueFrom": "home-ground"
   },
   {

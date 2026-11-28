@@ -1,0 +1,32 @@
+{
+  "run": "2026-11-28T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-sc-paderborn-de-schalke-04", "status": "FT", "score": [8,1], "ht": [3,0],
+      "goals": [
+        { "minute": 21, "side": "home", "player": "Jano ter Horst", "type": "goal" },
+        { "minute": 39, "side": "home", "player": "Stefano Marino", "type": "goal" },
+        { "minute": 45, "extra": 4, "side": "home", "player": "Stefano Marino", "type": "goal" },
+        { "minute": 55, "side": "home", "player": "Steffen Tigges", "type": "goal" },
+        { "minute": 57, "side": "home", "player": "Stefano Marino", "type": "goal" },
+        { "minute": 59, "side": "away", "player": "Adil Aouchiche", "type": "goal" },
+        { "minute": 73, "side": "home", "player": "Deniz Zeitler", "type": "goal" },
+        { "minute": 85, "side": "home", "player": "Gabriel Vidović", "type": "penalty" },
+        { "minute": 90, "extra": 5, "side": "home", "player": "Felix Götze", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/sc-paderborn-07-vs-fc-schalke-04/liveticker"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-malaga-es-athletic-club", "status": "FT", "score": [2,4], "ht": [1,4],
+      "sources": ["https://www.365scores.com/en-us/football/match/laliga-11/athletic-bilbao-malaga-144-152-11"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r13-it-torino-it-lazio", "status": "FT", "score": [1,2], "ht": [0,2],
+      "goals": [
+        { "minute": 42, "side": "away", "player": "Oliver Provstgaard", "type": "goal" },
+        { "minute": 44, "side": "away", "player": "Gustav Isaksen", "type": "goal" },
+        { "minute": 62, "side": "home", "player": "Che Adams", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/torino-lazio-1-2-zaccagni-e-provstgaard-la-capolista-allunga/"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r13-sa-al-ahli-saudi-sa-al-taawoun", "status": "FT", "score": [3,1], "ht": [1,1],
+      "sources": ["https://www.365scores.com/es-mx/football/match/saudi-league-649/al-ahli-jeddah-al-taawoun-8941-8946-649"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-real-betis-es-rayo-vallecano", "status": "FT", "score": [0,1],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.365scores.com/en-us/football/match/laliga-11/atletico-madrid-elche-134-156-11"] }
+  ],
+  "unconfirmed": []
+}

@@ -5097,15 +5097,78 @@
    "status": "FT",
    "score": {
     "home": 8,
-    "away": 1
+    "away": 1,
+    "ht": [
+     3,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/sc-paderborn-07-vs-fc-schalke-04/liveticker"
    ],
-   "updatedAt": "2026-11-28T17:43:14.999Z"
+   "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Jano ter Horst",
+     "type": "goal"
+    },
+    {
+     "minute": 39,
+     "side": "home",
+     "player": "Stefano Marino",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "side": "home",
+     "player": "Stefano Marino",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "home",
+     "player": "Steffen Tigges",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "home",
+     "player": "Stefano Marino",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "away",
+     "player": "Adil Aouchiche",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Deniz Zeitler",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Gabriel Vidović",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Felix Götze",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-vfb-stuttgart-de-eintracht-frankfurt",

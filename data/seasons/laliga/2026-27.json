@@ -6456,15 +6456,18 @@
    "away": "es-rayo-vallecano",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/en-us/football/match/laliga-11/atletico-madrid-elche-134-156-11"
+   ],
+   "updatedAt": "2026-11-28T19:42:39.802Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-malaga-es-athletic-club",
@@ -6480,15 +6483,21 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "ht": [
+     1,
+     4
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/en-us/football/match/laliga-11/athletic-bilbao-malaga-144-152-11"
+   ],
+   "updatedAt": "2026-11-28T19:42:39.802Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-elche-es-atletico-madrid",

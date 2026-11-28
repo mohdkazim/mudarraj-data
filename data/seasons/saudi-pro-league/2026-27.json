@@ -5369,17 +5369,21 @@
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649"
-   ]
+    "https://www.365scores.com/es-mx/football/match/saudi-league-649/al-ahli-jeddah-al-taawoun-8941-8946-649"
+   ],
+   "updatedAt": "2026-11-28T19:42:39.802Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-shabab-sa-al-ettifaq",

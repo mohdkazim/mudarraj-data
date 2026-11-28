@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T18:42:18.784Z",
+ "generatedAt": "2026-11-28T19:42:40.021Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 861,
-  "results": 606,
-  "pending": 6
+  "results": 608,
+  "pending": 5
  },
  "teams": [
   {
@@ -47003,8 +47003,11 @@
    "away": "es-rayo-vallecano",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Estadio La Cartuja",
@@ -47017,10 +47020,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/en-us/football/match/laliga-11/atletico-madrid-elche-134-156-11"
    ],
+   "updatedAt": "2026-11-28T19:42:39.802Z",
    "venueFrom": "home-ground"
   },
   {
@@ -47114,8 +47117,15 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "ht": [
+     1,
+     4
+    ]
+   },
    "venue": {
     "name": {
      "en": "La Rosaleda",
@@ -47128,10 +47138,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/en-us/football/match/laliga-11/athletic-bilbao-malaga-144-152-11"
    ],
+   "updatedAt": "2026-11-28T19:42:39.802Z",
    "venueFrom": "home-ground"
   },
   {
