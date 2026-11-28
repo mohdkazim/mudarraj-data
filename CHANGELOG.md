@@ -4949,3 +4949,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r11-de-mainz-05-de-union-berlin 2-1 FT
   - ✓ result bundesliga-2026-27-regular-r11-de-sc-paderborn-de-schalke-04 8-1 FT
   - ✓ result epl-2026-27-regular-r12-gb-eng-manchester-united-gb-eng-brentford 0-4 FT
+
+## 2026-11-28 (2026-11-28T18:35:00Z)
+- 3 change(s) applied, 0 rejected, 6 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-ettifaq-sa-al-hilal 1-3 FT
+  - ✓ result bundesliga-2026-27-regular-r11-de-fc-koln-de-sv-elversberg added half-time and scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r11-de-mainz-05-de-union-berlin added half-time and scorers to the confirmed result

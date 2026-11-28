@@ -4953,15 +4953,52 @@
    "status": "FT",
    "score": {
     "home": 5,
-    "away": 0
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/1-fc-koeln-vs-sv-elversberg/liveticker"
    ],
-   "updatedAt": "2026-11-28T17:43:14.999Z"
+   "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Marius Bülter",
+     "type": "goal"
+    },
+    {
+     "minute": 16,
+     "side": "home",
+     "player": "Saïd El Mala",
+     "type": "goal"
+    },
+    {
+     "minute": 39,
+     "side": "home",
+     "player": "Marius Bülter",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Marius Bülter",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Saïd El Mala",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-hamburger-sv-de-bayern-munich",
@@ -5007,15 +5044,41 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/1-fsv-mainz-05-vs-1-fc-union-berlin/liveticker"
    ],
-   "updatedAt": "2026-11-28T17:43:14.999Z"
+   "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Janik Haberer",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Phillip Tietz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Anthony Caci",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-sc-paderborn-de-schalke-04",

@@ -5312,16 +5312,48 @@
    "away": "sa-al-hilal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569",
-    "https://www.365scores.com/football/league/saudi-league-649"
-   ]
+    "https://www.arabnews.com/saudi-pro-league/watkins-double-lifts-al-hilal-back-to-spl-summit-3014405",
+    "https://sabq.org/article/66uaj68"
+   ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Álvaro Medrán",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "Sergej Savić",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T18:42:18.618Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-ahli-saudi-sa-al-taawoun",

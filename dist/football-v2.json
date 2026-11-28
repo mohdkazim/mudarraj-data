@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T17:43:15.147Z",
+ "generatedAt": "2026-11-28T18:42:18.784Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1024,
-  "pending": 7
+  "results": 1025,
+  "pending": 6
  },
  "teams": [
   {
@@ -72798,8 +72798,15 @@
    "away": "sa-al-hilal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al-Ettifaq Club Stadium",
@@ -72812,11 +72819,36 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.arabnews.com/saudi-pro-league/watkins-double-lifts-al-hilal-back-to-spl-summit-3014405",
+    "https://sabq.org/article/66uaj68"
    ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Álvaro Medrán",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "Sergej Savić",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T18:42:18.618Z",
    "venueFrom": "home-ground"
   },
   {
@@ -72838,7 +72870,11 @@
    "status": "FT",
    "score": {
     "home": 5,
-    "away": 0
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -72853,9 +72889,42 @@
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/1-fc-koeln-vs-sv-elversberg/liveticker"
    ],
    "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Marius Bülter",
+     "type": "goal"
+    },
+    {
+     "minute": 16,
+     "side": "home",
+     "player": "Saïd El Mala",
+     "type": "goal"
+    },
+    {
+     "minute": 39,
+     "side": "home",
+     "player": "Marius Bülter",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Marius Bülter",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Saïd El Mala",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -72916,7 +72985,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -72931,9 +73004,31 @@
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/lineup",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/1-fsv-mainz-05-vs-1-fc-union-berlin/liveticker"
    ],
    "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Janik Haberer",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Phillip Tietz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Anthony Caci",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
