@@ -6485,19 +6485,20 @@
    "awayPlaceholder": null,
    "status": "FT",
    "score": {
-    "home": 2,
-    "away": 4,
-    "ht": [
-     1,
-     4
-    ]
+    "home": 3,
+    "away": 4
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/match/laliga-11/athletic-bilbao-malaga-144-152-11"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426"
    ],
-   "updatedAt": "2026-11-28T19:42:39.802Z"
+   "updatedAt": "2026-11-28T20:37:42.244Z",
+   "correction": {
+    "reason": "Recorded 2-4 (HT 1-4) from a 365Scores copy; Sky Sports scores page shows Malaga 3 Athletic Club 4 FT and AFP (Arab News) reports Athletic edged Malaga 4-3. Half-time dropped until re-checked.",
+    "at": "2026-11-28T20:37:42.244Z"
+   }
   },
   {
    "id": "laliga-2026-27-regular-r14-es-elche-es-atletico-madrid",
@@ -6513,15 +6514,18 @@
    "away": "es-atletico-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426"
+   ],
+   "updatedAt": "2026-11-28T20:37:42.244Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-real-madrid-es-alaves",

@@ -4963,3 +4963,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result serie-a-2026-27-regular-r13-it-torino-it-lazio 1-2 FT
   - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-ahli-saudi-sa-al-taawoun 3-1 FT
   - ✓ result laliga-2026-27-regular-r14-es-real-betis-es-rayo-vallecano 0-1 FT
+
+## 2026-11-29 (2026-11-28T20:35:00Z)
+- 3 change(s) applied, 0 rejected, 6 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r11-de-vfb-stuttgart-de-eintracht-frankfurt 2-2 FT
+  - ✓ result laliga-2026-27-regular-r14-es-elche-es-atletico-madrid 2-3 FT
+  - ✓ correction laliga-2026-27-regular-r14-es-malaga-es-athletic-club 3-4 FT

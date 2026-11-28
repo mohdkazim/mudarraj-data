@@ -5184,14 +5184,48 @@
    "away": "de-eintracht-frankfurt",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-eintracht-frankfurt-match-report-highlights-matchday-11-40195"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Grischa Prömel",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "away",
+     "player": "Ansgar Knauff",
+     "type": "goal"
+    },
+    {
+     "minute": 53,
+     "side": "home",
+     "player": "Luca Jaquez",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "Younes Ebnoutalib",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-28T20:37:42.244Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-sc-freiburg-de-rb-leipzig",

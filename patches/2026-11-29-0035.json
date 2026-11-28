@@ -1,0 +1,21 @@
+{
+  "run": "2026-11-28T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-vfb-stuttgart-de-eintracht-frankfurt", "status": "FT", "score": [2,2], "ht": [1,1],
+      "goals": [
+        { "minute": 42, "side": "home", "player": "Grischa Prömel", "type": "goal" },
+        { "minute": 45, "extra": 2, "side": "away", "player": "Ansgar Knauff", "type": "goal" },
+        { "minute": 53, "side": "home", "player": "Luca Jaquez", "type": "goal" },
+        { "minute": 62, "side": "away", "player": "Younes Ebnoutalib", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-eintracht-frankfurt-match-report-highlights-matchday-11-40195"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-elche-es-atletico-madrid", "status": "FT", "score": [2,3],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426"] },
+    { "op": "correction", "match": "laliga-2026-27-regular-r14-es-malaga-es-athletic-club", "status": "FT", "score": [3,4],
+      "reason": "Recorded 2-4 (HT 1-4) from a 365Scores copy; Sky Sports scores page shows Malaga 3 Athletic Club 4 FT and AFP (Arab News) reports Athletic edged Malaga 4-3. Half-time dropped until re-checked.",
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r12-gb-eng-ipswich-town-gb-eng-aston-villa", "claim": "2-2", "sources": ["https://www.skysports.com/football-scores-fixtures"] }
+  ]
+}
