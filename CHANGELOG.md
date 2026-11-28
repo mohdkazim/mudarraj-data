@@ -4933,3 +4933,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-fayha-sa-al-nassr kick-off 2026-12-16T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-ittihad-sa-al-taawoun kick-off 2026-12-31T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-neom-sa-al-ahli-saudi kick-off 2027-01-01T14:00:00Z
+
+## 2026-11-28 (2026-11-28T14:35:00Z)
+- 0 change(s) applied, 0 rejected, 5 waiting for a second source
