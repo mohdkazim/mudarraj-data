@@ -5860,13 +5860,29 @@
    "away": "it-fiorentina",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/udinese-fiorentina-1-0-lovric-decide-i-friulani-tornano-a-vincere/"
+   ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Sandi Lovric",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T14:36:55.943Z"
   },
   {
    "id": "serie-a-2026-27-regular-r13-it-sassuolo-it-napoli",

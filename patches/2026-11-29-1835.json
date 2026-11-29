@@ -1,0 +1,9 @@
+{
+  "run": "2026-11-29T14:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r13-it-udinese-it-fiorentina", "status": "FT", "score": [1,0], "ht": [1,0],
+      "goals": [ { "minute": 8, "side": "home", "player": "Sandi Lovric", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/udinese-fiorentina-1-0-lovric-decide-i-friulani-tornano-a-vincere/"] }
+  ],
+  "unconfirmed": []
+}

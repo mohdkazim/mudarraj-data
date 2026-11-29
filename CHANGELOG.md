@@ -4991,3 +4991,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-nassr-sa-al-qadsiah kick-off 2026-12-04T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh kick-off 2026-12-05T12:15:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem kick-off 2026-12-05T14:40:00Z
+
+## 2026-11-29 (2026-11-29T14:35:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r13-it-udinese-it-fiorentina 1-0 FT
