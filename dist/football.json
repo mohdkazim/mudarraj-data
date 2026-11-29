@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-29T19:37:57.565Z",
+ "generatedAt": "2026-11-29T20:37:16.446Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 861,
-  "results": 620,
-  "pending": 4
+  "results": 621,
+  "pending": 3
  },
  "teams": [
   {
@@ -47394,8 +47394,11 @@
    "away": "es-osasuna",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Mestalla",
@@ -47408,10 +47411,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
    ],
+   "updatedAt": "2026-11-29T20:37:16.301Z",
    "venueFrom": "home-ground"
   },
   {
