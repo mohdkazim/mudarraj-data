@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-29T18:38:50.318Z",
+ "generatedAt": "2026-11-29T19:37:57.565Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 861,
-  "results": 618,
-  "pending": 3
+  "results": 620,
+  "pending": 4
  },
  "teams": [
   {
@@ -47620,8 +47620,11 @@
    "away": "es-barcelona",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "Abanca-Riazor",
@@ -47634,10 +47637,49 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.albayan.ae/sports/international-stadiums/1568402"
    ],
+   "goals": [
+    {
+     "minute": 2,
+     "side": "away",
+     "player": "Lamine Yamal",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Pierre-Emerick Aubameyang",
+     "type": "goal"
+    },
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Dani Olmo",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "away",
+     "player": "Raphinha",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T19:37:57.422Z",
    "venueFrom": "home-ground"
   },
   {
@@ -47718,8 +47760,11 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Emirates Stadium",
@@ -47732,10 +47777,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    "https://www.skysports.com/football-scores-fixtures/2026-11-29",
+    "https://www.thenationalnews.com/sport/football/2026/11/29/man-city-fume-at-missing-out-on-blatant-penalty-as-arsenal-rescue-late-point/"
    ],
+   "updatedAt": "2026-11-29T19:37:57.422Z",
    "venueFrom": "home-ground"
   },
   {

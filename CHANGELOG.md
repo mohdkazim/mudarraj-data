@@ -5017,3 +5017,8 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result uae-super-cup-2026-27-final-ae-al-ain-ae-shabab-al-ahli 2-1 FT
   - ✓ result epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth added scorers to the confirmed result
   - ✓ result epl-2026-27-regular-r12-gb-eng-brighton-gb-eng-newcastle-united added scorers to the confirmed result
+
+## 2026-11-29 (2026-11-29T19:35:00Z)
+- 2 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r14-es-deportivo-la-coruna-es-barcelona 1-5 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-arsenal-gb-eng-manchester-city 2-2 FT
