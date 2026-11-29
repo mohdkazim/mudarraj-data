@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-29T14:36:56.127Z",
+ "generatedAt": "2026-11-29T15:37:49.687Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 861,
-  "results": 612,
+  "results": 613,
   "pending": 1
  },
  "teams": [
@@ -47337,8 +47337,15 @@
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Hill Dickinson Stadium",
@@ -47351,10 +47358,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    "https://www.thenationalnews.com/sport/football/2026/11/29/liverpool-and-everton-share-the-spoils-after-entertaining-merseyside-derby/",
+    "https://www.albayan.ae/sports/international-stadiums/1568359"
    ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "Dominik Szoboszlai",
+     "type": "goal"
+    },
+    {
+     "minute": 25,
+     "side": "home",
+     "player": "Jeremie Frimpong",
+     "type": "own-goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T15:37:49.502Z",
    "venueFrom": "home-ground"
   },
   {
