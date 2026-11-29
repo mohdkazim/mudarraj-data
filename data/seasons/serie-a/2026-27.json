@@ -5926,13 +5926,49 @@
    "away": "it-monza",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=37"
-   ]
+    "https://www.365scores.com/en-us/football/match/serie-a-17/as-roma-monza-225-293-17",
+    "https://www.skysports.com/football-scores-fixtures/2026-11-29"
+   ],
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Donyell Malen",
+     "type": "goal"
+    },
+    {
+     "minute": 24,
+     "side": "home",
+     "player": "Matías Soulé",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Matías Soulé",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Santiago Castro",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T21:42:05.921Z"
   },
   {
    "id": "serie-a-2026-27-regular-r13-it-como-it-juventus",

@@ -5026,3 +5026,9 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-11-30 (2026-11-29T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result laliga-2026-27-regular-r14-es-valencia-es-osasuna 1-1 FT
+
+## 2026-11-30 (2026-11-29T21:36:00Z)
+- 3 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r11-de-borussia-dortmund-de-bayer-leverkusen 1-2 FT
+  - ✓ result bundesliga-2026-27-regular-r11-de-tsg-hoffenheim-de-fc-augsburg 0-4 FT
+  - ✓ result serie-a-2026-27-regular-r13-it-roma-it-monza 4-0 FT

@@ -1,0 +1,29 @@
+{
+  "run": "2026-11-29T21:36:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-borussia-dortmund-de-bayer-leverkusen", "status": "FT", "score": [1,2], "ht": [1,0],
+      "goals": [
+        { "minute": 8, "side": "home", "player": "Felix Nmecha", "type": "goal" },
+        { "minute": 69, "side": "away", "player": "Patrik Schick", "type": "goal" },
+        { "minute": 80, "side": "away", "player": "Ezequiel Fernández", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/borussia-dortmund-vs-bayer-04-leverkusen/liveticker"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r11-de-tsg-hoffenheim-de-fc-augsburg", "status": "FT", "score": [0,4],
+      "goals": [
+        { "minute": 12, "side": "away", "player": "Yannik Keitel", "type": "goal" },
+        { "minute": 23, "side": "away", "player": "Fabian Rieder", "type": "goal" },
+        { "minute": 34, "side": "away", "player": "Marius Wolf", "type": "goal" },
+        { "minute": 45, "extra": 7, "side": "away", "player": "Juma Bah", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218", "https://www.skysports.com/football-scores-fixtures/2026-11-29"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r13-it-roma-it-monza", "status": "FT", "score": [4,0], "ht": [3,0],
+      "goals": [
+        { "minute": 12, "side": "home", "player": "Donyell Malen", "type": "goal" },
+        { "minute": 24, "side": "home", "player": "Matías Soulé", "type": "goal" },
+        { "minute": 36, "side": "home", "player": "Matías Soulé", "type": "goal" },
+        { "minute": 90, "extra": 1, "side": "home", "player": "Santiago Castro", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/en-us/football/match/serie-a-17/as-roma-monza-225-293-17", "https://www.skysports.com/football-scores-fixtures/2026-11-29"] }
+  ],
+  "unconfirmed": []
+}

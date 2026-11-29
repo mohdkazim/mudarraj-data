@@ -5299,14 +5299,45 @@
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218",
+    "https://www.skysports.com/football-scores-fixtures/2026-11-29"
+   ],
+   "goals": [
+    {
+     "minute": 12,
+     "side": "away",
+     "player": "Yannik Keitel",
+     "type": "goal"
+    },
+    {
+     "minute": 23,
+     "side": "away",
+     "player": "Fabian Rieder",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Marius Wolf",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 7,
+     "side": "away",
+     "player": "Juma Bah",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T21:42:05.921Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r11-de-borussia-dortmund-de-bayer-leverkusen",
@@ -5322,14 +5353,41 @@
    "away": "de-bayer-leverkusen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129&limit=37"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/borussia-dortmund-vs-bayer-04-leverkusen/liveticker"
+   ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Felix Nmecha",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "away",
+     "player": "Patrik Schick",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Ezequiel Fernández",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T21:42:05.921Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-bayern-munich-de-sc-paderborn",

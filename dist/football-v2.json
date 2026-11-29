@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-29T20:37:16.446Z",
+ "generatedAt": "2026-11-29T21:42:06.111Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1050,
-  "pending": 3
+  "results": 1053,
+  "pending": 1
  },
  "teams": [
   {
@@ -74200,8 +74200,11 @@
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "SNP Arena",
@@ -74214,9 +74217,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128&limit=37"
+    "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218",
+    "https://www.skysports.com/football-scores-fixtures/2026-11-29"
    ],
+   "goals": [
+    {
+     "minute": 12,
+     "side": "away",
+     "player": "Yannik Keitel",
+     "type": "goal"
+    },
+    {
+     "minute": 23,
+     "side": "away",
+     "player": "Fabian Rieder",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Marius Wolf",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 7,
+     "side": "away",
+     "player": "Juma Bah",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T21:42:05.921Z",
    "venueFrom": "home-ground"
   },
   {
@@ -74274,8 +74305,15 @@
    "away": "it-monza",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Olimpico",
@@ -74288,8 +74326,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=37"
+    "https://www.365scores.com/en-us/football/match/serie-a-17/as-roma-monza-225-293-17",
+    "https://www.skysports.com/football-scores-fixtures/2026-11-29"
    ],
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Donyell Malen",
+     "type": "goal"
+    },
+    {
+     "minute": 24,
+     "side": "home",
+     "player": "Matías Soulé",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Matías Soulé",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Santiago Castro",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T21:42:05.921Z",
    "venueFrom": "home-ground"
   },
   {
@@ -74344,8 +74411,15 @@
    "away": "de-bayer-leverkusen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Signal Iduna Park",
@@ -74358,9 +74432,29 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129&limit=37"
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/borussia-dortmund-vs-bayer-04-leverkusen/liveticker"
    ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Felix Nmecha",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "away",
+     "player": "Patrik Schick",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Ezequiel Fernández",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T21:42:05.921Z",
    "venueFrom": "home-ground"
   },
   {
