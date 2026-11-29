@@ -1,0 +1,11 @@
+{
+  "run": "2026-11-29T16:36:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r13-it-sassuolo-it-napoli", "status": "FT", "score": [0,0], "goals": [],
+      "sources": ["https://www.365scores.com/it/news/serie-a/sassuolo-napoli-0-0-muric-ferma-gli-azzurri-d-aversa-trova-il-punto/", "https://www.skysports.com/football-scores-fixtures"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r12-gb-eng-brighton-gb-eng-newcastle-united", "claim": "0-1", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "laliga-2026-27-regular-r14-es-valencia-es-osasuna", "claim": "1-1", "sources": ["https://www.skysports.com/football-scores-fixtures"] }
+  ]
+}
