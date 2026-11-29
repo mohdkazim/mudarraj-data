@@ -5003,3 +5003,11 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-11-29 (2026-11-29T16:36:00Z)
 - 1 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r13-it-sassuolo-it-napoli 0-0 FT
+
+## 2026-11-29 (2026-11-29T17:36:00Z)
+- 5 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r11-de-sc-freiburg-de-rb-leipzig 2-2 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-crystal-palace-gb-eng-hull-city 2-3 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-brighton-gb-eng-newcastle-united 0-1 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth 1-2 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-sunderland-gb-eng-tottenham-hotspur 0-2 FT

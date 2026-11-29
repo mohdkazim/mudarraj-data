@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-29T16:38:58.562Z",
+ "generatedAt": "2026-11-29T17:44:16.883Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1041,
+  "results": 1046,
   "pending": 3
  },
  "teams": [
@@ -73797,8 +73797,11 @@
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "American Express Stadium",
@@ -73811,10 +73814,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
    ],
+   "updatedAt": "2026-11-29T17:44:16.647Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73833,8 +73836,15 @@
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Selhurst Park",
@@ -73847,10 +73857,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "updatedAt": "2026-11-29T17:44:16.647Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73869,8 +73879,11 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Craven Cottage",
@@ -73883,10 +73896,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
    ],
+   "updatedAt": "2026-11-29T17:44:16.647Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73905,8 +73918,11 @@
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Stadium of Light",
@@ -73919,10 +73935,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
    ],
+   "updatedAt": "2026-11-29T17:44:16.647Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73941,8 +73957,15 @@
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Europa-Park Stadion",
@@ -73955,9 +73978,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129&limit=37"
+    "https://www.bundesliga.com/en/bundesliga/news/sport-club-freiburg-rb-leipzig-match-report-highlights-matchday-11-40213",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Igor Matanović",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Maximilian Eggestein",
+     "type": "penalty"
+    },
+    {
+     "minute": 53,
+     "side": "away",
+     "player": "Christopher Nkunku",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "away",
+     "player": "Christoph Baumgartner",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T17:44:16.647Z",
    "venueFrom": "home-ground"
   },
   {

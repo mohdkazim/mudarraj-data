@@ -5388,15 +5388,18 @@
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
+   ],
+   "updatedAt": "2026-11-29T17:44:16.647Z"
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-crystal-palace-gb-eng-hull-city",
@@ -5412,15 +5415,22 @@
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
-   ]
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-11-29T17:44:16.647Z"
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth",
@@ -5436,15 +5446,18 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
+   ],
+   "updatedAt": "2026-11-29T17:44:16.647Z"
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-sunderland-gb-eng-tottenham-hotspur",
@@ -5460,15 +5473,18 @@
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027",
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
+   ],
+   "updatedAt": "2026-11-29T17:44:16.647Z"
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-arsenal-gb-eng-manchester-city",
