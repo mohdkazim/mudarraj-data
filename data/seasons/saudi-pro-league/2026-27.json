@@ -4789,127 +4789,6 @@
    "updatedAt": "2026-10-31T20:39:47.577Z"
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r13-sa-abha-sa-al-shabab",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-11-05T15:10:00Z",
-   "timeConfirmed": true,
-   "home": "sa-abha",
-   "away": "sa-al-shabab",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r13-sa-al-fateh-sa-al-riyadh",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-11-06T14:30:00Z",
-   "timeConfirmed": true,
-   "home": "sa-al-fateh",
-   "away": "sa-al-riyadh",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-11-07T13:20:00Z",
-   "timeConfirmed": true,
-   "home": "sa-al-faisaly",
-   "away": "sa-al-diriyah",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261105&lang=en&region=us",
-    "https://www.365scores.com/football/league/saudi-league-649/standings",
-    "https://www.arabnews.com/saudi-pro-league/spl-postpones-matchday-13-as-asian-cup-delay-prompts-calendar-review-3009569"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-11-20T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-fayha",
-   "away": "sa-al-fateh",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-11-20T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-riyadh",
-   "away": "sa-al-hazem",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
    "id": "saudi-pro-league-2026-27-regular-r09-sa-al-ahli-saudi-sa-al-nassr",
    "stage": {
     "key": "regular",
@@ -4967,6 +4846,60 @@
      "type": "goal"
     }
    ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r13-sa-al-fateh-sa-al-riyadh",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-11-26T14:25:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-fateh",
+   "away": "sa-al-riyadh",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.saff.com.sa/calendar.php?calendar_date=2026-11-26",
+    "https://www.365scores.com/football/match/saudi-league-649/al-fateh-al-riyadh-sc-8942-12135-649"
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z"
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r13-sa-abha-sa-al-shabab",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-11-26T15:05:00Z",
+   "timeConfirmed": true,
+   "home": "sa-abha",
+   "away": "sa-al-shabab",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.saff.com.sa/calendar.php?calendar_date=2026-11-26",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/abha-club-al-shabab-riyadh-8945-14898-649"
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r15-sa-abha-sa-al-riyadh",
@@ -5188,6 +5121,33 @@
    ]
   },
   {
+   "id": "saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-11-26T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-faisaly",
+   "away": "sa-al-diriyah",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.saff.com.sa/calendar.php?calendar_date=2026-11-26",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faysaly-diriyah-8949-13801-649"
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z"
+  },
+  {
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-kholood-sa-al-khaleej",
    "stage": {
     "key": "regular",
@@ -5394,7 +5354,7 @@
     "round": 14
    },
    "kickoff": "2026-12-03T14:40:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-shabab",
    "away": "sa-al-ettifaq",
    "homePlaceholder": null,
@@ -5407,7 +5367,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {
@@ -5419,7 +5380,7 @@
     "round": 14
    },
    "kickoff": "2026-12-03T14:45:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-taawoun",
    "away": "sa-abha",
    "homePlaceholder": null,
@@ -5432,7 +5393,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {
@@ -5621,7 +5583,7 @@
     "round": 14
    },
    "kickoff": "2026-12-03T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-hilal",
    "away": "sa-al-diriyah",
    "homePlaceholder": null,
@@ -5634,7 +5596,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {
@@ -5646,7 +5609,7 @@
     "round": 14
    },
    "kickoff": "2026-12-04T12:40:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-neom",
    "away": "sa-al-kholood",
    "homePlaceholder": null,
@@ -5659,7 +5622,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {
@@ -5671,7 +5635,7 @@
     "round": 14
    },
    "kickoff": "2026-12-04T12:55:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-khaleej",
    "away": "sa-al-ittihad",
    "homePlaceholder": null,
@@ -5684,7 +5648,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {
@@ -5696,7 +5661,7 @@
     "round": 14
    },
    "kickoff": "2026-12-04T15:15:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-ahli-saudi",
    "away": "sa-al-faisaly",
    "homePlaceholder": null,
@@ -5709,7 +5674,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {
@@ -5721,7 +5687,7 @@
     "round": 14
    },
    "kickoff": "2026-12-04T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-nassr",
    "away": "sa-al-qadsiah",
    "homePlaceholder": null,
@@ -5735,7 +5701,59 @@
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.saff.com.sa/championship.php?id=415"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-05T12:15:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-fayha",
+   "away": "sa-al-fateh",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.saff.com.sa/championship.php?id=415"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-05T14:40:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-riyadh",
+   "away": "sa-al-hazem",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.saff.com.sa/championship.php?id=415"
    ]
   },
   {

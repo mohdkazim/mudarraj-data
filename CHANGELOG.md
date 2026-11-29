@@ -4973,3 +4973,21 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-11-29 (2026-11-28T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 6 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r13-it-inter-milan-it-genoa 4-0 FT
+
+## 2026-11-29 (2026-11-29T01:36:00Z)
+- 15 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r14-es-levante-es-racing-santander 1-3 FT
+  - ✓ result laliga-2026-27-regular-r14-es-real-madrid-es-alaves 1-2 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-leeds-united-gb-eng-coventry-city 3-0 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-fateh-sa-al-riyadh 1-0 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-abha-sa-al-shabab 0-1 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah 2-2 FT
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-shabab-sa-al-ettifaq kick-off 2026-12-03T14:40:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-taawoun-sa-abha kick-off 2026-12-03T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-hilal-sa-al-diriyah kick-off 2026-12-03T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-neom-sa-al-kholood kick-off 2026-12-04T12:40:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-khaleej-sa-al-ittihad kick-off 2026-12-04T12:55:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly kick-off 2026-12-04T15:15:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-nassr-sa-al-qadsiah kick-off 2026-12-04T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh kick-off 2026-12-05T12:15:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem kick-off 2026-12-05T14:40:00Z

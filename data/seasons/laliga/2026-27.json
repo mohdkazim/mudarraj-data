@@ -6432,15 +6432,50 @@
    "away": "es-racing-santander",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-r-racing-club-14",
     "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Iván Romero",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Pablo García",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Yassir Zabiri",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "away",
+     "player": "Pablo García",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-real-betis-es-rayo-vallecano",
@@ -6541,15 +6576,18 @@
    "away": "es-alaves",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.skysports.com/la-liga-scores-fixtures",
+    "https://www.arabnews.com/football/alaves-shock-real-madrid-as-bellingham-sent-off-for-diving-3014437"
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-valencia-es-osasuna",

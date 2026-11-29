@@ -1,0 +1,58 @@
+{
+  "run": "2026-11-29T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-levante-es-racing-santander",
+      "status": "FT", "score": [1,3], "ht": [1,0],
+      "goals": [
+        { "minute": 42, "side": "home", "player": "Iván Romero", "type": "goal" },
+        { "minute": 66, "side": "away", "player": "Pablo García", "type": "goal" },
+        { "minute": 81, "side": "away", "player": "Yassir Zabiri", "type": "goal" },
+        { "minute": 90, "extra": 5, "side": "away", "player": "Pablo García", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
+                  "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-r-racing-club-14",
+                  "https://www.skysports.com/la-liga-scores-fixtures"] },
+
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-real-madrid-es-alaves",
+      "status": "FT", "score": [1,2],
+      "sources": ["https://www.skysports.com/la-liga-scores-fixtures",
+                  "https://www.arabnews.com/football/alaves-shock-real-madrid-as-bellingham-sent-off-for-diving-3014437"] },
+
+    { "op": "result", "match": "epl-2026-27-regular-r12-gb-eng-leeds-united-gb-eng-coventry-city",
+      "status": "FT", "score": [3,0], "ht": [2,0],
+      "goals": [
+        { "minute": 40, "side": "home", "player": "Dominic Calvert-Lewin", "type": "goal" },
+        { "minute": 45, "side": "home", "player": "Sean Longstaff", "type": "goal" },
+        { "minute": 65, "side": "home", "player": "Sean Longstaff", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures",
+                  "https://www.skysports.com/football/news/13613202/leeds-3-0-coventry-dominic-calvert-lewin-celebrates-new-deal-with-goal-as-daniel-farkes-side-continue-european-push",
+                  "https://www.arabnews.com/football/man-united-thrashed-4-0-by-brentford-as-pochettinos-home-debut-turns-sour-3014408"] },
+
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r13-sa-al-fateh-sa-al-riyadh", "kickoff": "2026-11-26T14:25:00Z",
+      "status": "FT", "score": [1,0],
+      "sources": ["https://www.saff.com.sa/calendar.php?calendar_date=2026-11-26",
+                  "https://www.365scores.com/football/match/saudi-league-649/al-fateh-al-riyadh-sc-8942-12135-649"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r13-sa-abha-sa-al-shabab", "kickoff": "2026-11-26T15:05:00Z",
+      "status": "FT", "score": [0,1],
+      "sources": ["https://www.saff.com.sa/calendar.php?calendar_date=2026-11-26",
+                  "https://www.365scores.com/en-uk/football/match/saudi-league-649/abha-club-al-shabab-riyadh-8945-14898-649"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah", "kickoff": "2026-11-26T17:30:00Z",
+      "status": "FT", "score": [2,2],
+      "sources": ["https://www.saff.com.sa/calendar.php?calendar_date=2026-11-26",
+                  "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faysaly-diriyah-8949-13801-649"] },
+
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-shabab-sa-al-ettifaq", "kickoff": "2026-12-03T14:40:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-taawoun-sa-abha", "kickoff": "2026-12-03T14:45:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-hilal-sa-al-diriyah", "kickoff": "2026-12-03T17:30:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-neom-sa-al-kholood", "kickoff": "2026-12-04T12:40:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-khaleej-sa-al-ittihad", "kickoff": "2026-12-04T12:55:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly", "kickoff": "2026-12-04T15:15:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-nassr-sa-al-qadsiah", "kickoff": "2026-12-04T17:30:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh", "kickoff": "2026-12-05T12:15:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem", "kickoff": "2026-12-05T14:40:00Z", "timeConfirmed": true, "sources": ["https://www.saff.com.sa/championship.php?id=415"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r12-gb-eng-ipswich-town-gb-eng-aston-villa", "claim": "2-2", "sources": ["https://www.skysports.com/premier-league-scores-fixtures"] }
+  ]
+}

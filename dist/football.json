@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-28T22:41:59.264Z",
+ "generatedAt": "2026-11-29T01:46:31.329Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 861,
-  "results": 609,
-  "pending": 6
+  "results": 612,
+  "pending": 1
  },
  "teams": [
   {
@@ -46967,8 +46967,15 @@
    "away": "es-racing-santander",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Ciutat de València",
@@ -46982,9 +46989,37 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-r-racing-club-14",
     "https://www.skysports.com/la-liga-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Iván Romero",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Pablo García",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Yassir Zabiri",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "away",
+     "player": "Pablo García",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z",
    "venueFrom": "home-ground"
   },
   {
@@ -47042,8 +47077,15 @@
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Elland Road",
@@ -47056,9 +47098,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/news/13613202/leeds-3-0-coventry-dominic-calvert-lewin-celebrates-new-deal-with-goal-as-daniel-farkes-side-continue-european-push",
+    "https://www.arabnews.com/football/man-united-thrashed-4-0-by-brentford-as-pochettinos-home-debut-turns-sour-3014408"
    ],
+   "goals": [
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Dominic Calvert-Lewin",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Sean Longstaff",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Sean Longstaff",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z",
    "venueFrom": "home-ground"
   },
   {
@@ -47234,8 +47298,11 @@
    "away": "es-alaves",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Santiago Bernabéu",
@@ -47248,10 +47315,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/la-liga-scores-fixtures",
+    "https://www.arabnews.com/football/alaves-shock-real-madrid-as-bellingham-sent-off-for-diving-3014437"
    ],
+   "updatedAt": "2026-11-29T01:46:31.162Z",
    "venueFrom": "home-ground"
   },
   {

@@ -5240,14 +5240,43 @@
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027"
-   ]
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/news/13613202/leeds-3-0-coventry-dominic-calvert-lewin-celebrates-new-deal-with-goal-as-daniel-farkes-side-continue-european-push",
+    "https://www.arabnews.com/football/man-united-thrashed-4-0-by-brentford-as-pochettinos-home-debut-turns-sour-3014408"
+   ],
+   "goals": [
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Dominic Calvert-Lewin",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Sean Longstaff",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Sean Longstaff",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T01:46:31.162Z"
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-manchester-united-gb-eng-brentford",
