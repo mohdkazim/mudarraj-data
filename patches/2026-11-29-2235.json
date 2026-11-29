@@ -1,0 +1,26 @@
+{
+  "run": "2026-11-29T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-super-cup-2026-27-final-ae-al-ain-ae-shabab-al-ahli", "status": "FT", "score": [2,1], "ht": [1,1],
+      "goals": [
+        { "minute": 9, "side": "home", "player": "Houssine Rahimi", "type": "goal" },
+        { "minute": 13, "side": "away", "player": "Saeid Ezatolahi", "type": "goal" },
+        { "minute": 53, "side": "home", "player": "Rafael Vila", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/en/fixtures/fd519d50-cd13-11f1-8243-dbdea248d8dc",
+                  "https://www.albayan.ae/sports/uae-stadiums/1568391"] },
+    { "op": "result", "match": "epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth", "status": "FT", "score": [1,2],
+      "goals": [
+        { "minute": 21, "side": "away", "player": "M Tavernier", "type": "goal" },
+        { "minute": 28, "side": "home", "player": "Rodrigo Muniz", "type": "penalty" },
+        { "minute": 62, "side": "away", "player": "J Kluivert", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/fulham-vs-bournemouth/live/559558"] },
+    { "op": "result", "match": "epl-2026-27-regular-r12-gb-eng-brighton-gb-eng-newcastle-united", "status": "FT", "score": [0,1],
+      "goals": [
+        { "minute": 8, "side": "away", "player": "H Barnes", "type": "penalty" }
+      ],
+      "sources": ["https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/live/559555"] }
+  ],
+  "unconfirmed": []
+}

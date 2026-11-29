@@ -5397,9 +5397,18 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
+    "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/live/559555"
    ],
-   "updatedAt": "2026-11-29T17:44:16.647Z"
+   "updatedAt": "2026-11-29T17:44:16.647Z",
+   "goals": [
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "H Barnes",
+     "type": "penalty"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-crystal-palace-gb-eng-hull-city",
@@ -5455,9 +5464,30 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
+    "https://www.skysports.com/football/fulham-vs-bournemouth/live/559558"
    ],
-   "updatedAt": "2026-11-29T17:44:16.647Z"
+   "updatedAt": "2026-11-29T17:44:16.647Z",
+   "goals": [
+    {
+     "minute": 21,
+     "side": "away",
+     "player": "M Tavernier",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "Rodrigo Muniz",
+     "type": "penalty"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "J Kluivert",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-sunderland-gb-eng-tottenham-hotspur",

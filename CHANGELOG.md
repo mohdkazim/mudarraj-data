@@ -5011,3 +5011,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r12-gb-eng-brighton-gb-eng-newcastle-united 0-1 FT
   - ✓ result epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth 1-2 FT
   - ✓ result epl-2026-27-regular-r12-gb-eng-sunderland-gb-eng-tottenham-hotspur 0-2 FT
+
+## 2026-11-29 (2026-11-29T18:35:00Z)
+- 3 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result uae-super-cup-2026-27-final-ae-al-ain-ae-shabab-al-ahli 2-1 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r12-gb-eng-brighton-gb-eng-newcastle-united added scorers to the confirmed result

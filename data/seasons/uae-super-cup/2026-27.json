@@ -16,8 +16,15 @@
    "away": "ae-shabab-al-ahli",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Mohammed bin Zayed Stadium",
@@ -30,9 +37,30 @@
    },
    "neutral": true,
    "sources": [
-    "https://www.albayan.ae/sports/uae-stadiums/1559232",
-    "https://www.alkhaleej.ae/2026-05-22/رياضة/رياضة-الإمارات/سيف-بن-زايد-يتوج-العين-بأغلى-الكؤوس"
-   ]
+    "https://www.uaeproleague.ae/en/fixtures/fd519d50-cd13-11f1-8243-dbdea248d8dc",
+    "https://www.albayan.ae/sports/uae-stadiums/1568391"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Houssine Rahimi",
+     "type": "goal"
+    },
+    {
+     "minute": 13,
+     "side": "away",
+     "player": "Saeid Ezatolahi",
+     "type": "goal"
+    },
+    {
+     "minute": 53,
+     "side": "home",
+     "player": "Rafael Vila",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-29T18:38:50.131Z"
   }
  ]
 }
