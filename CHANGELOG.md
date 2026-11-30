@@ -5032,3 +5032,19 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r11-de-borussia-dortmund-de-bayer-leverkusen 1-2 FT
   - ✓ result bundesliga-2026-27-regular-r11-de-tsg-hoffenheim-de-fc-augsburg 0-4 FT
   - ✓ result serie-a-2026-27-regular-r13-it-roma-it-monza 4-0 FT
+
+## 2026-11-30 (2026-11-30T01:36:00Z)
+- 13 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r12-gb-eng-ipswich-town-gb-eng-aston-villa 2-2 FT
+  - ✓ result serie-a-2026-27-regular-r13-it-como-it-juventus 3-0 FT
+  - ✓ result epl-2026-27-regular-r12-gb-eng-nottingham-forest-gb-eng-chelsea added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r12-gb-eng-arsenal-gb-eng-manchester-city added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r12-gb-eng-manchester-united-gb-eng-brentford added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r12-gb-eng-sunderland-gb-eng-tottenham-hotspur added scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r14-es-real-madrid-es-alaves added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r14-es-malaga-es-athletic-club added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r14-es-elche-es-atletico-madrid added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r14-es-real-betis-es-rayo-vallecano added half-time and scorers to the confirmed result
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-qadsiah-sa-al-fayha added half-time and scorers to the confirmed result
+  - ✓ table-check epl overall reference table epl overall (20 rows)
+  - ✓ table-check laliga overall reference table laliga overall (20 rows)

@@ -1,0 +1,653 @@
+{
+ "run": "2026-11-30T01:36:00Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r12-gb-eng-ipswich-town-gb-eng-aston-villa",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "ht": [
+    1,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 16,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Emersonn",
+     "type": "goal"
+    },
+    {
+     "minute": 27,
+     "side": "away",
+     "player": "João Gomes",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Leif Davis",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/aston-villa-ipswich-9-109-7",
+    "https://www.skysports.com/football/ipswich-town-vs-aston-villa/559559",
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "serie-a-2026-27-regular-r13-it-como-it-juventus",
+   "status": "FT",
+   "score": [
+    3,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Nico Paz",
+     "type": "goal",
+     "extra": 1
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "T Douvikas",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "T Douvikas",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/como-vs-juventus/556367",
+    "https://365scores.com/ar/news/magazine/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D8%B6%D8%AF-%D9%83%D9%88%D9%85%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-1"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r12-gb-eng-nottingham-forest-gb-eng-chelsea",
+   "status": "FT",
+   "score": [
+    3,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Igor Jesus",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "M Gibbs-White",
+     "type": "penalty"
+    },
+    {
+     "minute": 54,
+     "side": "away",
+     "player": "E Emegha",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "M Gibbs-White",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "E Emegha",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/nottingham-forest-vs-chelsea/live/559562"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r12-gb-eng-arsenal-gb-eng-manchester-city",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "E Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "K Havertz",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "away",
+     "player": "E Fernández",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "J Timber",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r12-gb-eng-manchester-united-gb-eng-brentford",
+   "status": "FT",
+   "score": [
+    0,
+    4
+   ],
+   "goals": [
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "C Wilson",
+     "type": "goal"
+    },
+    {
+     "minute": 32,
+     "side": "away",
+     "player": "C Wilson",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "away",
+     "player": "K Ajer",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "K Schade",
+     "type": "goal",
+     "extra": 1
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r12-gb-eng-sunderland-gb-eng-tottenham-hotspur",
+   "status": "FT",
+   "score": [
+    0,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "J Maddison",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "J Maddison",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/4847608270908452232"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r14-es-real-madrid-es-alaves",
+   "status": "FT",
+   "score": [
+    1,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 22,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "away",
+     "player": "Ángel Pérez",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "home",
+     "player": "Kylian Mbappé",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-deportivo-alaves-14"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r14-es-malaga-es-athletic-club",
+   "status": "FT",
+   "score": [
+    3,
+    4
+   ],
+   "ht": [
+    1,
+    4
+   ],
+   "goals": [
+    {
+     "minute": 27,
+     "side": "away",
+     "player": "Oihan Sancet",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Alex Berenguer",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Jens Cajuste",
+     "type": "goal"
+    },
+    {
+     "minute": 38,
+     "side": "away",
+     "player": "Nico Williams",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Hugo Rincón",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Adrián Niño",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Adrián Niño",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-athletic-club-14"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r14-es-elche-es-atletico-madrid",
+   "status": "FT",
+   "score": [
+    2,
+    3
+   ],
+   "ht": [
+    1,
+    3
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "Alejandro Grimaldo",
+     "type": "penalty"
+    },
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "Lee Kang-In",
+     "type": "goal"
+    },
+    {
+     "minute": 26,
+     "side": "home",
+     "player": "Martim Neto",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "away",
+     "player": "Julián Álvarez",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Buba Sangaré",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-elche-cf-atletico-de-madrid-14"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r14-es-real-betis-es-rayo-vallecano",
+   "status": "FT",
+   "score": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Jorge de Frutos",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-real-betis-rayo-vallecano-14"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "saudi-pro-league-2026-27-regular-r13-sa-al-qadsiah-sa-al-fayha",
+   "status": "FT",
+   "score": [
+    2,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 71,
+     "side": "home",
+     "player": "Turki Al-Ammar",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Mohammed Abu Al-Shamat",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-feiha-qadisiya-8947-20733-649"
+   ]
+  },
+  {
+   "op": "table-check",
+   "competition": "epl",
+   "season": "2026-27",
+   "table": "overall",
+   "asOf": "2026-11-29T19:00:00Z",
+   "rows": [
+    {
+     "team": "gb-eng-arsenal",
+     "played": 12,
+     "points": 29
+    },
+    {
+     "team": "gb-eng-manchester-city",
+     "played": 12,
+     "points": 23
+    },
+    {
+     "team": "gb-eng-brighton",
+     "played": 12,
+     "points": 22
+    },
+    {
+     "team": "gb-eng-liverpool",
+     "played": 12,
+     "points": 22
+    },
+    {
+     "team": "gb-eng-bournemouth",
+     "played": 12,
+     "points": 21
+    },
+    {
+     "team": "gb-eng-brentford",
+     "played": 12,
+     "points": 20
+    },
+    {
+     "team": "gb-eng-leeds-united",
+     "played": 12,
+     "points": 20
+    },
+    {
+     "team": "gb-eng-tottenham-hotspur",
+     "played": 12,
+     "points": 18
+    },
+    {
+     "team": "gb-eng-hull-city",
+     "played": 12,
+     "points": 17
+    },
+    {
+     "team": "gb-eng-everton",
+     "played": 12,
+     "points": 17
+    },
+    {
+     "team": "gb-eng-chelsea",
+     "played": 12,
+     "points": 16
+    },
+    {
+     "team": "gb-eng-newcastle-united",
+     "played": 12,
+     "points": 16
+    },
+    {
+     "team": "gb-eng-aston-villa",
+     "played": 12,
+     "points": 15
+    },
+    {
+     "team": "gb-eng-nottingham-forest",
+     "played": 12,
+     "points": 12
+    },
+    {
+     "team": "gb-eng-ipswich-town",
+     "played": 12,
+     "points": 12
+    },
+    {
+     "team": "gb-eng-coventry-city",
+     "played": 12,
+     "points": 12
+    },
+    {
+     "team": "gb-eng-fulham",
+     "played": 12,
+     "points": 11
+    },
+    {
+     "team": "gb-eng-sunderland",
+     "played": 12,
+     "points": 9
+    },
+    {
+     "team": "gb-eng-manchester-united",
+     "played": 12,
+     "points": 8
+    },
+    {
+     "team": "gb-eng-crystal-palace",
+     "played": 12,
+     "points": 7
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/crystal-palace-vs-hull-city/table/6112493048465967232"
+   ]
+  },
+  {
+   "op": "table-check",
+   "competition": "laliga",
+   "season": "2026-27",
+   "table": "overall",
+   "asOf": "2026-11-29T12:00:00Z",
+   "rows": [
+    {
+     "team": "es-barcelona",
+     "played": 13,
+     "points": 36
+    },
+    {
+     "team": "es-atletico-madrid",
+     "played": 14,
+     "points": 34
+    },
+    {
+     "team": "es-real-madrid",
+     "played": 14,
+     "points": 33
+    },
+    {
+     "team": "es-real-betis",
+     "played": 14,
+     "points": 27
+    },
+    {
+     "team": "es-real-sociedad",
+     "played": 13,
+     "points": 22
+    },
+    {
+     "team": "es-racing-santander",
+     "played": 14,
+     "points": 20
+    },
+    {
+     "team": "es-athletic-club",
+     "played": 13,
+     "points": 19
+    },
+    {
+     "team": "es-alaves",
+     "played": 14,
+     "points": 19
+    },
+    {
+     "team": "es-sevilla",
+     "played": 13,
+     "points": 19
+    },
+    {
+     "team": "es-villarreal",
+     "played": 13,
+     "points": 15
+    },
+    {
+     "team": "es-espanyol",
+     "played": 13,
+     "points": 15
+    },
+    {
+     "team": "es-deportivo-la-coruna",
+     "played": 13,
+     "points": 15
+    },
+    {
+     "team": "es-rayo-vallecano",
+     "played": 13,
+     "points": 15
+    },
+    {
+     "team": "es-osasuna",
+     "played": 13,
+     "points": 15
+    },
+    {
+     "team": "es-celta-vigo",
+     "played": 13,
+     "points": 13
+    },
+    {
+     "team": "es-levante",
+     "played": 14,
+     "points": 12
+    },
+    {
+     "team": "es-valencia",
+     "played": 13,
+     "points": 12
+    },
+    {
+     "team": "es-getafe",
+     "played": 13,
+     "points": 12
+    },
+    {
+     "team": "es-elche",
+     "played": 14,
+     "points": 11
+    },
+    {
+     "team": "es-malaga",
+     "played": 14,
+     "points": 5
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/standing"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

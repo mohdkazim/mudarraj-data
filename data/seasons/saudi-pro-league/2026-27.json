@@ -5195,15 +5195,34 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-feiha-qadisiya-8947-20733-649"
    ],
-   "updatedAt": "2026-11-28T01:49:55.095Z"
+   "updatedAt": "2026-11-28T01:49:55.095Z",
+   "goals": [
+    {
+     "minute": 71,
+     "side": "home",
+     "player": "Turki Al-Ammar",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Mohammed Abu Al-Shamat",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-ittihad-sa-neom",

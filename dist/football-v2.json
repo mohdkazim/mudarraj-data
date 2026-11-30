@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-29T21:42:06.111Z",
+ "generatedAt": "2026-11-30T01:51:24.871Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1053,
-  "pending": 1
+  "results": 1055,
+  "pending": 0
  },
  "teams": [
   {
@@ -72317,7 +72317,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -72332,9 +72336,24 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-feiha-qadisiya-8947-20733-649"
    ],
    "updatedAt": "2026-11-28T01:49:55.095Z",
+   "goals": [
+    {
+     "minute": 71,
+     "side": "home",
+     "player": "Turki Al-Ammar",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Mohammed Abu Al-Shamat",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -72540,9 +72559,42 @@
    "sources": [
     "https://www.365scores.com/fr/football/match/premier-league-7/chelsea-nottingham-forest-29-106-7",
     "https://www.arabnews.com/football/chelsea-suffer-third-successive-loss-as-gibbs-white-grabs-double-for-nottingham-forest-3014324",
-    "https://www.skysports.com/football/news/13613199/nottingham-forest-3-2-chelsea-morgan-gibbs-white-brace-heaps-pressure-on-xabi-alonso-as-wesley-fofana-is-booed"
+    "https://www.skysports.com/football/news/13613199/nottingham-forest-3-2-chelsea-morgan-gibbs-white-brace-heaps-pressure-on-xabi-alonso-as-wesley-fofana-is-booed",
+    "https://www.skysports.com/football/nottingham-forest-vs-chelsea/live/559562"
    ],
    "updatedAt": "2026-11-28T01:49:55.095Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Igor Jesus",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "M Gibbs-White",
+     "type": "penalty"
+    },
+    {
+     "minute": 54,
+     "side": "away",
+     "player": "E Emegha",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "M Gibbs-White",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "E Emegha",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -72674,7 +72726,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -72689,9 +72745,18 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/en-us/football/match/laliga-11/atletico-madrid-elche-134-156-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/atletico-madrid-elche-134-156-11",
+    "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-real-betis-rayo-vallecano-14"
    ],
    "updatedAt": "2026-11-28T19:42:39.802Z",
+   "goals": [
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Jorge de Frutos",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -73196,9 +73261,37 @@
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
     "https://www.skysports.com/football/man-utd-vs-brentford/report/559561",
-    "https://gulfnews.com/sport/football/man-utd-thrashed-4-0-by-brentford-inpochettinos-home-debut-1.500764489"
+    "https://gulfnews.com/sport/football/man-utd-thrashed-4-0-by-brentford-inpochettinos-home-debut-1.500764489",
+    "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561"
    ],
    "updatedAt": "2026-11-28T17:43:14.999Z",
+   "goals": [
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "C Wilson",
+     "type": "goal"
+    },
+    {
+     "minute": 32,
+     "side": "away",
+     "player": "C Wilson",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "away",
+     "player": "K Ajer",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "K Schade",
+     "type": "goal",
+     "extra": 1
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -73220,7 +73313,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 4
+    "away": 4,
+    "ht": [
+     1,
+     4
+    ]
    },
    "venue": {
     "name": {
@@ -73235,13 +73332,58 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426"
+    "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-athletic-club-14"
    ],
    "updatedAt": "2026-11-28T20:37:42.244Z",
    "correction": {
     "reason": "Recorded 2-4 (HT 1-4) from a 365Scores copy; Sky Sports scores page shows Malaga 3 Athletic Club 4 FT and AFP (Arab News) reports Athletic edged Malaga 4-3. Half-time dropped until re-checked.",
     "at": "2026-11-28T20:37:42.244Z"
    },
+   "goals": [
+    {
+     "minute": 27,
+     "side": "away",
+     "player": "Oihan Sancet",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Alex Berenguer",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Jens Cajuste",
+     "type": "goal"
+    },
+    {
+     "minute": 38,
+     "side": "away",
+     "player": "Nico Williams",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Hugo Rincón",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Adrián Niño",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Adrián Niño",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -73391,8 +73533,15 @@
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Portman Road",
@@ -73405,9 +73554,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-11-01",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=12&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/premier-league-7/aston-villa-ipswich-9-109-7",
+    "https://www.skysports.com/football/ipswich-town-vs-aston-villa/559559",
+    "https://www.skysports.com/premier-league-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 16,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Emersonn",
+     "type": "goal"
+    },
+    {
+     "minute": 27,
+     "side": "away",
+     "player": "João Gomes",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Leif Davis",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-30T01:51:16.517Z",
    "venueFrom": "home-ground"
   },
   {
@@ -73429,7 +73606,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 3
+    "away": 3,
+    "ht": [
+     1,
+     3
+    ]
    },
    "venue": {
     "name": {
@@ -73444,9 +73625,42 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426"
+    "https://www.arabnews.com/football/atletico-edge-elche-to-maintain-liga-title-charge-3014426",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-elche-cf-atletico-de-madrid-14"
    ],
    "updatedAt": "2026-11-28T20:37:42.244Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "Alejandro Grimaldo",
+     "type": "penalty"
+    },
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "Lee Kang-In",
+     "type": "goal"
+    },
+    {
+     "minute": 26,
+     "side": "home",
+     "player": "Martim Neto",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "away",
+     "player": "Julián Álvarez",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Buba Sangaré",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -73578,7 +73792,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -73593,9 +73811,30 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/la-liga-scores-fixtures",
-    "https://www.arabnews.com/football/alaves-shock-real-madrid-as-bellingham-sent-off-for-diving-3014437"
+    "https://www.arabnews.com/football/alaves-shock-real-madrid-as-bellingham-sent-off-for-diving-3014437",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-deportivo-alaves-14"
    ],
    "updatedAt": "2026-11-29T01:46:31.162Z",
+   "goals": [
+    {
+     "minute": 22,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "away",
+     "player": "Ángel Pérez",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "home",
+     "player": "Kylian Mbappé",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -73969,9 +74208,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7"
+    "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
+    "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/4847608270908452232"
    ],
    "updatedAt": "2026-11-29T17:44:16.647Z",
+   "goals": [
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "J Maddison",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "J Maddison",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -74284,9 +74538,36 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures/2026-11-29",
-    "https://www.thenationalnews.com/sport/football/2026/11/29/man-city-fume-at-missing-out-on-blatant-penalty-as-arsenal-rescue-late-point/"
+    "https://www.thenationalnews.com/sport/football/2026/11/29/man-city-fume-at-missing-out-on-blatant-penalty-as-arsenal-rescue-late-point/",
+    "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554"
    ],
    "updatedAt": "2026-11-29T19:37:57.422Z",
+   "goals": [
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "E Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "K Havertz",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "away",
+     "player": "E Fernández",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "J Timber",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -74473,8 +74754,11 @@
    "away": "it-juventus",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Stadio Giuseppe Sinigaglia",
@@ -74487,9 +74771,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=37"
+    "https://www.skysports.com/football/como-vs-juventus/556367",
+    "https://365scores.com/ar/news/magazine/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D8%B6%D8%AF-%D9%83%D9%88%D9%85%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-1"
    ],
+   "goals": [
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Nico Paz",
+     "type": "goal",
+     "extra": 1
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "T Douvikas",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "T Douvikas",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-30T01:51:16.517Z",
    "venueFrom": "home-ground"
   },
   {
