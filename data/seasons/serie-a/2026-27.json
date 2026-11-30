@@ -6032,13 +6032,41 @@
    "away": "it-atalanta",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/lecce-atalanta-1-2-zalewski-due-assist-in-due-minuti/"
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "Eljif Elmas",
+     "type": "goal"
+    },
+    {
+     "minute": 6,
+     "side": "away",
+     "player": "Nikola Krstovic",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Medon Berisha",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-30T22:42:27.333Z"
   },
   {
    "id": "serie-a-2026-27-regular-r13-it-cagliari-it-ac-milan",
@@ -6054,13 +6082,25 @@
    "away": "it-ac-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/cagliari-milan-0-1-rabiot-decide-all-8-rossoneri-quarti/"
+   ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Adrien Rabiot",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-11-30T22:42:27.333Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-bologna-it-roma",

@@ -5048,3 +5048,8 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-qadsiah-sa-al-fayha added half-time and scorers to the confirmed result
   - ✓ table-check epl overall reference table epl overall (20 rows)
   - ✓ table-check laliga overall reference table laliga overall (20 rows)
+
+## 2026-12-01 (2026-11-30T22:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r13-it-lecce-it-atalanta 1-2 FT
+  - ✓ result serie-a-2026-27-regular-r13-it-cagliari-it-ac-milan 0-1 FT
