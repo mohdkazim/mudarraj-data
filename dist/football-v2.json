@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-01T01:49:29.548Z",
+ "generatedAt": "2026-12-01T12:38:03.516Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1059,
+  "results": 1062,
   "pending": 1
  },
  "teams": [
@@ -75054,8 +75054,11 @@
    "away": "vn-cong-an-ha-noi",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Kashiwa Soccer Stadium",
@@ -75068,9 +75071,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-kashiwa-reysol-jpn-5-0-cong-an-ha-noi-fc-vie"
    ],
+   "updatedAt": "2026-12-01T12:38:03.341Z",
    "venueFrom": "home-ground"
   },
   {
@@ -75089,8 +75092,11 @@
    "away": "au-newcastle-jets",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Noevir Stadium Kobe",
@@ -75103,9 +75109,17 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-vissel-kobe-jpn-1-0-newcastle-jets-fc-aus"
    ],
+   "goals": [
+    {
+     "minute": 44,
+     "side": "home",
+     "player": "Yuta Goke",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-01T12:38:03.341Z",
    "venueFrom": "home-ground"
   },
   {
@@ -75124,8 +75138,11 @@
    "away": "cn-shanghai-port",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Steelyard Stadium",
@@ -75138,9 +75155,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-fc-pohang-steelers-kor-2-1-shanghai-port-fc-chn"
    ],
+   "goals": [
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "An Jae-jun",
+     "type": "goal"
+    },
+    {
+     "minute": 23,
+     "side": "home",
+     "player": "An Jae-jun",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "away",
+     "player": "Jaume Grau",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-01T12:38:03.341Z",
    "venueFrom": "home-ground"
   },
   {

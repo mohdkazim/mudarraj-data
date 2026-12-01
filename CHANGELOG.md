@@ -5066,3 +5066,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah kick-off 2026-12-15T14:50:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad kick-off 2026-12-17T14:45:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly kick-off 2026-12-18T17:30:00Z
+
+## 2026-12-01 (2026-12-01T12:35:00Z)
+- 3 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result acle-2026-27-league-east-geast-r06-jp-kashiwa-reysol-vn-cong-an-ha-noi 5-0 FT
+  - ✓ result acle-2026-27-league-east-geast-r06-jp-vissel-kobe-au-newcastle-jets 1-0 FT
+  - ✓ result acle-2026-27-league-east-geast-r06-kr-pohang-steelers-cn-shanghai-port 2-1 FT
