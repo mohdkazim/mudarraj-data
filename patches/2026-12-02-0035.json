@@ -1,0 +1,24 @@
+{
+  "run": "2026-12-01T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-holstein-kiel-de-fc-koln", "status": "FT", "score": [5,2], "ht": [2,1],
+      "goals": [
+        { "minute": 7, "side": "home", "player": "Gyan de Regt", "type": "goal" },
+        { "minute": 9, "side": "home", "player": "Jonas Therkelsen", "type": "goal" },
+        { "minute": 17, "side": "away", "player": "Said El Mala", "type": "penalty" },
+        { "minute": 50, "side": "away", "player": "Linton Maina", "type": "goal" },
+        { "minute": 63, "side": "home", "player": "Gyan de Regt", "type": "goal" },
+        { "minute": 68, "side": "home", "player": "Gyan de Regt", "type": "goal" },
+        { "minute": 87, "side": "home", "player": "Phil Harres", "type": "penalty" }
+      ],
+      "sources": ["https://www.dfb.de/news/furiose-stoerche-kiel-schlaegt-koeln-deutlich/"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-vfb-stuttgart-de-dynamo-dresden", "status": "FT", "score": [2,1], "ht": [1,1],
+      "goals": [
+        { "minute": 22, "side": "home", "player": "Chris Führich", "type": "goal" },
+        { "minute": 45, "extra": 2, "side": "away", "player": "Thomas Keller", "type": "penalty" },
+        { "minute": 53, "side": "home", "player": "Bilal El Khannouss", "type": "goal" }
+      ],
+      "sources": ["https://www.dfb.de/news/furiose-stoerche-kiel-schlaegt-koeln-deutlich/"] }
+  ],
+  "unconfirmed": []
+}

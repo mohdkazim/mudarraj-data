@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-01T14:37:25.158Z",
+ "generatedAt": "2026-12-01T20:37:00.462Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1065,
+  "results": 1067,
   "pending": 1
  },
  "teams": [
@@ -75345,14 +75345,65 @@
    "away": "de-fc-koln",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 2,
+    "ht": [
+     2,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/furiose-stoerche-kiel-schlaegt-koeln-deutlich/"
+   ],
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "Gyan de Regt",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Jonas Therkelsen",
+     "type": "goal"
+    },
+    {
+     "minute": 17,
+     "side": "away",
+     "player": "Said El Mala",
+     "type": "penalty"
+    },
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "Linton Maina",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Gyan de Regt",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Gyan de Regt",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "home",
+     "player": "Phil Harres",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-01T20:36:53.846Z"
   },
   {
    "competition": "dfb-pokal",
@@ -75370,14 +75421,42 @@
    "away": "de-dynamo-dresden",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/furiose-stoerche-kiel-schlaegt-koeln-deutlich/"
+   ],
+   "goals": [
+    {
+     "minute": 22,
+     "side": "home",
+     "player": "Chris Führich",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "away",
+     "player": "Thomas Keller",
+     "type": "penalty"
+    },
+    {
+     "minute": 53,
+     "side": "home",
+     "player": "Bilal El Khannouss",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-01T20:36:53.846Z"
   },
   {
    "competition": "dfb-pokal",
