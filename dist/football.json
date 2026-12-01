@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-01T12:38:03.516Z",
+ "generatedAt": "2026-12-01T14:37:25.158Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 861,
-  "results": 627,
+  "results": 630,
   "pending": 1
  },
  "teams": [
@@ -48363,8 +48363,11 @@
    "away": "th-ratchaburi",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Workers' Stadium",
@@ -48377,9 +48380,17 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-beijing-fc-chn-v-ratchaburi-fc-tha-1"
    ],
+   "goals": [
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "Phongsakon Sangkasopha",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-01T14:37:25.009Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48398,8 +48409,11 @@
    "away": "kr-daejeon-hana-citizen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Sultan Ibrahim Stadium",
@@ -48412,9 +48426,35 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-johor-darul-ta%E2%80%99zim-mas-3-1-daejeon-hana-citizen-fc-kor"
    ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "home",
+     "player": "Oscar Arribas",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "Joao Victor",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Stoichkov",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Guilherme",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-01T14:37:25.009Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48433,8 +48473,11 @@
    "away": "jp-kyoto-sanga",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Chang Arena",
@@ -48447,9 +48490,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261201",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn"
    ],
+   "updatedAt": "2026-12-01T14:37:25.009Z",
    "venueFrom": "home-ground"
   },
   {

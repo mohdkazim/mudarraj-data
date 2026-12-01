@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-01T14:35:53Z",
+  "changes": [
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-cn-beijing-guoan-th-ratchaburi", "status": "FT", "score": [0,1],
+      "goals": [ { "minute": 19, "side": "away", "player": "Phongsakon Sangkasopha", "type": "goal" } ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-beijing-fc-chn-v-ratchaburi-fc-tha-1"] },
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-th-buriram-united-jp-kyoto-sanga", "status": "FT", "score": [1,0],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn"] },
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-my-johor-darul-ta-zim-kr-daejeon-hana-citizen", "status": "FT", "score": [3,1],
+      "goals": [
+        { "minute": 3, "side": "home", "player": "Oscar Arribas", "type": "goal" },
+        { "minute": 35, "side": "away", "player": "Joao Victor", "type": "goal" },
+        { "minute": 70, "side": "home", "player": "Stoichkov", "type": "goal" },
+        { "minute": 80, "side": "home", "player": "Guilherme", "type": "goal" } ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-johor-darul-ta%E2%80%99zim-mas-3-1-daejeon-hana-citizen-fc-kor"] }
+  ],
+  "unconfirmed": []
+}

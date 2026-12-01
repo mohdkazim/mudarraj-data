@@ -5072,3 +5072,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acle-2026-27-league-east-geast-r06-jp-kashiwa-reysol-vn-cong-an-ha-noi 5-0 FT
   - ✓ result acle-2026-27-league-east-geast-r06-jp-vissel-kobe-au-newcastle-jets 1-0 FT
   - ✓ result acle-2026-27-league-east-geast-r06-kr-pohang-steelers-cn-shanghai-port 2-1 FT
+
+## 2026-12-01 (2026-12-01T14:35:53Z)
+- 3 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result acle-2026-27-league-east-geast-r06-cn-beijing-guoan-th-ratchaburi 0-1 FT
+  - ✓ result acle-2026-27-league-east-geast-r06-th-buriram-united-jp-kyoto-sanga 1-0 FT
+  - ✓ result acle-2026-27-league-east-geast-r06-my-johor-darul-ta-zim-kr-daejeon-hana-citizen 3-1 FT
