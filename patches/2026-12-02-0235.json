@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-01T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "coppa-italia-2026-27-r16-it-inter-milan-it-genoa", "status": "FT", "score": [1,0],
+      "goals": [ { "minute": 33, "side": "home", "player": "Benjamin Pavard", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/inter-genoa-1-0-pavard-decide-nerazzurri-ai-quarti-di-coppa-italia/"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r13-gb-eng-coventry-city-gb-eng-ipswich-town", "claim": "2-0",
+      "sources": ["https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568"] }
+  ]
+}

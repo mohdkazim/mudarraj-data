@@ -5083,3 +5083,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result dfb-pokal-2026-27-r16-de-holstein-kiel-de-fc-koln 5-2 FT
   - ✓ result dfb-pokal-2026-27-r16-de-vfb-stuttgart-de-dynamo-dresden 2-1 FT
+
+## 2026-12-02 (2026-12-01T22:35:00Z)
+- 1 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result coppa-italia-2026-27-r16-it-inter-milan-it-genoa 1-0 FT

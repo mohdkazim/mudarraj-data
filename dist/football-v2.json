@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-01T20:37:00.462Z",
+ "generatedAt": "2026-12-01T22:42:10.542Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1067,
-  "pending": 1
+  "results": 1068,
+  "pending": 2
  },
  "teams": [
   {
@@ -75524,13 +75524,25 @@
    "away": "it-genoa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-   ]
+    "https://www.365scores.com/it/news/serie-a/inter-genoa-1-0-pavard-decide-nerazzurri-ai-quarti-di-coppa-italia/"
+   ],
+   "goals": [
+    {
+     "minute": 33,
+     "side": "home",
+     "player": "Benjamin Pavard",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-01T22:42:10.380Z"
   },
   {
    "competition": "epl",
