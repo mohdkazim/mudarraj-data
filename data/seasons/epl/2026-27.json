@@ -5533,9 +5533,43 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556"
    ],
-   "updatedAt": "2026-11-29T17:44:16.647Z"
+   "updatedAt": "2026-11-29T17:44:16.647Z",
+   "goals": [
+    {
+     "minute": 38,
+     "side": "away",
+     "player": "O McBurnie",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "away",
+     "player": "S Thomas",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "R Slater",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "J Strand Larsen",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "A Wharton",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r12-gb-eng-fulham-gb-eng-bournemouth",

@@ -6820,15 +6820,22 @@
    "away": "es-villarreal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+   ],
+   "updatedAt": "2026-12-01T01:49:29.387Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-real-sociedad-es-sevilla",
@@ -6844,14 +6851,22 @@
    "away": "es-sevilla",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.laliga.com/en-GB/clubs/real-sociedad/next-matches"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11"
+   ],
+   "updatedAt": "2026-12-01T01:49:29.387Z"
   },
   {
    "id": "laliga-2026-27-regular-r14-es-espanyol-es-getafe",

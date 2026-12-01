@@ -1,0 +1,37 @@
+{
+  "run": "2026-12-01T01:37:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-celta-vigo-es-villarreal", "status": "FT", "score": [1,2], "ht": [1,1],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results", "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-real-sociedad-es-sevilla", "status": "FT", "score": [2,4], "ht": [0,2],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results", "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r13-sa-al-hazem-sa-al-nassr", "status": "FT", "score": [0,1], "ht": [0,1],
+      "goals": [ { "minute": 26, "side": "away", "player": "Samú Costa", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/en-us/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649"] },
+    { "op": "result", "match": "epl-2026-27-regular-r12-gb-eng-crystal-palace-gb-eng-hull-city", "status": "FT", "score": [2,3],
+      "goals": [
+        { "minute": 38, "side": "away", "player": "O McBurnie", "type": "goal" },
+        { "minute": 48, "side": "away", "player": "S Thomas", "type": "goal" },
+        { "minute": 80, "side": "away", "player": "R Slater", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "J Strand Larsen", "type": "goal" },
+        { "minute": 90, "extra": 5, "side": "home", "player": "A Wharton", "type": "goal" } ],
+      "sources": ["https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha", "kickoff": "2026-12-17T17:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-uk/football/match/mbs-league-649/abha-club-al-hilal-riyadh-5457-14898-649"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq", "kickoff": "2026-12-15T17:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood", "kickoff": "2026-12-16T14:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah", "kickoff": "2026-12-15T14:50:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad", "kickoff": "2026-12-17T14:45:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-uk/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-8593-12135-649"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly", "kickoff": "2026-12-18T17:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649"] }
+  ],
+  "unconfirmed": [
+    { "match": "laliga-2026-27-regular-r14-es-espanyol-es-getafe", "claim": "0-0",
+      "note": "365Scores sidebar (on the Celta v Villarreal page) shows Espanyol 0-0 Getafe Final; the match page itself and laliga.com results not yet updated; Sky page captured at 77' 0-0",
+      "sources": ["https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"] }
+  ]
+}

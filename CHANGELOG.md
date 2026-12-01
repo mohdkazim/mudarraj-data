@@ -5053,3 +5053,16 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r13-it-lecce-it-atalanta 1-2 FT
   - ✓ result serie-a-2026-27-regular-r13-it-cagliari-it-ac-milan 0-1 FT
+
+## 2026-12-01 (2026-12-01T01:37:00Z)
+- 10 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r14-es-celta-vigo-es-villarreal 1-2 FT
+  - ✓ result laliga-2026-27-regular-r14-es-real-sociedad-es-sevilla 2-4 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r13-sa-al-hazem-sa-al-nassr added half-time and scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r12-gb-eng-crystal-palace-gb-eng-hull-city added scorers to the confirmed result
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha kick-off 2026-12-17T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq kick-off 2026-12-15T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood kick-off 2026-12-16T14:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah kick-off 2026-12-15T14:50:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad kick-off 2026-12-17T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly kick-off 2026-12-18T17:30:00Z

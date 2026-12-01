@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-11-30T22:42:27.527Z",
+ "generatedAt": "2026-12-01T01:49:29.548Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1974,
-  "results": 1057,
-  "pending": 0
+  "results": 1059,
+  "pending": 1
  },
  "teams": [
   {
@@ -72687,7 +72687,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -72705,6 +72709,14 @@
     "https://www.365scores.com/en-us/football/match/saudi-league-649/al-hazm-al-nassr-fc-riyadh-7549-14895-649"
    ],
    "updatedAt": "2026-11-28T16:37:45.983Z",
+   "goals": [
+    {
+     "minute": 26,
+     "side": "away",
+     "player": "Samú Costa",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -74109,9 +74121,43 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/pt/football/match/premier-league-7/crystal-palace-hull-city-10-11-7",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556"
    ],
    "updatedAt": "2026-11-29T17:44:16.647Z",
+   "goals": [
+    {
+     "minute": 38,
+     "side": "away",
+     "player": "O McBurnie",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "away",
+     "player": "S Thomas",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "R Slater",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "J Strand Larsen",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "A Wharton",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -74656,8 +74702,15 @@
    "away": "es-villarreal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Abanca-Balaídos",
@@ -74670,10 +74723,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
    ],
+   "updatedAt": "2026-12-01T01:49:29.387Z",
    "venueFrom": "home-ground"
   },
   {
@@ -74814,8 +74867,15 @@
    "away": "es-sevilla",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Reale Arena",
@@ -74828,9 +74888,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.laliga.com/en-GB/clubs/real-sociedad/next-matches"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11"
    ],
+   "updatedAt": "2026-12-01T01:49:29.387Z",
    "venueFrom": "home-ground"
   },
   {
@@ -76273,143 +76334,6 @@
   {
    "competition": "saudi-pro-league",
    "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-ahli-saudi",
-   "away": "sa-al-ettifaq",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "King Abdullah Sports City Stadium",
-     "ar": "استاد مدينة الملك عبدالله الرياضية"
-    },
-    "city": {
-     "en": "Jeddah",
-     "ar": "جدة"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-fateh",
-   "away": "sa-al-kholood",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Maydan Tamweel Aloula",
-     "ar": "ميدان تمويل الأولى"
-    },
-    "city": {
-     "en": "Al Ahsa",
-     "ar": "الأحساء"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-hazem",
-   "away": "sa-al-qadsiah",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al Hazem Club Stadium",
-     "ar": "ملعب نادي الحزم"
-    },
-    "city": {
-     "en": "Ar Rass",
-     "ar": "الرس"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-hilal",
-   "away": "sa-abha",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Kingdom Arena",
-     "ar": "المملكة أرينا"
-    },
-    "city": {
-     "en": "Riyadh",
-     "ar": "الرياض"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah",
    "stage": {
     "key": "regular",
@@ -76444,40 +76368,6 @@
   {
    "competition": "saudi-pro-league",
    "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-riyadh",
-   "away": "sa-al-ittihad",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Prince Faisal bin Fahd Sports City",
-     "ar": "ملعب مدينة الأمير فيصل بن فهد الرياضية"
-    },
-    "city": {
-     "en": "Riyadh",
-     "ar": "الرياض"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom",
    "stage": {
     "key": "regular",
@@ -76501,40 +76391,6 @@
     "city": {
      "en": "Riyadh",
      "ar": "الرياض"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-taawoun",
-   "away": "sa-al-faisaly",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Wolves Park",
-     "ar": "وولفز بارك"
-    },
-    "city": {
-     "en": "Buraidah",
-     "ar": "بريدة"
     }
    },
    "neutral": false,
@@ -81340,6 +81196,77 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-15T14:50:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-hazem",
+   "away": "sa-al-qadsiah",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al Hazem Club Stadium",
+     "ar": "ملعب نادي الحزم"
+    },
+    "city": {
+     "en": "Ar Rass",
+     "ar": "الرس"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
+    "https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-15T17:30:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-ahli-saudi",
+   "away": "sa-al-ettifaq",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "King Abdullah Sports City Stadium",
+     "ar": "استاد مدينة الملك عبدالله الرياضية"
+    },
+    "city": {
+     "en": "Jeddah",
+     "ar": "جدة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "coppa-italia",
    "season": "2026-27",
    "id": "coppa-italia-2026-27-r16-it-bologna-it-palermo",
@@ -81362,6 +81289,41 @@
    "sources": [
     "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
    ]
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-16T14:30:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-fateh",
+   "away": "sa-al-kholood",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Maydan Tamweel Aloula",
+     "ar": "ميدان تمويل الأولى"
+    },
+    "city": {
+     "en": "Al Ahsa",
+     "ar": "الأحساء"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "saudi-pro-league",
@@ -81422,6 +81384,111 @@
    "sources": [
     "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
    ]
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-17T14:45:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-riyadh",
+   "away": "sa-al-ittihad",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Prince Faisal bin Fahd Sports City",
+     "ar": "ملعب مدينة الأمير فيصل بن فهد الرياضية"
+    },
+    "city": {
+     "en": "Riyadh",
+     "ar": "الرياض"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-8593-12135-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-17T17:30:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-hilal",
+   "away": "sa-abha",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Kingdom Arena",
+     "ar": "المملكة أرينا"
+    },
+    "city": {
+     "en": "Riyadh",
+     "ar": "الرياض"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/en-uk/football/match/mbs-league-649/abha-club-al-hilal-riyadh-5457-14898-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-18T17:30:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-taawoun",
+   "away": "sa-al-faisaly",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Wolves Park",
+     "ar": "وولفز بارك"
+    },
+    "city": {
+     "en": "Buraidah",
+     "ar": "بريدة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "serie-a",
