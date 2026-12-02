@@ -3552,14 +3552,17 @@
    "away": "jp-gamba-osaka",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261202",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn"
+   ],
+   "updatedAt": "2026-12-02T13:37:27.591Z"
   },
   {
    "id": "acle-2026-27-league-east-geast-r06-th-port-fc-jp-kashima-antlers",

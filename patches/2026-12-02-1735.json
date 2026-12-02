@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-02T13:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acl2-2026-27-groups-ge-r06-kr-fc-seoul-au-melbourne-victory", "status": "FT", "score": [2,2],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-fc-seoul-kor-2-2-melbourne-victory-aus"] },
+    { "op": "result", "match": "acl2-2026-27-groups-ge-r06-vn-the-cong-viettel-id-persib-bandung", "status": "FT", "score": [0,1],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn"] },
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-kr-jeonbuk-hyundai-motors-jp-gamba-osaka", "status": "FT", "score": [1,0],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn"] }
+  ],
+  "unconfirmed": []
+}

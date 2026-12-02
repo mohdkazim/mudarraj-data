@@ -5104,3 +5104,9 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ fixture laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid added
   - ✓ fixture laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid added
+
+## 2026-12-02 (2026-12-02T13:35:00Z)
+- 3 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result acl2-2026-27-groups-ge-r06-kr-fc-seoul-au-melbourne-victory 2-2 FT
+  - ✓ result acl2-2026-27-groups-ge-r06-vn-the-cong-viettel-id-persib-bandung 0-1 FT
+  - ✓ result acle-2026-27-league-east-geast-r06-kr-jeonbuk-hyundai-motors-jp-gamba-osaka 1-0 FT

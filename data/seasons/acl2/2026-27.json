@@ -3265,14 +3265,17 @@
    "away": "au-melbourne-victory",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261202",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-fc-seoul-kor-2-2-melbourne-victory-aus"
+   ],
+   "updatedAt": "2026-12-02T13:37:27.591Z"
   },
   {
    "id": "acl2-2026-27-groups-ge-r06-vn-the-cong-viettel-id-persib-bandung",
@@ -3288,14 +3291,17 @@
    "away": "id-persib-bandung",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261202",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn"
+   ],
+   "updatedAt": "2026-12-02T13:37:27.591Z"
   },
   {
    "id": "acl2-2026-27-groups-gf-r06-au-adelaide-united-th-bg-pathum-united",
