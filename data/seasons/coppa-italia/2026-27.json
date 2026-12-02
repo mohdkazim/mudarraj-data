@@ -1443,13 +1443,36 @@
    "away": "it-cremonese",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-   ]
+    "https://www.365scores.com/en-us/football/league/coppa-italia-20",
+    "https://www.365scores.com/it/news/serie-a/como-cremonese-0-2-fellipe-jack-e-berti-firmano-il-colpo/"
+   ],
+   "goals": [
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "Fellipe Jack",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "away",
+     "player": "Tommaso Berti",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-02T22:42:51.568Z"
   },
   {
    "id": "coppa-italia-2026-27-r16-it-juventus-it-sassuolo",

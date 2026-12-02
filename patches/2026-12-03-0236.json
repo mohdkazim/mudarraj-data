@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-02T22:36:00Z",
+  "changes": [
+    { "op": "result", "match": "coppa-italia-2026-27-r16-it-como-it-cremonese", "status": "FT", "score": [0,2], "ht": [0,0],
+      "goals": [
+        { "minute": 70, "side": "away", "player": "Fellipe Jack", "type": "goal" },
+        { "minute": 88, "side": "away", "player": "Tommaso Berti", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/en-us/football/league/coppa-italia-20", "https://www.365scores.com/it/news/serie-a/como-cremonese-0-2-fellipe-jack-e-berti-firmano-il-colpo/"] }
+  ],
+  "unconfirmed": []
+}
