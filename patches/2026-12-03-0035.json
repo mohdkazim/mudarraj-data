@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-02T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-kaiserslautern-de-sc-freiburg", "status": "FT", "score": [1,2], "ht": [0,1],
+      "goals": [
+        { "minute": 42, "side": "away", "player": "Yuito Suzuki", "type": "goal" },
+        { "minute": 54, "side": "home", "player": "Ibrahim Kanaté", "type": "goal" },
+        { "minute": 71, "side": "away", "player": "Igor Matanović", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/1-fc-kaiserslautern-vs-sport-club-freiburg/liveticker",
+        "https://www.bundesliga.com/de/bundesliga/news/dfb-pokal-achtelfinale-mittwoch-2-dezember-spielberichte-40253"
+      ] }
+  ],
+  "unconfirmed": []
+}

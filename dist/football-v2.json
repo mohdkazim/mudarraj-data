@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-02T15:36:40.637Z",
+ "generatedAt": "2026-12-02T20:37:45.330Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1075,
+  "results": 1076,
   "pending": 1
  },
  "teams": [
@@ -75886,14 +75886,42 @@
    "away": "de-sc-freiburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/1-fc-kaiserslautern-vs-sport-club-freiburg/liveticker",
+    "https://www.bundesliga.com/de/bundesliga/news/dfb-pokal-achtelfinale-mittwoch-2-dezember-spielberichte-40253"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Yuito Suzuki",
+     "type": "goal"
+    },
+    {
+     "minute": 54,
+     "side": "home",
+     "player": "Ibrahim Kanaté",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "away",
+     "player": "Igor Matanović",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-02T20:37:45.133Z"
   },
   {
    "competition": "laliga",

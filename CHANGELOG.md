@@ -5115,3 +5115,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result acle-2026-27-league-east-geast-r06-th-port-fc-jp-kashima-antlers 1-1 FT
   - ✓ result acl2-2026-27-groups-ge-r06-vn-the-cong-viettel-id-persib-bandung added half-time and scorers to the confirmed result
+
+## 2026-12-03 (2026-12-02T20:35:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result dfb-pokal-2026-27-r16-de-kaiserslautern-de-sc-freiburg 1-2 FT
