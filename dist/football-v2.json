@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-02T20:37:45.330Z",
+ "generatedAt": "2026-12-02T21:39:40.593Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1076,
+  "results": 1078,
   "pending": 1
  },
  "teams": [
@@ -75861,14 +75861,31 @@
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "AET",
+   "score": {
+    "home": 4,
+    "away": 5,
+    "ht": [
+     1,
+     2
+    ],
+    "regular": [
+     3,
+     3
+    ],
+    "et": [
+     1,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-4-5-rb-leipzig-nkunku-dfb-cup-classic-40255",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-02",
+    "https://www.365scores.com/en-us/football/match/dfb-pokal-28/bayer-leverkusen-rb-leipzig-333-7171-28#id=4888750"
+   ],
+   "updatedAt": "2026-12-02T21:39:40.440Z"
   },
   {
    "competition": "dfb-pokal",
@@ -75939,8 +75956,11 @@
    "away": "es-real-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Reale Arena",
@@ -75953,8 +75973,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-02",
+    "https://www.arabnews.com/football/real-madrid-bounce-back-with-4-0-win-at-sociedad-3014988",
+    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/"
    ],
+   "updatedAt": "2026-12-02T21:39:40.440Z",
    "venueFrom": "home-ground"
   },
   {

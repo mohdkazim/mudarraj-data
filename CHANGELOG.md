@@ -5119,3 +5119,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-03 (2026-12-02T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result dfb-pokal-2026-27-r16-de-kaiserslautern-de-sc-freiburg 1-2 FT
+
+## 2026-12-03 (2026-12-02T21:35:00Z)
+- 2 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result dfb-pokal-2026-27-r16-de-bayer-leverkusen-de-rb-leipzig 4-5 AET
+  - ✓ result laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid 0-4 FT

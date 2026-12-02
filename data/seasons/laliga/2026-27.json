@@ -6990,13 +6990,19 @@
    "away": "es-real-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
-   ]
+    "https://www.skysports.com/football-scores-fixtures/2026-12-02",
+    "https://www.arabnews.com/football/real-madrid-bounce-back-with-4-0-win-at-sociedad-3014988",
+    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/"
+   ],
+   "updatedAt": "2026-12-02T21:39:40.440Z"
   },
   {
    "id": "laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid",

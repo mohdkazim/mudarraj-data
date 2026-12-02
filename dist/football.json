@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-02T20:37:45.330Z",
+ "generatedAt": "2026-12-02T21:39:40.593Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 635,
+  "results": 636,
   "pending": 1
  },
  "teams": [
@@ -48812,8 +48812,11 @@
    "away": "es-real-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Reale Arena",
@@ -48826,8 +48829,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-02",
+    "https://www.arabnews.com/football/real-madrid-bounce-back-with-4-0-win-at-sociedad-3014988",
+    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/"
    ],
+   "updatedAt": "2026-12-02T21:39:40.440Z",
    "venueFrom": "home-ground"
   },
   {
