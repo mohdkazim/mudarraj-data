@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-01T22:42:10.542Z",
+ "generatedAt": "2026-12-02T01:46:16.889Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
-  "matches": 1974,
-  "results": 1068,
-  "pending": 2
+  "matches": 1976,
+  "results": 1071,
+  "pending": 1
  },
  "teams": [
   {
@@ -72183,42 +72183,6 @@
   {
    "competition": "saudi-pro-league",
    "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-neom",
-   "away": "sa-al-taawoun",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "King Khalid Sports City",
-     "ar": "مدينة الملك خالد الرياضية"
-    },
-    "city": {
-     "en": "Tabuk",
-     "ar": "تبوك"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah",
    "stage": {
     "key": "regular",
@@ -73975,7 +73939,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -73990,9 +73958,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14"
    ],
    "updatedAt": "2026-11-29T20:37:16.301Z",
+   "goals": [
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Rubén García",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "home",
+     "player": "Hugo Duro",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -74724,9 +74707,30 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14"
    ],
    "updatedAt": "2026-12-01T01:49:29.387Z",
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "penalty"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Ferran Jutglà",
+     "type": "goal"
+    },
+    {
+     "minute": 54,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -74889,9 +74893,49 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14"
    ],
    "updatedAt": "2026-12-01T01:49:29.387Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "away",
+     "player": "Félix Correia",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Rubén Vargas",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Luka Sucic",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Youssouf Fofana",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Dani Díaz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "away",
+     "player": "Isaac Romero",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -75018,8 +75062,11 @@
    "away": "es-getafe",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "RCDE Stadium",
@@ -75033,9 +75080,10 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-02T01:46:01.916Z",
    "venueFrom": "home-ground"
   },
   {
@@ -75310,7 +75358,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -75324,9 +75376,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/buriram-united-kyoto-2154-7747-623"
    ],
    "updatedAt": "2026-12-01T14:37:25.009Z",
+   "goals": [
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Alexandru Tudorie",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -75474,14 +75535,22 @@
    "away": "de-hertha-berlin",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 6,
+    "away": 1,
+    "ht": [
+     3,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/",
+    "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"
+   ],
+   "updatedAt": "2026-12-02T01:46:01.916Z"
   },
   {
    "competition": "dfb-pokal",
@@ -75499,14 +75568,42 @@
    "away": "de-darmstadt-98",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/",
+    "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"
+   ],
+   "goals": [
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "Milan Smit",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Itakura",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Fynn Lakenmacher",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-02T01:46:01.916Z"
   },
   {
    "competition": "coppa-italia",
@@ -75768,6 +75865,40 @@
     "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
     "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
    ]
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 23
+   },
+   "kickoff": "2026-12-02T18:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-real-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Reale Arena",
+     "ar": "ملعب ريالي أرينا"
+    },
+    "city": {
+     "en": "San Sebastián",
+     "ar": "سان سيباستيان"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "epl",
@@ -76120,6 +76251,40 @@
    "sources": [
     "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
     "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 23
+   },
+   "kickoff": "2026-12-02T20:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-barcelona",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Spotify Camp Nou",
+     "ar": "ملعب سبوتيفاي كامب نو"
+    },
+    "city": {
+     "en": "Barcelona",
+     "ar": "برشلونة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
    "venueFrom": "home-ground"
   },
@@ -76529,40 +76694,6 @@
     "city": {
      "en": "Dammam",
      "ar": "الدمام"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-shabab",
-   "away": "sa-neom",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "SHG Arena",
-     "ar": "إس إتش جي أرينا"
-    },
-    "city": {
-     "en": "Riyadh",
-     "ar": "الرياض"
     }
    },
    "neutral": false,
@@ -79839,6 +79970,44 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-12T12:40:00Z",
+   "timeConfirmed": true,
+   "home": "sa-neom",
+   "away": "sa-al-taawoun",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "King Khalid Sports City",
+     "ar": "مدينة الملك خالد الرياضية"
+    },
+    "city": {
+     "en": "Tabuk",
+     "ar": "تبوك"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/football/team/neom-sc-55793",
+    "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-neom-sc-8941-55793-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "uae-pro-league",
    "season": "2026-27",
    "id": "uae-pro-league-2026-27-regular-r11-ae-al-ain-ae-hatta",
@@ -81494,6 +81663,42 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-16T14:45:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-shabab",
+   "away": "sa-neom",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "SHG Arena",
+     "ar": "إس إتش جي أرينا"
+    },
+    "city": {
+     "en": "Riyadh",
+     "ar": "الرياض"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/football/team/neom-sc-55793",
+    "https://www.365scores.com/football/match/saudi-league-649/al-shabab-riyadh-neom-sc-8945-55793-649"
    ],
    "venueFrom": "home-ground"
   },

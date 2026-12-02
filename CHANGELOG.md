@@ -5087,3 +5087,20 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-02 (2026-12-01T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result coppa-italia-2026-27-r16-it-inter-milan-it-genoa 1-0 FT
+
+## 2026-12-02 (2026-12-02T01:36:00Z)
+- 9 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r14-es-espanyol-es-getafe 0-0 FT
+  - ✓ result dfb-pokal-2026-27-r16-de-bayern-munich-de-hertha-berlin 6-1 FT
+  - ✓ result dfb-pokal-2026-27-r16-de-borussia-monchengladbach-de-darmstadt-98 1-2 FT
+  - ✓ result laliga-2026-27-regular-r14-es-valencia-es-osasuna added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r14-es-celta-vigo-es-villarreal added scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r14-es-real-sociedad-es-sevilla added scorers to the confirmed result
+  - ✓ result acle-2026-27-league-east-geast-r06-th-buriram-united-jp-kyoto-sanga added half-time and scorers to the confirmed result
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom kick-off 2026-12-16T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun kick-off 2026-12-12T12:40:00Z
+
+## 2026-12-02 (2026-12-02T01:36:00Z)
+- 2 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ fixture laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid added
+  - ✓ fixture laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid added

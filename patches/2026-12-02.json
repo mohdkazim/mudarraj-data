@@ -1,0 +1,47 @@
+{
+  "run": "2026-12-02T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-espanyol-es-getafe", "status": "FT", "score": [0,0], "goals": [],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14", "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-bayern-munich-de-hertha-berlin", "status": "FT", "score": [6,1], "ht": [3,1],
+      "sources": ["https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/", "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-borussia-monchengladbach-de-darmstadt-98", "status": "FT", "score": [1,2], "ht": [0,0],
+      "goals": [
+        { "minute": 50, "side": "away", "player": "Milan Smit", "type": "goal" },
+        { "minute": 59, "side": "home", "player": "Itakura", "type": "goal" },
+        { "minute": 83, "side": "away", "player": "Fynn Lakenmacher", "type": "goal" }
+      ],
+      "sources": ["https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/", "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-valencia-es-osasuna", "status": "FT", "score": [1,1], "ht": [0,0],
+      "goals": [
+        { "minute": 63, "side": "away", "player": "Rubén García", "type": "goal" },
+        { "minute": 74, "side": "home", "player": "Hugo Duro", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-celta-vigo-es-villarreal", "status": "FT", "score": [1,2], "ht": [1,1],
+      "goals": [
+        { "minute": 3, "side": "away", "player": "Georges Mikautadze", "type": "penalty" },
+        { "minute": 30, "side": "home", "player": "Ferran Jutglà", "type": "goal" },
+        { "minute": 54, "side": "away", "player": "Georges Mikautadze", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r14-es-real-sociedad-es-sevilla", "status": "FT", "score": [2,4], "ht": [0,2],
+      "goals": [
+        { "minute": 2, "side": "away", "player": "Félix Correia", "type": "goal" },
+        { "minute": 37, "side": "away", "player": "Rubén Vargas", "type": "goal" },
+        { "minute": 49, "side": "home", "player": "Luka Sucic", "type": "goal" },
+        { "minute": 84, "side": "away", "player": "Youssouf Fofana", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "Dani Díaz", "type": "goal" },
+        { "minute": 90, "extra": 6, "side": "away", "player": "Isaac Romero", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14"] },
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-th-buriram-united-jp-kyoto-sanga", "status": "FT", "score": [1,0], "ht": [0,0],
+      "goals": [ { "minute": 63, "side": "home", "player": "Alexandru Tudorie", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/football/match/afc-champions-league-elite-623/buriram-united-kyoto-2154-7747-623"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom", "kickoff": "2026-12-16T14:45:00Z", "timeConfirmed": true,
+      "sources": ["https://www.365scores.com/football/team/neom-sc-55793", "https://www.365scores.com/football/match/saudi-league-649/al-shabab-riyadh-neom-sc-8945-55793-649"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun", "kickoff": "2026-12-12T12:40:00Z", "timeConfirmed": true,
+      "sources": ["https://www.365scores.com/football/team/neom-sc-55793", "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-neom-sc-8941-55793-649"] }
+  ],
+  "unconfirmed": []
+}

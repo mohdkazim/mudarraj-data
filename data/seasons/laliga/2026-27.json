@@ -6730,15 +6730,34 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14"
    ],
-   "updatedAt": "2026-11-29T20:37:16.301Z"
+   "updatedAt": "2026-11-29T20:37:16.301Z",
+   "goals": [
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Rubén García",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "home",
+     "player": "Hugo Duro",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r14-es-deportivo-la-coruna-es-barcelona",
@@ -6833,9 +6852,30 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14"
    ],
-   "updatedAt": "2026-12-01T01:49:29.387Z"
+   "updatedAt": "2026-12-01T01:49:29.387Z",
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "penalty"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Ferran Jutglà",
+     "type": "goal"
+    },
+    {
+     "minute": 54,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r14-es-real-sociedad-es-sevilla",
@@ -6864,9 +6904,49 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14"
    ],
-   "updatedAt": "2026-12-01T01:49:29.387Z"
+   "updatedAt": "2026-12-01T01:49:29.387Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "away",
+     "player": "Félix Correia",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Rubén Vargas",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Luka Sucic",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Youssouf Fofana",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Dani Díaz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "away",
+     "player": "Isaac Romero",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r14-es-espanyol-es-getafe",
@@ -6882,14 +6962,62 @@
    "away": "es-getafe",
    "homePlaceholder": null,
    "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+   ],
+   "goals": [],
+   "updatedAt": "2026-12-02T01:46:01.916Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 23
+   },
+   "kickoff": "2026-12-02T18:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-real-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
    "status": "NS",
    "score": null,
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 23
+   },
+   "kickoff": "2026-12-02T20:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-barcelona",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ]
   },
   {

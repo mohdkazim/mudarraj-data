@@ -1,0 +1,10 @@
+{
+  "run": "2026-12-02T01:36:00Z",
+  "changes": [
+    { "op": "fixture", "competition": "laliga", "season": "2026-27", "stage": {"key":"regular","type":"league","round":23}, "home": "es-real-sociedad", "away": "es-real-madrid",
+      "kickoff": "2026-12-02T18:00:00Z", "timeConfirmed": true, "sources": ["https://www.laliga.com/en-GB/laliga-easports/results"] },
+    { "op": "fixture", "competition": "laliga", "season": "2026-27", "stage": {"key":"regular","type":"league","round":23}, "home": "es-barcelona", "away": "es-atletico-madrid",
+      "kickoff": "2026-12-02T20:30:00Z", "timeConfirmed": true, "sources": ["https://www.laliga.com/en-GB/laliga-easports/results"] }
+  ],
+  "unconfirmed": []
+}

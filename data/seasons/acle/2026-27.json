@@ -3516,14 +3516,27 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/buriram-united-kyoto-2154-7747-623"
    ],
-   "updatedAt": "2026-12-01T14:37:25.009Z"
+   "updatedAt": "2026-12-01T14:37:25.009Z",
+   "goals": [
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Alexandru Tudorie",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acle-2026-27-league-east-geast-r06-kr-jeonbuk-hyundai-motors-jp-gamba-osaka",

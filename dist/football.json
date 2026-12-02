@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-01T22:42:10.542Z",
+ "generatedAt": "2026-12-02T01:46:16.889Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
-  "matches": 861,
-  "results": 630,
-  "pending": 2
+  "matches": 863,
+  "results": 631,
+  "pending": 1
  },
  "teams": [
   {
@@ -47617,7 +47617,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -47632,9 +47636,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-ca-osasuna-14"
    ],
    "updatedAt": "2026-11-29T20:37:16.301Z",
+   "goals": [
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Rubén García",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "home",
+     "player": "Hugo Duro",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -48120,9 +48139,30 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-celta-villarreal-cf-14"
    ],
    "updatedAt": "2026-12-01T01:49:29.387Z",
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "penalty"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Ferran Jutglà",
+     "type": "goal"
+    },
+    {
+     "minute": 54,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -48163,9 +48203,49 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11"
+    "https://www.365scores.com/en-us/football/match/laliga-11/real-sociedad-sevilla-135-154-11",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-sevilla-fc-14"
    ],
    "updatedAt": "2026-12-01T01:49:29.387Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "away",
+     "player": "Félix Correia",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Rubén Vargas",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Luka Sucic",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Youssouf Fofana",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Dani Díaz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "away",
+     "player": "Isaac Romero",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -48184,8 +48264,11 @@
    "away": "es-getafe",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "RCDE Stadium",
@@ -48199,9 +48282,10 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-14",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-11-01",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/en-us/football/match/laliga-11/celta-vigo-villarreal-133-158-11"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-02T01:46:01.916Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48476,7 +48560,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -48490,9 +48578,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-buriram-united-tha-1-0-kyoto-sanga-fc-jpn",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/buriram-united-kyoto-2154-7747-623"
    ],
    "updatedAt": "2026-12-01T14:37:25.009Z",
+   "goals": [
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Alexandru Tudorie",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -48667,6 +48764,40 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261202",
     "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 23
+   },
+   "kickoff": "2026-12-02T18:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-real-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Reale Arena",
+     "ar": "ملعب ريالي أرينا"
+    },
+    "city": {
+     "en": "San Sebastián",
+     "ar": "سان سيباستيان"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
    "venueFrom": "home-ground"
   },
@@ -48947,6 +49078,40 @@
    "sources": [
     "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
     "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 23
+   },
+   "kickoff": "2026-12-02T20:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-barcelona",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Spotify Camp Nou",
+     "ar": "ملعب سبوتيفاي كامب نو"
+    },
+    "city": {
+     "en": "Barcelona",
+     "ar": "برشلونة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
    "venueFrom": "home-ground"
   },

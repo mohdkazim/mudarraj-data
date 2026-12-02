@@ -5097,30 +5097,6 @@
    ]
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-neom",
-   "away": "sa-al-taawoun",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah",
    "stage": {
     "key": "regular",
@@ -5440,28 +5416,6 @@
    "timeConfirmed": false,
    "home": "sa-al-khaleej",
    "away": "sa-al-diriyah",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-shabab",
-   "away": "sa-neom",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -5838,6 +5792,32 @@
    ]
   },
   {
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-12T12:40:00Z",
+   "timeConfirmed": true,
+   "home": "sa-neom",
+   "away": "sa-al-taawoun",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/football/team/neom-sc-55793",
+    "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-neom-sc-8941-55793-649"
+   ]
+  },
+  {
    "id": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah",
    "stage": {
     "key": "regular",
@@ -6105,6 +6085,30 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-16T14:45:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-shabab",
+   "away": "sa-neom",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/football/team/neom-sc-55793",
+    "https://www.365scores.com/football/match/saudi-league-649/al-shabab-riyadh-neom-sc-8945-55793-649"
    ]
   },
   {

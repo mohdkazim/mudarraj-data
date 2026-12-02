@@ -2818,14 +2818,22 @@
    "away": "de-hertha-berlin",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 6,
+    "away": 1,
+    "ht": [
+     3,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/",
+    "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"
+   ],
+   "updatedAt": "2026-12-02T01:46:01.916Z"
   },
   {
    "id": "dfb-pokal-2026-27-r16-de-borussia-monchengladbach-de-darmstadt-98",
@@ -2841,14 +2849,42 @@
    "away": "de-darmstadt-98",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/",
+    "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"
+   ],
+   "goals": [
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "Milan Smit",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Itakura",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Fynn Lakenmacher",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-02T01:46:01.916Z"
   },
   {
    "id": "dfb-pokal-2026-27-r16-de-bayer-leverkusen-de-rb-leipzig",
