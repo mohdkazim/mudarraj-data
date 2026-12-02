@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-02T13:37:27.775Z",
+ "generatedAt": "2026-12-02T15:36:40.637Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 634,
+  "results": 635,
   "pending": 1
  },
  "teams": [
@@ -48684,7 +48684,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -48698,9 +48702,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn",
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/persib-bandung-viettel-6034-29873-568"
    ],
    "updatedAt": "2026-12-02T13:37:27.591Z",
+   "goals": [
+    {
+     "minute": 30,
+     "side": "away",
+     "player": "Uilliam",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -48757,8 +48770,15 @@
    "away": "jp-kashima-antlers",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Thammasat Stadium",
@@ -48771,9 +48791,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261202",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-port-fc-tha-1-1-kashima-antlers-jpn"
    ],
+   "updatedAt": "2026-12-02T15:36:40.515Z",
    "venueFrom": "home-ground"
   },
   {

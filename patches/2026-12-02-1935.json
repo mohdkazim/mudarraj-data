@@ -1,0 +1,11 @@
+{
+  "run": "2026-12-02T15:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-th-port-fc-jp-kashima-antlers", "status": "FT", "score": [1,1], "ht": [0,0],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-port-fc-tha-1-1-kashima-antlers-jpn"] },
+    { "op": "result", "match": "acl2-2026-27-groups-ge-r06-vn-the-cong-viettel-id-persib-bandung", "status": "FT", "score": [0,1], "ht": [0,1],
+      "goals": [ { "minute": 30, "side": "away", "player": "Uilliam", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/football/match/afc-champions-league-two-568/persib-bandung-viettel-6034-29873-568"] }
+  ],
+  "unconfirmed": []
+}

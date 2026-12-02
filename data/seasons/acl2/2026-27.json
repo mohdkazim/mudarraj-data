@@ -3294,14 +3294,27 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn",
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/persib-bandung-viettel-6034-29873-568"
    ],
-   "updatedAt": "2026-12-02T13:37:27.591Z"
+   "updatedAt": "2026-12-02T13:37:27.591Z",
+   "goals": [
+    {
+     "minute": 30,
+     "side": "away",
+     "player": "Uilliam",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-gf-r06-au-adelaide-united-th-bg-pathum-united",

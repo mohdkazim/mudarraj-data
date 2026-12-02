@@ -3578,14 +3578,21 @@
    "away": "jp-kashima-antlers",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261202",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-port-fc-tha-1-1-kashima-antlers-jpn"
+   ],
+   "updatedAt": "2026-12-02T15:36:40.515Z"
   },
   {
    "id": "acle-2026-27-league-west-gwest-r06-uz-pakhtakor-ir-tractor",
