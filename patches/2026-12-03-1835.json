@@ -1,0 +1,24 @@
+{
+  "run": "2026-12-03T14:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po", "status": "FT", "score": [3,0],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-lion-city-sailors-fc-sgp-3-0-tai-po-fc-hkg"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gh-r06-kh-phnom-penh-crown-kr-gangwon-fc", "status": "FT", "score": [0,2], "ht": [0,1],
+      "goals": [
+        { "minute": 24, "side": "away", "player": "Shin Min-ha", "type": "goal" },
+        { "minute": 54, "side": "away", "player": "Byeong-chan Choe", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/en-us/football/match/afc-champions-league-two-568/gangwon-fc-phnom-penh-crown-9825-46828-568"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gg-r06-jp-machida-zelvia-sg-tampines-rovers", "status": "FT", "score": [2,1], "ht": [0,1],
+      "goals": [
+        { "minute": 19, "side": "away", "player": "Yuki Kobayashi", "type": "goal" },
+        { "minute": 87, "side": "home", "player": "Tete Yengi", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "Takuma Nishimura", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/football/match/afc-champions-league-two-568/machida-zelvia-tampines-rovers-2369-9133-568"] }
+  ],
+  "unconfirmed": [
+    { "match": "acl2-2026-27-groups-gh-r06-hk-kitchee-my-kuching-city", "claim": "2-0",
+      "sources": ["https://www.365scores.com/en-us/football/match/afc-champions-league-two-568/gangwon-fc-phnom-penh-crown-9825-46828-568"] }
+  ]
+}

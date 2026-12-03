@@ -3356,14 +3356,17 @@
    "away": "hk-tai-po",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-lion-city-sailors-fc-sgp-3-0-tai-po-fc-hkg"
+   ],
+   "updatedAt": "2026-12-03T14:38:21.649Z"
   },
   {
    "id": "acl2-2026-27-groups-gg-r06-cn-shanghai-shenhua-kh-pkr-svay-rieng",
@@ -3423,7 +3426,27 @@
    "sources": [
     "https://www.365scores.com/football/match/afc-champions-league-two-568/machida-zelvia-tampines-rovers-2369-9133-568"
    ],
-   "updatedAt": "2026-12-03T13:37:29.452Z"
+   "updatedAt": "2026-12-03T13:37:29.452Z",
+   "goals": [
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "Yuki Kobayashi",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "home",
+     "player": "Tete Yengi",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Takuma Nishimura",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-gh-r06-hk-kitchee-my-kuching-city",
@@ -3462,14 +3485,35 @@
    "away": "kr-gangwon-fc",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.365scores.com/en-us/football/match/afc-champions-league-two-568/gangwon-fc-phnom-penh-crown-9825-46828-568"
+   ],
+   "goals": [
+    {
+     "minute": 24,
+     "side": "away",
+     "player": "Shin Min-ha",
+     "type": "goal"
+    },
+    {
+     "minute": 54,
+     "side": "away",
+     "player": "Byeong-chan Choe",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-03T14:38:21.649Z"
   },
   {
    "id": "acl2-2026-27-groups-gd-r06-iq-al-shorta-in-east-bengal",

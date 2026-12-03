@@ -5148,3 +5148,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acl2-2026-27-groups-gf-r06-au-adelaide-united-th-bg-pathum-united 1-2 FT
   - ✓ result acl2-2026-27-groups-gg-r06-cn-shanghai-shenhua-kh-pkr-svay-rieng 1-0 FT
   - ✓ result acl2-2026-27-groups-gg-r06-jp-machida-zelvia-sg-tampines-rovers 2-1 FT
+
+## 2026-12-03 (2026-12-03T14:35:00Z)
+- 3 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po 3-0 FT
+  - ✓ result acl2-2026-27-groups-gh-r06-kh-phnom-penh-crown-kr-gangwon-fc 0-2 FT
+  - ✓ result acl2-2026-27-groups-gg-r06-jp-machida-zelvia-sg-tampines-rovers added scorers to the confirmed result
