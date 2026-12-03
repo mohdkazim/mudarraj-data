@@ -1488,13 +1488,41 @@
    "away": "it-sassuolo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     2,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-   ]
+    "https://www.365scores.com/it/news/serie-a/juventus-sassuolo-2-1-douglas-luiz-e-kolo-muani-juve-ai-quarti/"
+   ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Douglas Luiz",
+     "type": "goal"
+    },
+    {
+     "minute": 21,
+     "side": "away",
+     "player": "Juan Cabal",
+     "type": "own-goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Randal Kolo Muani",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-03T22:36:56.212Z"
   },
   {
    "id": "coppa-italia-2026-27-r16-it-bologna-it-palermo",

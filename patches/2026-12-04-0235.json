@@ -1,0 +1,13 @@
+{
+  "run": "2026-12-03T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "coppa-italia-2026-27-r16-it-juventus-it-sassuolo", "status": "FT", "score": [2,1], "ht": [2,1],
+      "goals": [
+        { "minute": 11, "side": "home", "player": "Douglas Luiz", "type": "goal" },
+        { "minute": 21, "side": "away", "player": "Juan Cabal", "type": "own-goal" },
+        { "minute": 43, "side": "home", "player": "Randal Kolo Muani", "type": "penalty" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/juventus-sassuolo-2-1-douglas-luiz-e-kolo-muani-juve-ai-quarti/"] }
+  ],
+  "unconfirmed": []
+}
