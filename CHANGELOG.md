@@ -5154,3 +5154,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po 3-0 FT
   - ✓ result acl2-2026-27-groups-gh-r06-kh-phnom-penh-crown-kr-gangwon-fc 0-2 FT
   - ✓ result acl2-2026-27-groups-gg-r06-jp-machida-zelvia-sg-tampines-rovers added scorers to the confirmed result
+
+## 2026-12-03 (2026-12-03T15:37:30Z)
+- 1 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result acl2-2026-27-groups-gh-r06-hk-kitchee-my-kuching-city 2-0 FT

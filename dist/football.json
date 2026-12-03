@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-03T14:38:21.807Z",
+ "generatedAt": "2026-12-03T15:37:31.108Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 649,
+  "results": 650,
   "pending": 2
  },
  "teams": [
@@ -49430,8 +49430,11 @@
    "away": "my-kuching-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Mong Kok Stadium",
@@ -49444,9 +49447,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-h-kitchee-sc-hkg-2-0-kuching-city-fc-mas"
    ],
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "home",
+     "player": "Koldo Obieta",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "home",
+     "player": "Koldo Obieta",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-03T15:37:30.956Z",
    "venueFrom": "home-ground"
   },
   {

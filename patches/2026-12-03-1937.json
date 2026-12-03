@@ -1,0 +1,14 @@
+{
+  "run": "2026-12-03T15:37:30Z",
+  "changes": [
+    { "op": "result", "match": "acl2-2026-27-groups-gh-r06-hk-kitchee-my-kuching-city", "status": "FT", "score": [2,0],
+      "goals": [
+        { "minute": 45, "extra": 2, "side": "home", "player": "Koldo Obieta", "type": "goal" },
+        { "minute": 57, "side": "home", "player": "Koldo Obieta", "type": "goal" }
+      ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-h-kitchee-sc-hkg-2-0-kuching-city-fc-mas"] }
+  ],
+  "unconfirmed": [
+    { "match": "uae-pro-league-2026-27-regular-r10-ae-al-wahda-ae-al-wasl", "claim": "1-2", "sources": ["https://www.albayan.ae/sports/uae-stadiums/1569353"] }
+  ]
+}
