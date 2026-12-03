@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-03T20:38:36.225Z",
+ "generatedAt": "2026-12-03T21:37:52.986Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1098,
-  "pending": 2
+  "results": 1099,
+  "pending": 1
  },
  "teams": [
   {
@@ -76942,8 +76942,11 @@
    "away": "sa-al-ettifaq",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "SHG Arena",
@@ -76956,12 +76959,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
+    "https://sabq.org/article/c90gvib",
+    "https://www.arabnews.com/saudi-pro-league/martinelli-and-watkins-inspire-al-hilal-to-victory-as-al-taawouns-hamdallah-equals-spl-record-3015127"
    ],
+   "goals": [
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Yannick Carrasco",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-03T21:37:52.800Z",
    "venueFrom": "home-ground"
   },
   {
@@ -77109,9 +77118,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.arabnews.com/saudi-pro-league/martinelli-and-watkins-inspire-al-hilal-to-victory-as-al-taawouns-hamdallah-equals-spl-record-3015127"
    ],
    "updatedAt": "2026-12-03T20:38:36.019Z",
+   "goals": [
+    {
+     "minute": 39,
+     "side": "home",
+     "player": "Gabriel Martinelli",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "home",
+     "player": "Gabriel Martinelli",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {

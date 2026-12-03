@@ -5174,3 +5174,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-taawoun-sa-abha 2-1 FT
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-hilal-sa-al-diriyah 3-0 FT
+
+## 2026-12-04 (2026-12-03T21:35:00Z)
+- 2 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-shabab-sa-al-ettifaq 1-0 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-hilal-sa-al-diriyah added scorers to the confirmed result
