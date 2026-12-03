@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-03T19:38:24.958Z",
+ "generatedAt": "2026-12-03T20:38:36.225Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1096,
-  "pending": 3
+  "results": 1098,
+  "pending": 2
  },
  "teams": [
   {
@@ -76980,8 +76980,11 @@
    "away": "sa-abha",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Wolves Park",
@@ -76994,12 +76997,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
+    "https://sabq.org/article/0awztsn",
+    "https://www.okaz.com.sa/sport/na/2278735"
    ],
+   "updatedAt": "2026-12-03T20:38:36.019Z",
    "venueFrom": "home-ground"
   },
   {
@@ -77091,8 +77092,11 @@
    "away": "sa-al-diriyah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Kingdom Arena",
@@ -77105,12 +77109,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
    ],
+   "updatedAt": "2026-12-03T20:38:36.019Z",
    "venueFrom": "home-ground"
   },
   {

@@ -5392,17 +5392,18 @@
    "away": "sa-abha",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
-   ]
+    "https://sabq.org/article/0awztsn",
+    "https://www.okaz.com.sa/sport/na/2278735"
+   ],
+   "updatedAt": "2026-12-03T20:38:36.019Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah",
@@ -5440,17 +5441,17 @@
    "away": "sa-al-diriyah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
-   ]
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+   ],
+   "updatedAt": "2026-12-03T20:38:36.019Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-neom-sa-al-kholood",

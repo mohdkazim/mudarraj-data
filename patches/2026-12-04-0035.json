@@ -1,0 +1,10 @@
+{
+  "run": "2026-12-03T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-taawoun-sa-abha", "status": "FT", "score": [2,1],
+      "sources": ["https://sabq.org/article/0awztsn", "https://www.okaz.com.sa/sport/na/2278735"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-hilal-sa-al-diriyah", "status": "FT", "score": [3,0],
+      "sources": ["https://www.365scores.com/en-us/football/team/diriyah-13801"] }
+  ],
+  "unconfirmed": []
+}
