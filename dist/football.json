@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-03T01:47:10.780Z",
+ "generatedAt": "2026-12-03T13:37:29.595Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 644,
-  "pending": 1
+  "results": 647,
+  "pending": 2
  },
  "teams": [
   {
@@ -49250,8 +49250,11 @@
    "away": "th-bg-pathum-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Coopers Stadium",
@@ -49264,9 +49267,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-adelaide-united-fc-aus-1-2-bg-pathum-united"
    ],
+   "updatedAt": "2026-12-03T13:37:29.452Z",
    "venueFrom": "home-ground"
   },
   {
@@ -49320,8 +49323,15 @@
    "away": "kh-pkr-svay-rieng",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Shanghai Stadium",
@@ -49334,9 +49344,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam"
    ],
+   "updatedAt": "2026-12-03T13:37:29.452Z",
    "venueFrom": "home-ground"
   },
   {
@@ -49355,8 +49365,15 @@
    "away": "sg-tampines-rovers",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Machida Gion Stadium",
@@ -49369,9 +49386,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/machida-zelvia-tampines-rovers-2369-9133-568"
    ],
+   "updatedAt": "2026-12-03T13:37:29.452Z",
    "venueFrom": "home-ground"
   },
   {

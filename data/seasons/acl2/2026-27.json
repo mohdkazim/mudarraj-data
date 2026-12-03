@@ -3330,14 +3330,17 @@
    "away": "th-bg-pathum-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-adelaide-united-fc-aus-1-2-bg-pathum-united"
+   ],
+   "updatedAt": "2026-12-03T13:37:29.452Z"
   },
   {
    "id": "acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po",
@@ -3376,14 +3379,21 @@
    "away": "kh-pkr-svay-rieng",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam"
+   ],
+   "updatedAt": "2026-12-03T13:37:29.452Z"
   },
   {
    "id": "acl2-2026-27-groups-gg-r06-jp-machida-zelvia-sg-tampines-rovers",
@@ -3399,14 +3409,21 @@
    "away": "sg-tampines-rovers",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261203",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/machida-zelvia-tampines-rovers-2369-9133-568"
+   ],
+   "updatedAt": "2026-12-03T13:37:29.452Z"
   },
   {
    "id": "acl2-2026-27-groups-gh-r06-hk-kitchee-my-kuching-city",
