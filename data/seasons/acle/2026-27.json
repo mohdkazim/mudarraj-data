@@ -3323,14 +3323,52 @@
    "status": "FT",
    "score": {
     "home": 5,
-    "away": 0
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-kashiwa-reysol-jpn-5-0-cong-an-ha-noi-fc-vie"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-kashiwa-reysol-jpn-5-0-cong-an-ha-noi-fc-vie",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/cong-an-ha-noi-kashiwa-reysol-2145-72909-623"
    ],
-   "updatedAt": "2026-12-01T12:38:03.341Z"
+   "updatedAt": "2026-12-01T12:38:03.341Z",
+   "goals": [
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Yusuke Segawa",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "home",
+     "player": "Yusei Yamanouchi",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Mao Hosoya",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Keita Endo",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Mao Hosoya",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acle-2026-27-league-east-geast-r06-jp-vissel-kobe-au-newcastle-jets",

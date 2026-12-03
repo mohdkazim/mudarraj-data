@@ -1,0 +1,59 @@
+{
+  "run": "2026-12-03T01:37:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-chelsea-gb-eng-crystal-palace", "status": "FT", "score": [2,1],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/chelsea-vs-crystal-palace/8299111091161481232"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-hull-city-gb-eng-nottingham-forest", "status": "FT", "score": [1,1],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/news/13618348/hull-city-1-1-nottingham-forest-oli-mcburnies-penalty-keeps-tigers-unbeaten-at-home-in-premier-league"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-liverpool-gb-eng-sunderland", "status": "FT", "score": [2,1],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://arabnews.com/football/liverpool-sink-sunderland-as-barcola-bags-first-premier-league-goal-3014995"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-manchester-city-gb-eng-leeds-united", "status": "FT", "score": [2,0],
+      "goals": [
+        { "minute": 28, "side": "home", "player": "E Fernández", "type": "goal" },
+        { "minute": 40, "side": "home", "player": "E Haaland", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/manchester-city-vs-leeds-united/live/559571"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-aston-villa-gb-eng-everton", "status": "FT", "score": [2,1],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/aston-villa-vs-everton/5020318906729917232"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-bournemouth-gb-eng-brighton", "status": "FT", "score": [0,0],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/news/13618395/bournemouth-0-0-brighton-cherries-see-11-game-winning-run-end-with-goalless-draw"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-brentford-gb-eng-arsenal", "status": "FT", "score": [1,1],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/brentford-vs-arsenal/report/559566"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-newcastle-united-gb-eng-manchester-united", "status": "FT", "score": [2,1],
+      "sources": ["https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/", "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-eintracht-frankfurt-de-borussia-dortmund", "status": "FT", "score": [5,2], "ht": [1,0],
+      "goals": [
+        { "minute": 16, "side": "home", "player": "Burkardt", "type": "penalty" },
+        { "minute": 52, "side": "away", "player": "Silva", "type": "goal" },
+        { "minute": 67, "side": "home", "player": "Ebnoutalib", "type": "goal" },
+        { "minute": 81, "side": "home", "player": "Ebnoutalib", "type": "goal" },
+        { "minute": 86, "side": "away", "player": "Nmecha", "type": "goal" },
+        { "minute": 90, "extra": 2, "side": "home", "player": "Chaïbi", "type": "goal" },
+        { "minute": 90, "extra": 4, "side": "home", "player": "Ebnoutalib", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-borussia-dortmund-match-report-younes-ebnoutalib-hat-trick-dfb-cup-40256"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-bayern-munich-de-hertha-berlin", "status": "FT", "score": [6,1], "ht": [3,1],
+      "goals": [
+        { "minute": 2, "side": "home", "player": "Olise", "type": "goal" },
+        { "minute": 12, "side": "home", "player": "Kimmich", "type": "goal" },
+        { "minute": 22, "side": "home", "player": "Pavlović", "type": "goal" },
+        { "minute": 45, "side": "away", "player": "Sessa", "type": "goal" },
+        { "minute": 67, "side": "home", "player": "Bischof", "type": "goal" },
+        { "minute": 82, "side": "home", "player": "Pavlović", "type": "goal" },
+        { "minute": 90, "extra": 1, "side": "home", "player": "Pavlović", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/fc-bayern-muenchen-vs-hertha-bsc/liveticker"] },
+    { "op": "result", "match": "acle-2026-27-league-east-geast-r06-jp-kashiwa-reysol-vn-cong-an-ha-noi", "status": "FT", "score": [5,0], "ht": [2,0],
+      "goals": [
+        { "minute": 30, "side": "home", "player": "Yusuke Segawa", "type": "goal" },
+        { "minute": 45, "extra": 2, "side": "home", "player": "Yusei Yamanouchi", "type": "goal" },
+        { "minute": 56, "side": "home", "player": "Mao Hosoya", "type": "goal" },
+        { "minute": 59, "side": "home", "player": "Keita Endo", "type": "goal" },
+        { "minute": 70, "side": "home", "player": "Mao Hosoya", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/football/match/afc-champions-league-elite-623/cong-an-ha-noi-kashiwa-reysol-2145-72909-623"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r13-gb-eng-coventry-city-gb-eng-ipswich-town", "claim": "2-0", "sources": ["https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568"] }
+  ]
+}

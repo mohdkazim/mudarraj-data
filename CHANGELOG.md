@@ -5128,3 +5128,17 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-03 (2026-12-02T22:36:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result coppa-italia-2026-27-r16-it-como-it-cremonese 0-2 FT
+
+## 2026-12-03 (2026-12-03T01:37:00Z)
+- 11 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result epl-2026-27-regular-r13-gb-eng-chelsea-gb-eng-crystal-palace 2-1 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-hull-city-gb-eng-nottingham-forest 1-1 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-liverpool-gb-eng-sunderland 2-1 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-manchester-city-gb-eng-leeds-united 2-0 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-aston-villa-gb-eng-everton 2-1 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-bournemouth-gb-eng-brighton 0-0 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-brentford-gb-eng-arsenal 1-1 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-newcastle-united-gb-eng-manchester-united 2-1 FT
+  - ✓ result dfb-pokal-2026-27-r16-de-eintracht-frankfurt-de-borussia-dortmund 5-2 FT
+  - ✓ result dfb-pokal-2026-27-r16-de-bayern-munich-de-hertha-berlin added scorers to the confirmed result
+  - ✓ result acle-2026-27-league-east-geast-r06-jp-kashiwa-reysol-vn-cong-an-ha-noi added half-time and scorers to the confirmed result

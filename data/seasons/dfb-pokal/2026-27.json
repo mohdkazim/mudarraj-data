@@ -2831,9 +2831,55 @@
    "neutral": false,
    "sources": [
     "https://www.dfb.de/news/darmstadt-knock-moenchengladbach-out-of-the-cup/",
-    "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal"
+    "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal",
+    "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/fc-bayern-muenchen-vs-hertha-bsc/liveticker"
    ],
-   "updatedAt": "2026-12-02T01:46:01.916Z"
+   "updatedAt": "2026-12-02T01:46:01.916Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "home",
+     "player": "Olise",
+     "type": "goal"
+    },
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Kimmich",
+     "type": "goal"
+    },
+    {
+     "minute": 22,
+     "side": "home",
+     "player": "Pavlović",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "Sessa",
+     "type": "goal"
+    },
+    {
+     "minute": 67,
+     "side": "home",
+     "player": "Bischof",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Pavlović",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Pavlović",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "dfb-pokal-2026-27-r16-de-borussia-monchengladbach-de-darmstadt-98",
@@ -2991,14 +3037,67 @@
    "away": "de-borussia-dortmund",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-borussia-dortmund-match-report-younes-ebnoutalib-hat-trick-dfb-cup-40256"
+   ],
+   "goals": [
+    {
+     "minute": 16,
+     "side": "home",
+     "player": "Burkardt",
+     "type": "penalty"
+    },
+    {
+     "minute": 52,
+     "side": "away",
+     "player": "Silva",
+     "type": "goal"
+    },
+    {
+     "minute": 67,
+     "side": "home",
+     "player": "Ebnoutalib",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Ebnoutalib",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "away",
+     "player": "Nmecha",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Chaïbi",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "home",
+     "player": "Ebnoutalib",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-03T01:47:10.661Z"
   },
   {
    "id": "dfb-pokal-2026-27-r16-de-vfl-bochum-de-fc-augsburg",

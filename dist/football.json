@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-02T22:42:51.717Z",
+ "generatedAt": "2026-12-03T01:47:10.780Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 636,
+  "results": 644,
   "pending": 1
  },
  "teams": [
@@ -48307,7 +48307,11 @@
    "status": "FT",
    "score": {
     "home": 5,
-    "away": 0
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -48321,9 +48325,43 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-kashiwa-reysol-jpn-5-0-cong-an-ha-noi-fc-vie"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-kashiwa-reysol-jpn-5-0-cong-an-ha-noi-fc-vie",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/cong-an-ha-noi-kashiwa-reysol-2145-72909-623"
    ],
    "updatedAt": "2026-12-01T12:38:03.341Z",
+   "goals": [
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Yusuke Segawa",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "home",
+     "player": "Yusei Yamanouchi",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Mao Hosoya",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Keita Endo",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Mao Hosoya",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -48852,8 +48890,11 @@
    "away": "gb-eng-crystal-palace",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Stamford Bridge",
@@ -48866,9 +48907,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/chelsea-vs-crystal-palace/8299111091161481232"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48887,8 +48929,11 @@
    "away": "gb-eng-nottingham-forest",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "MKM Stadium",
@@ -48901,9 +48946,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/news/13618348/hull-city-1-1-nottingham-forest-oli-mcburnies-penalty-keeps-tigers-unbeaten-at-home-in-premier-league"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48922,8 +48968,11 @@
    "away": "gb-eng-sunderland",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Anfield",
@@ -48936,9 +48985,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://arabnews.com/football/liverpool-sink-sunderland-as-barcola-bags-first-premier-league-goal-3014995"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48957,8 +49007,11 @@
    "away": "gb-eng-leeds-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Etihad Stadium",
@@ -48971,9 +49024,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/manchester-city-vs-leeds-united/live/559571"
    ],
+   "goals": [
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "E Fernández",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "E Haaland",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -48992,8 +49060,11 @@
    "away": "gb-eng-everton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Villa Park",
@@ -49006,9 +49077,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/aston-villa-vs-everton/5020318906729917232"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -49027,8 +49099,11 @@
    "away": "gb-eng-brighton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Vitality Stadium",
@@ -49041,9 +49116,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/news/13618395/bournemouth-0-0-brighton-cherries-see-11-game-winning-run-end-with-goalless-draw"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -49062,8 +49138,11 @@
    "away": "gb-eng-arsenal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Gtech Community Stadium",
@@ -49076,9 +49155,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/brentford-vs-arsenal/report/559566"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
@@ -49097,8 +49177,11 @@
    "away": "gb-eng-manchester-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "St James' Park",
@@ -49111,9 +49194,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
+    "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
+    "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572"
    ],
+   "updatedAt": "2026-12-03T01:47:10.661Z",
    "venueFrom": "home-ground"
   },
   {
