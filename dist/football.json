@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-03T18:38:06.732Z",
+ "generatedAt": "2026-12-03T19:38:24.958Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 650,
-  "pending": 5
+  "results": 652,
+  "pending": 3
  },
  "teams": [
   {
@@ -49539,8 +49539,11 @@
    "away": "ae-al-wasl",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Al Nahyan Stadium",
@@ -49553,9 +49556,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f98-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=10&s=2026-2027"
+    "https://www.albayan.ae/sports/uae-stadiums/1569353",
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
    ],
+   "updatedAt": "2026-12-03T19:38:24.838Z",
    "venueFrom": "home-ground"
   },
   {
@@ -49574,8 +49578,11 @@
    "away": "ae-al-ain",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Mohammed bin Zayed Stadium",
@@ -49588,9 +49595,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f9a-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=10&s=2026-2027"
+    "https://www.albayan.ae/sports/uae-stadiums/1569395",
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
    ],
+   "updatedAt": "2026-12-03T19:38:24.838Z",
    "venueFrom": "home-ground"
   },
   {
