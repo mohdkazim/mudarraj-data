@@ -5403,14 +5403,29 @@
    "away": "de-sc-paderborn",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-bayern-muenchen-vs-sc-paderborn-07/liveticker"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-bayern-muenchen-vs-sc-paderborn-07/liveticker&gsessionid=CzqYsh-6X4VpQib4Ij03tKrOvy91vPTQHwYzfC_fmKOkg7C2Cf8i1Q"
+   ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Michael Olise",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-04T21:36:32.685Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-bayer-leverkusen-de-borussia-monchengladbach",

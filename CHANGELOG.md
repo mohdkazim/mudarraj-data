@@ -5222,3 +5222,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-nassr-sa-al-qadsiah 1-0 FT
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly 2-1 FT
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-khaleej-sa-al-ittihad 2-2 FT
+
+## 2026-12-05 (2026-12-04T21:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r12-de-bayern-munich-de-sc-paderborn 1-0 FT
