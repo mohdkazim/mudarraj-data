@@ -5200,3 +5200,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej kick-off 2027-01-02T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah kick-off 2027-01-08T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun kick-off 2027-01-08T14:45:00Z
+
+## 2026-12-04 (2026-12-04T15:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r10-ae-ajman-ae-united 1-1 FT
