@@ -3226,14 +3226,26 @@
    "away": "ae-shabab-al-ahli",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f90-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=10&s=2026-2027"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/1569554",
+    "https://www.emaratalyoum.com/sports/4OXEOT355NCP5NJXJT2X7J3IPY/"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Yuri César",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-04T18:37:10.788Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r10-ae-hatta-ae-kalba",
