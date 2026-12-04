@@ -5484,17 +5484,18 @@
    "away": "sa-al-ittihad",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
-   ]
+    "https://sabq.org/article/9soqkhg",
+    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268"
+   ],
+   "updatedAt": "2026-12-04T20:37:20.728Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly",
@@ -5510,17 +5511,18 @@
    "away": "sa-al-faisaly",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
-   ]
+    "https://sabq.org/article/2q38g83",
+    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268"
+   ],
+   "updatedAt": "2026-12-04T20:37:20.728Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-nassr-sa-al-qadsiah",
@@ -5536,18 +5538,30 @@
    "away": "sa-al-qadsiah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
-   ]
+    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268",
+    "https://sabq.org/article/ug3h3sl"
+   ],
+   "goals": [
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Cristiano Ronaldo",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-04T20:37:20.728Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh",
