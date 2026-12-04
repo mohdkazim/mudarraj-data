@@ -2968,9 +2968,66 @@
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-4-5-rb-leipzig-nkunku-dfb-cup-classic-40255",
     "https://www.skysports.com/football-scores-fixtures/2026-12-02",
-    "https://www.365scores.com/en-us/football/match/dfb-pokal-28/bayer-leverkusen-rb-leipzig-333-7171-28#id=4888750"
+    "https://www.365scores.com/en-us/football/match/dfb-pokal-28/bayer-leverkusen-rb-leipzig-333-7171-28#id=4888750",
+    "https://datencenter.dfb.de/datencenter/dfb-pokal/2026-27/achtelfinale/bayer-leverkusen-rb-leipzig-2431932"
    ],
-   "updatedAt": "2026-12-02T21:39:40.440Z"
+   "updatedAt": "2026-12-02T21:39:40.440Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "away",
+     "player": "Antonio Nusa",
+     "type": "goal"
+    },
+    {
+     "minute": 38,
+     "side": "away",
+     "player": "Ezechiel Banzuzi",
+     "type": "goal"
+    },
+    {
+     "minute": 53,
+     "side": "home",
+     "player": "Jarell Quansah",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Ibrahim Maza",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "player": "Rocco Reitz",
+     "type": "goal"
+    },
+    {
+     "minute": 105,
+     "side": "away",
+     "player": "Benjamin Henrichs",
+     "type": "goal"
+    },
+    {
+     "minute": 113,
+     "side": "home",
+     "player": "Christian Kofane",
+     "type": "goal"
+    },
+    {
+     "minute": 119,
+     "side": "away",
+     "player": "Christopher Nkunku",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "dfb-pokal-2026-27-r16-de-kaiserslautern-de-sc-freiburg",
@@ -3113,14 +3170,17 @@
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale",
-    "https://www.dfb.de/news/bayern-im-achtelfinale-gegen-hertha-frankfurt-gegen-den-bvb"
-   ]
+    "https://www.dfb.de/news/die-bilder-des-achtelfinals-tore-ueber-tore/"
+   ],
+   "updatedAt": "2026-12-04T01:46:15.907Z"
   },
   {
    "id": "dfb-pokal-2026-27-final-tbd-tbd",

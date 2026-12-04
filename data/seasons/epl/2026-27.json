@@ -5729,14 +5729,18 @@
    "away": "gb-eng-ipswich-town",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
-   ]
+    "https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568",
+    "https://www.kooora.com/?team=603"
+   ],
+   "updatedAt": "2026-12-04T01:46:15.907Z"
   },
   {
    "id": "epl-2026-27-regular-r13-gb-eng-chelsea-gb-eng-crystal-palace",
@@ -5761,9 +5765,32 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
-    "https://www.skysports.com/football/chelsea-vs-crystal-palace/8299111091161481232"
+    "https://www.skysports.com/football/chelsea-vs-crystal-palace/8299111091161481232",
+    "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567"
    ],
-   "updatedAt": "2026-12-03T01:47:10.661Z"
+   "updatedAt": "2026-12-03T01:47:10.661Z",
+   "goals": [
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "J Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "home",
+     "player": "L Colwill",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 7,
+     "side": "home",
+     "player": "Estêvão",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r13-gb-eng-hull-city-gb-eng-nottingham-forest",
@@ -5939,7 +5966,21 @@
     "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
     "https://www.skysports.com/football/brentford-vs-arsenal/report/559566"
    ],
-   "updatedAt": "2026-12-03T01:47:10.661Z"
+   "updatedAt": "2026-12-03T01:47:10.661Z",
+   "goals": [
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "E Eze",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "D Ouattara",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r13-gb-eng-newcastle-united-gb-eng-manchester-united",
@@ -5982,14 +6023,33 @@
    "away": "gb-eng-fulham",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-02"
-   ]
+    "https://skysports.com/football/tottenham-hotspur-vs-fulham/live/559573",
+    "https://www.skysports.com/football/video/13619769/spurs-1-1-fulham-premier-league-highlights",
+    "https://www.arabnews.com/football/fulham-check-tottenhams-premier-league-momentum-3015149"
+   ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "away",
+     "player": "Rodrigo Muniz",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Lucas Bergvall",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-04T01:46:15.907Z"
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-chelsea-gb-eng-liverpool",

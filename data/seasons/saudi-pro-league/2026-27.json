@@ -4926,30 +4926,6 @@
    ]
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-diriyah",
-   "away": "sa-al-fayha",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
    "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem",
    "stage": {
     "key": "regular",
@@ -4970,30 +4946,6 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-faisaly",
-   "away": "sa-al-khaleej",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
    ]
@@ -5415,28 +5367,6 @@
    "updatedAt": "2026-12-03T20:38:36.019Z"
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2026-12-03T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-khaleej",
-   "away": "sa-al-diriyah",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100"
-   ]
-  },
-  {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-hilal-sa-al-diriyah",
    "stage": {
     "key": "regular",
@@ -5664,6 +5594,31 @@
    ]
   },
   {
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-10T14:45:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-faisaly",
+   "away": "sa-al-khaleej",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+   ]
+  },
+  {
    "id": "saudi-pro-league-2026-27-regular-r17-sa-abha-sa-al-fateh",
    "stage": {
     "key": "regular",
@@ -5675,28 +5630,6 @@
    "timeConfirmed": false,
    "home": "sa-abha",
    "away": "sa-al-fateh",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-diriyah-sa-al-shabab",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2026-12-10T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-diriyah",
-   "away": "sa-al-shabab",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -5801,17 +5734,17 @@
    ]
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha",
    "stage": {
     "key": "regular",
     "type": "league",
     "group": null,
-    "round": 17
+    "round": 15
    },
-   "kickoff": "2026-12-10T17:00:00Z",
+   "kickoff": "2026-12-10T17:30:00Z",
    "timeConfirmed": false,
-   "home": "sa-al-qadsiah",
-   "away": "sa-al-khaleej",
+   "home": "sa-al-diriyah",
+   "away": "sa-al-fayha",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -5819,7 +5752,10 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100"
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
    ]
   },
   {
@@ -5846,28 +5782,6 @@
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
     "https://www.365scores.com/football/team/neom-sc-55793",
     "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-neom-sc-8941-55793-649"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 18
-   },
-   "kickoff": "2026-12-14T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-ahli-saudi",
-   "away": "sa-al-diriyah",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100"
    ]
   },
   {
@@ -5958,28 +5872,6 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
     "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 18
-   },
-   "kickoff": "2026-12-14T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-khaleej",
-   "away": "sa-al-taawoun",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100"
    ]
   },
   {
@@ -6213,6 +6105,30 @@
    ]
   },
   {
+   "id": "saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-18T13:00:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-khaleej",
+   "away": "sa-al-diriyah",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+   ]
+  },
+  {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly",
    "stage": {
     "key": "regular",
@@ -6329,6 +6245,98 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
     "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-diriyah-sa-al-shabab",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-02T14:55:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-diriyah",
+   "away": "sa-al-shabab",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-02T17:30:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-qadsiah",
+   "away": "sa-al-khaleej",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-08T14:45:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-khaleej",
+   "away": "sa-al-taawoun",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-08T17:30:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-ahli-saudi",
+   "away": "sa-al-diriyah",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
    ]
   },
   {

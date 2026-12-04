@@ -7018,13 +7018,42 @@
    "away": "es-atletico-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
-   ]
+    "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-atletico-de-madrid-23",
+    "https://www.skysports.com/football/video/13619407/fc-barcelona-2-1-atletico-madrid-la-liga-highlights"
+   ],
+   "goals": [
+    {
+     "minute": 27,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "penalty"
+    },
+    {
+     "minute": 50,
+     "side": "home",
+     "player": "Lamine Yamal",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "away",
+     "player": "Jonathan David",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-04T01:46:15.907Z"
   },
   {
    "id": "laliga-2026-27-regular-r15-es-alaves-es-espanyol",

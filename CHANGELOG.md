@@ -5183,3 +5183,20 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-04 (2026-12-03T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result coppa-italia-2026-27-r16-it-juventus-it-sassuolo 2-1 FT
+
+## 2026-12-04 (2026-12-04T01:36:00Z)
+- 14 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r13-gb-eng-coventry-city-gb-eng-ipswich-town 2-0 FT
+  - ✓ result epl-2026-27-regular-r13-gb-eng-tottenham-hotspur-gb-eng-fulham 1-1 FT
+  - ✓ result laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid 2-1 FT
+  - ✓ result dfb-pokal-2026-27-r16-de-vfl-bochum-de-fc-augsburg 1-2 FT
+  - ✓ result dfb-pokal-2026-27-r16-de-bayer-leverkusen-de-rb-leipzig added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r13-gb-eng-chelsea-gb-eng-crystal-palace added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r13-gb-eng-brentford-gb-eng-arsenal added scorers to the confirmed result
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha kick-off 2026-12-10T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej kick-off 2026-12-10T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah kick-off 2026-12-18T13:00:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-diriyah-sa-al-shabab kick-off 2027-01-02T14:55:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej kick-off 2027-01-02T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah kick-off 2027-01-08T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun kick-off 2027-01-08T14:45:00Z

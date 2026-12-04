@@ -1,0 +1,63 @@
+{
+  "run": "2026-12-04T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-coventry-city-gb-eng-ipswich-town", "status": "FT", "score": [2,0],
+      "sources": ["https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568", "https://www.kooora.com/?team=603"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-tottenham-hotspur-gb-eng-fulham", "status": "FT", "score": [1,1],
+      "goals": [
+        { "minute": 21, "side": "away", "player": "Rodrigo Muniz", "type": "goal" },
+        { "minute": 60, "side": "home", "player": "Lucas Bergvall", "type": "goal" }
+      ],
+      "sources": ["https://skysports.com/football/tottenham-hotspur-vs-fulham/live/559573", "https://www.skysports.com/football/video/13619769/spurs-1-1-fulham-premier-league-highlights", "https://www.arabnews.com/football/fulham-check-tottenhams-premier-league-momentum-3015149"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid", "status": "FT", "score": [2,1], "ht": [1,0],
+      "goals": [
+        { "minute": 27, "side": "home", "player": "Raphinha", "type": "penalty" },
+        { "minute": 50, "side": "home", "player": "Lamine Yamal", "type": "goal" },
+        { "minute": 88, "side": "away", "player": "Jonathan David", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-atletico-de-madrid-23", "https://www.skysports.com/football/video/13619407/fc-barcelona-2-1-atletico-madrid-la-liga-highlights"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-vfl-bochum-de-fc-augsburg", "status": "FT", "score": [1,2],
+      "sources": ["https://www.dfb.de/news/die-bilder-des-achtelfinals-tore-ueber-tore/"] },
+    { "op": "result", "match": "dfb-pokal-2026-27-r16-de-bayer-leverkusen-de-rb-leipzig", "status": "AET", "score": [4,5], "ht": [1,2], "regular": [3,3], "et": [1,2],
+      "goals": [
+        { "minute": 17, "side": "home", "player": "Patrik Schick", "type": "goal" },
+        { "minute": 36, "side": "away", "player": "Antonio Nusa", "type": "goal" },
+        { "minute": 38, "side": "away", "player": "Ezechiel Banzuzi", "type": "goal" },
+        { "minute": 53, "side": "home", "player": "Jarell Quansah", "type": "goal" },
+        { "minute": 66, "side": "home", "player": "Ibrahim Maza", "type": "goal" },
+        { "minute": 74, "side": "away", "player": "Rocco Reitz", "type": "goal" },
+        { "minute": 105, "side": "away", "player": "Benjamin Henrichs", "type": "goal" },
+        { "minute": 113, "side": "home", "player": "Christian Kofane", "type": "goal" },
+        { "minute": 119, "side": "away", "player": "Christopher Nkunku", "type": "goal" }
+      ],
+      "sources": ["https://datencenter.dfb.de/datencenter/dfb-pokal/2026-27/achtelfinale/bayer-leverkusen-rb-leipzig-2431932"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-chelsea-gb-eng-crystal-palace", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 49, "side": "away", "player": "J Mateta", "type": "goal" },
+        { "minute": 90, "extra": 4, "side": "home", "player": "L Colwill", "type": "goal" },
+        { "minute": 90, "extra": 7, "side": "home", "player": "Estêvão", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-brentford-gb-eng-arsenal", "status": "FT", "score": [1,1],
+      "goals": [
+        { "minute": 29, "side": "away", "player": "E Eze", "type": "goal" },
+        { "minute": 88, "side": "home", "player": "D Ouattara", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/brentford-vs-arsenal/report/559566"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha", "kickoff": "2026-12-10T17:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/diriyah-13801"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej", "kickoff": "2026-12-10T14:45:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah", "kickoff": "2026-12-18T13:00:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches", "https://www.365scores.com/en-us/football/team/diriyah-13801"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r17-sa-al-diriyah-sa-al-shabab", "kickoff": "2027-01-02T14:55:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/diriyah-13801"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej", "kickoff": "2027-01-02T17:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah", "kickoff": "2027-01-08T17:30:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/diriyah-13801"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun", "kickoff": "2027-01-08T14:45:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"] }
+  ],
+  "unconfirmed": []
+}
