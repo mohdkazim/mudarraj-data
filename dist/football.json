@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-04T15:42:10.510Z",
+ "generatedAt": "2026-12-04T16:37:28.685Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
   "results": 656,
-  "pending": 0
+  "pending": 1
  },
  "teams": [
   {
@@ -49759,9 +49759,24 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569527",
-    "https://www.emaratalyoum.com/sports/local/6VELNFXLPVE35F56NGQUPUGGOM/"
+    "https://www.emaratalyoum.com/sports/local/6VELNFXLPVE35F56NGQUPUGGOM/",
+    "https://www.uaeproleague.ae/ar/fixtures/22e17f92-7604-11f1-b32b-0289588efdb9"
    ],
    "updatedAt": "2026-12-04T15:42:10.365Z",
+   "goals": [
+    {
+     "minute": 14,
+     "side": "away",
+     "player": "Kouame Autonne",
+     "type": "goal"
+    },
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Victor Henrique",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
