@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-04T16:37:28.685Z",
+ "generatedAt": "2026-12-04T17:43:24.951Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1105,
-  "pending": 1
+  "results": 1106,
+  "pending": 2
  },
  "teams": [
   {
@@ -77266,8 +77266,15 @@
    "away": "sa-al-kholood",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "King Khalid Sports City",
@@ -77280,12 +77287,36 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/football/league/saudi-league-649",
-    "https://www.saff.com.sa/championship.php?id=415"
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%81%D8%B1%D9%8A%D9%82/%D9%86%D9%8A%D9%88%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/wAkyC3TRtoab_WnYrSjEP",
+    "https://sabq.org/article/jcvllh4"
    ],
+   "goals": [
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Julian Domingues",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "home",
+     "player": "Abdulaziz Al-Othman",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Julian Domingues",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "away",
+     "player": "Antoine Essomba",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-04T17:43:24.724Z",
    "venueFrom": "home-ground"
   },
   {

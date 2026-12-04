@@ -5208,3 +5208,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-04 (2026-12-04T16:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r10-ae-ajman-ae-united added scorers to the confirmed result
+
+## 2026-12-04 (2026-12-04T17:35:00Z)
+- 1 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-neom-sa-al-kholood 1-3 FT
