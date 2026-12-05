@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T16:37:06.421Z",
+ "generatedAt": "2026-12-05T17:43:29.878Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 658,
-  "pending": 2
+  "results": 661,
+  "pending": 9
  },
  "teams": [
   {
@@ -50016,8 +50016,11 @@
    "away": "ae-kalba",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Hamdan bin Rashid Al Maktoum Stadium",
@@ -50030,9 +50033,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f96-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=10&s=2026-2027"
+    "https://www.365scores.com/en-us/football/team/hatta-club-11135",
+    "https://www.albayan.ae/sports/uae-stadiums/1569680"
    ],
+   "updatedAt": "2026-12-05T17:43:29.738Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50187,8 +50191,15 @@
    "away": "ae-bani-yas",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Hamdan bin Zayed Stadium",
@@ -50201,9 +50212,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f94-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=10&s=2026-2027"
+    "https://www.365scores.com/en-uk/football/match/uae-pro-league-549/al-dhafra-baniyas-8345-8352-549"
    ],
+   "goals": [
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "away",
+     "player": "Jacob Awoute",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-05T17:43:29.738Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50222,8 +50242,15 @@
    "away": "ae-khorfakkan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Sharjah Stadium",
@@ -50236,9 +50263,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f9c-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=10&s=2026-2027"
+    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549"
    ],
+   "updatedAt": "2026-12-05T17:43:29.738Z",
    "venueFrom": "home-ground"
   },
   {

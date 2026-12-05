@@ -1,0 +1,22 @@
+{
+  "run": "2026-12-05T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r10-ae-al-dhafra-ae-bani-yas", "status": "FT", "score": [0,1], "ht": [0,0],
+      "goals": [ { "minute": 90, "extra": 1, "side": "away", "player": "Jacob Awoute", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/en-uk/football/match/uae-pro-league-549/al-dhafra-baniyas-8345-8352-549"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r10-ae-sharjah-ae-khorfakkan", "status": "FT", "score": [2,2], "ht": [2,0],
+      "sources": ["https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r10-ae-hatta-ae-kalba", "status": "FT", "score": [2,1],
+      "sources": ["https://www.365scores.com/en-us/football/team/hatta-club-11135", "https://www.albayan.ae/sports/uae-stadiums/1569680"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r14-gb-eng-aston-villa-gb-eng-crystal-palace", "claim": "3-3", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "epl-2026-27-regular-r14-gb-eng-bournemouth-gb-eng-hull-city", "claim": "0-2", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "epl-2026-27-regular-r14-gb-eng-leeds-united-gb-eng-ipswich-town", "claim": "2-1", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv", "claim": "1-2", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "bundesliga-2026-27-regular-r12-de-bayer-leverkusen-de-borussia-monchengladbach", "claim": "3-1", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "bundesliga-2026-27-regular-r12-de-fc-augsburg-de-fc-koln", "claim": "2-0", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05", "claim": "1-3", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim", "claim": "1-1", "sources": ["https://www.skysports.com/football-scores-fixtures"] }
+  ]
+}
