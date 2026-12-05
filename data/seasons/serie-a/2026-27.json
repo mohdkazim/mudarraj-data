@@ -6195,13 +6195,21 @@
    "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 4,
+    "ht": [
+     4,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/frosinone-inter-4-4-pio-esposito-firma-il-pari-al-90/"
+   ],
+   "updatedAt": "2026-12-05T19:42:56.856Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-napoli-it-lecce",

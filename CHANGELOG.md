@@ -5261,3 +5261,9 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv 1-2 FT
   - ✓ result bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05 1-3 FT
   - ✓ result uae-pro-league-2026-27-regular-r10-ae-hatta-ae-kalba added scorers to the confirmed result
+
+## 2026-12-05 (2026-12-05T19:35:00Z)
+- 3 change(s) applied, 0 rejected, 5 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r14-it-frosinone-it-inter-milan 4-4 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh 3-1 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem 2-6 FT

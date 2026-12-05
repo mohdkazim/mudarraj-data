@@ -5577,16 +5577,22 @@
    "away": "sa-al-fateh",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.saff.com.sa/championship.php?id=415"
-   ]
+    "https://www.saff.com.sa/championship.php?id=415",
+    "https://www.okaz.com.sa/sport/na/2279032"
+   ],
+   "updatedAt": "2026-12-05T19:42:56.856Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem",
@@ -5602,17 +5608,17 @@
    "away": "sa-al-hazem",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 6
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
     "https://www.saff.com.sa/championship.php?id=415"
-   ]
+   ],
+   "updatedAt": "2026-12-05T19:42:56.856Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r10-sa-abha-sa-al-kholood",

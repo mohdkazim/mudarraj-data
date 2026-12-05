@@ -1,0 +1,14 @@
+{
+  "run": "2026-12-05T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r14-it-frosinone-it-inter-milan", "status": "FT", "score": [4,4], "ht": [4,1],
+      "sources": ["https://www.365scores.com/it/news/serie-a/frosinone-inter-4-4-pio-esposito-firma-il-pari-al-90/"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh", "status": "FT", "score": [3,1], "ht": [0,1],
+      "sources": ["https://www.saff.com.sa/championship.php?id=415", "https://www.okaz.com.sa/sport/na/2279032"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem", "status": "FT", "score": [2,6],
+      "sources": ["https://www.saff.com.sa/championship.php?id=415"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r14-gb-eng-manchester-united-gb-eng-coventry-city", "claim": "3-1", "sources": ["https://www.arabnews.com/football/man-utd-end-wait-for-premier-league-win-after-fan-protest-delays-kick-off-3015368"] }
+  ]
+}

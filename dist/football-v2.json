@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T18:43:21.910Z",
+ "generatedAt": "2026-12-05T19:42:57.065Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1122,
-  "pending": 4
+  "results": 1125,
+  "pending": 5
  },
  "teams": [
   {
@@ -77797,8 +77797,15 @@
    "away": "sa-al-fateh",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Majma'ah Sports City",
@@ -77811,11 +77818,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.saff.com.sa/championship.php?id=415"
+    "https://www.saff.com.sa/championship.php?id=415",
+    "https://www.okaz.com.sa/sport/na/2279032"
    ],
+   "updatedAt": "2026-12-05T19:42:56.856Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78195,8 +78201,11 @@
    "away": "sa-al-hazem",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 6
+   },
    "venue": {
     "name": {
      "en": "Prince Faisal bin Fahd Sports City",
@@ -78209,12 +78218,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261120&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
     "https://www.saff.com.sa/championship.php?id=415"
    ],
+   "updatedAt": "2026-12-05T19:42:56.856Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78462,8 +78468,15 @@
    "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 4,
+    "ht": [
+     4,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Benito Stirpe",
@@ -78476,8 +78489,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=37"
+    "https://www.365scores.com/it/news/serie-a/frosinone-inter-4-4-pio-esposito-firma-il-pari-al-90/"
    ],
+   "updatedAt": "2026-12-05T19:42:56.856Z",
    "venueFrom": "home-ground"
   },
   {
