@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T01:46:01.519Z",
+ "generatedAt": "2026-12-05T15:37:10.321Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 657,
+  "results": 658,
   "pending": 1
  },
  "teams": [
@@ -49977,8 +49977,11 @@
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Stamford Bridge",
@@ -49991,8 +49994,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football/news/13618809/chelsea-3-0-liverpool-moises-caicedo-emmanuel-emegha-and-estevao-on-target-as-blues-beat-10-man-visitors",
+    "https://www.365scores.com/pt-br/news/magazine/chelsea-vence-classico-liverpool-premier-league/"
    ],
+   "updatedAt": "2026-12-05T15:37:10.158Z",
    "venueFrom": "home-ground"
   },
   {

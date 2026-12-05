@@ -5238,3 +5238,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acl2-2026-27-groups-gf-r06-au-adelaide-united-th-bg-pathum-united added scorers to the confirmed result
   - ✓ result acl2-2026-27-groups-gg-r06-cn-shanghai-shenhua-kh-pkr-svay-rieng added scorers to the confirmed result
   - ✓ result acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po added scorers to the confirmed result
+
+## 2026-12-05 (2026-12-05T15:35:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result epl-2026-27-regular-r14-gb-eng-chelsea-gb-eng-liverpool 3-0 FT
