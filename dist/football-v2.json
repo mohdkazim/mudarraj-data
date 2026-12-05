@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T21:41:48.345Z",
+ "generatedAt": "2026-12-05T22:37:30.813Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1131,
-  "pending": 1
+  "results": 1132,
+  "pending": 2
  },
  "teams": [
   {
@@ -78723,8 +78723,11 @@
    "away": "it-lecce",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Stadio Diego Armando Maradona",
@@ -78737,8 +78740,17 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=37"
+    "https://www.365scores.com/it/news/serie-a/napoli-lecce-0-1-geubbels-punisce-allegri-mctominay-sbaglia-il-rigore/"
    ],
+   "goals": [
+    {
+     "minute": 10,
+     "side": "away",
+     "player": "Willem Geubbels",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-05T22:37:30.611Z",
    "venueFrom": "home-ground"
   },
   {

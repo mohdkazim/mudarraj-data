@@ -5281,3 +5281,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result epl-2026-27-regular-r14-gb-eng-bournemouth-gb-eng-hull-city 0-2 FT
   - ✓ result epl-2026-27-regular-r14-gb-eng-aston-villa-gb-eng-crystal-palace added scorers to the confirmed result
+
+## 2026-12-06 (2026-12-05T22:35:00Z)
+- 1 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r14-it-napoli-it-lecce 0-1 FT
