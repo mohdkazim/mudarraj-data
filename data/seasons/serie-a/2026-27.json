@@ -6151,13 +6151,35 @@
    "away": "it-como",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=37"
-   ]
+    "https://www.365scores.com/en-uk/football/match/serie-a-17/como-monza-293-6117-17"
+   ],
+   "goals": [
+    {
+     "minute": 29,
+     "side": "home",
+     "player": "Gustavo Varela",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Ricardo Mangas",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-05T16:37:06.284Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-frosinone-it-inter-milan",

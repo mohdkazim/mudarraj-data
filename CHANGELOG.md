@@ -5242,3 +5242,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-05 (2026-12-05T15:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result epl-2026-27-regular-r14-gb-eng-chelsea-gb-eng-liverpool 3-0 FT
+
+## 2026-12-05 (2026-12-05T16:35:00Z)
+- 1 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r14-it-monza-it-como 2-0 FT
