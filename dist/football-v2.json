@@ -1,6 +1,6 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-04T22:42:25.908Z",
+ "generatedAt": "2026-12-05T01:46:01.519Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
@@ -76032,7 +76032,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 4
+    "away": 4,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -76048,9 +76052,36 @@
    "sources": [
     "https://www.skysports.com/football-scores-fixtures/2026-12-02",
     "https://www.arabnews.com/football/real-madrid-bounce-back-with-4-0-win-at-sociedad-3014988",
-    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/"
+    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-real-madrid-23"
    ],
    "updatedAt": "2026-12-02T21:39:40.440Z",
+   "goals": [
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Eduardo Camavinga",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Antonio Rüdiger",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "away",
+     "player": "Arda Güler",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Vinícius Júnior",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -76433,9 +76464,30 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/pt-br/news/magazine/manchester-united-perde-premier-league-arsenal/",
-    "https://www.skysports.com/football/aston-villa-vs-everton/5020318906729917232"
+    "https://www.skysports.com/football/aston-villa-vs-everton/5020318906729917232",
+    "https://www.skysports.com/football/aston-villa-vs-everton/live/559564"
    ],
    "updatedAt": "2026-12-03T01:47:10.661Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "Jake O'Brien",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "João Gomes",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Brian Madjo",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -76668,6 +76720,26 @@
     "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-adelaide-united-fc-aus-1-2-bg-pathum-united"
    ],
    "updatedAt": "2026-12-03T13:37:29.452Z",
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Chanathip Songkrasin",
+     "type": "goal"
+    },
+    {
+     "minute": 24,
+     "side": "away",
+     "player": "Marin Jurina",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Jay Barnett",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -76706,6 +76778,27 @@
     "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-lion-city-sailors-fc-sgp-3-0-tai-po-fc-hkg"
    ],
    "updatedAt": "2026-12-03T14:38:21.649Z",
+   "goals": [
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "Toni Datkovic",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Matthias Phaeton",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Bailey Wright",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -76748,6 +76841,14 @@
     "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam"
    ],
    "updatedAt": "2026-12-03T13:37:29.452Z",
+   "goals": [
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Han Jiawen",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {

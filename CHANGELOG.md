@@ -5230,3 +5230,11 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-05 (2026-12-04T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r14-it-bologna-it-roma 1-0 FT
+
+## 2026-12-05 (2026-12-05T02:15:00Z)
+- 5 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid added half-time and scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r13-gb-eng-aston-villa-gb-eng-everton added scorers to the confirmed result
+  - ✓ result acl2-2026-27-groups-gf-r06-au-adelaide-united-th-bg-pathum-united added scorers to the confirmed result
+  - ✓ result acl2-2026-27-groups-gg-r06-cn-shanghai-shenhua-kh-pkr-svay-rieng added scorers to the confirmed result
+  - ✓ result acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po added scorers to the confirmed result

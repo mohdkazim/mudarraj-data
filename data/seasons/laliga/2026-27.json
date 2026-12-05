@@ -6993,16 +6993,47 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 4
+    "away": 4,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures/2026-12-02",
     "https://www.arabnews.com/football/real-madrid-bounce-back-with-4-0-win-at-sociedad-3014988",
-    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/"
+    "https://www.365scores.com/es/news/real-madrid-real-sociedad-posiciones/",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-real-madrid-23"
    ],
-   "updatedAt": "2026-12-02T21:39:40.440Z"
+   "updatedAt": "2026-12-02T21:39:40.440Z",
+   "goals": [
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Eduardo Camavinga",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Antonio Rüdiger",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "away",
+     "player": "Arda Güler",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Vinícius Júnior",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r23-es-barcelona-es-atletico-madrid",

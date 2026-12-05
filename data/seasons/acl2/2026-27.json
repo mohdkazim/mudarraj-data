@@ -3340,7 +3340,27 @@
    "sources": [
     "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-adelaide-united-fc-aus-1-2-bg-pathum-united"
    ],
-   "updatedAt": "2026-12-03T13:37:29.452Z"
+   "updatedAt": "2026-12-03T13:37:29.452Z",
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Chanathip Songkrasin",
+     "type": "goal"
+    },
+    {
+     "minute": 24,
+     "side": "away",
+     "player": "Marin Jurina",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Jay Barnett",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po",
@@ -3366,7 +3386,28 @@
    "sources": [
     "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-lion-city-sailors-fc-sgp-3-0-tai-po-fc-hkg"
    ],
-   "updatedAt": "2026-12-03T14:38:21.649Z"
+   "updatedAt": "2026-12-03T14:38:21.649Z",
+   "goals": [
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "Toni Datkovic",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Matthias Phaeton",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Bailey Wright",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-gg-r06-cn-shanghai-shenhua-kh-pkr-svay-rieng",
@@ -3396,7 +3437,15 @@
    "sources": [
     "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam"
    ],
-   "updatedAt": "2026-12-03T13:37:29.452Z"
+   "updatedAt": "2026-12-03T13:37:29.452Z",
+   "goals": [
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Han Jiawen",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-gg-r06-jp-machida-zelvia-sg-tampines-rovers",

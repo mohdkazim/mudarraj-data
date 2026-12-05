@@ -1,0 +1,40 @@
+{
+  "run": "2026-12-05T02:15:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r23-es-real-sociedad-es-real-madrid", "status": "FT", "score": [0,4], "ht": [0,0],
+      "goals": [
+        { "minute": 51, "side": "away", "player": "Eduardo Camavinga", "type": "goal" },
+        { "minute": 65, "side": "away", "player": "Antonio Rüdiger", "type": "goal" },
+        { "minute": 71, "side": "away", "player": "Arda Güler", "type": "goal" },
+        { "minute": 76, "side": "away", "player": "Vinícius Júnior", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-real-madrid-23"] },
+    { "op": "result", "match": "epl-2026-27-regular-r13-gb-eng-aston-villa-gb-eng-everton", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 7, "side": "away", "player": "Jake O'Brien", "type": "goal" },
+        { "minute": 60, "side": "home", "player": "João Gomes", "type": "goal" },
+        { "minute": 75, "side": "home", "player": "Brian Madjo", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/aston-villa-vs-everton/live/559564"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gf-r06-au-adelaide-united-th-bg-pathum-united", "status": "FT", "score": [1,2],
+      "goals": [
+        { "minute": 9, "side": "away", "player": "Chanathip Songkrasin", "type": "goal" },
+        { "minute": 24, "side": "away", "player": "Marin Jurina", "type": "goal" },
+        { "minute": 48, "side": "home", "player": "Jay Barnett", "type": "goal" }
+      ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-adelaide-united-fc-aus-1-2-bg-pathum-united"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gg-r06-cn-shanghai-shenhua-kh-pkr-svay-rieng", "status": "FT", "score": [1,0], "ht": [0,0],
+      "goals": [ { "minute": 82, "side": "home", "player": "Han Jiawen", "type": "goal" } ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gf-r06-sg-lion-city-sailors-hk-tai-po", "status": "FT", "score": [3,0],
+      "goals": [
+        { "minute": 34, "side": "home", "player": "Toni Datkovic", "type": "goal" },
+        { "minute": 41, "side": "home", "player": "Matthias Phaeton", "type": "goal" },
+        { "minute": 90, "extra": 2, "side": "home", "player": "Bailey Wright", "type": "goal" }
+      ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-lion-city-sailors-fc-sgp-3-0-tai-po-fc-hkg"] }
+  ],
+  "unconfirmed": [
+    { "match": "laliga-2026-27-regular-r15-es-alaves-es-espanyol", "claim": "2-2", "sources": ["https://www.skysports.com/football-scores-fixtures"] }
+  ]
+}
