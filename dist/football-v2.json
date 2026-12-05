@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T20:39:38.405Z",
+ "generatedAt": "2026-12-05T21:41:48.345Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1130,
-  "pending": 2
+  "results": 1131,
+  "pending": 1
  },
  "teams": [
   {
@@ -78257,9 +78257,49 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699",
+    "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574"
    ],
    "updatedAt": "2026-12-05T20:39:38.190Z",
+   "goals": [
+    {
+     "minute": 13,
+     "side": "away",
+     "player": "J Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "Y Pino",
+     "type": "goal"
+    },
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "J Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "home",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "home",
+     "player": "B Madjo",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "I Mbaye",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -78278,8 +78318,11 @@
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Vitality Stadium",
@@ -78292,8 +78335,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.khaleejtimes.com/sports/football/man-united-end-winless-run-chelsea-thrash-liverpool"
    ],
+   "updatedAt": "2026-12-05T21:41:48.213Z",
    "venueFrom": "home-ground"
   },
   {

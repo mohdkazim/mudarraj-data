@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-05T21:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-bournemouth-gb-eng-hull-city", "status": "FT", "score": [0,2],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.khaleejtimes.com/sports/football/man-united-end-winless-run-chelsea-thrash-liverpool"] },
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-aston-villa-gb-eng-crystal-palace", "status": "FT", "score": [3,3],
+      "goals": [
+        { "minute": 13, "side": "away", "player": "J Mateta", "type": "goal" },
+        { "minute": 35, "side": "away", "player": "Y Pino", "type": "goal" },
+        { "minute": 42, "side": "away", "player": "J Mateta", "type": "goal" },
+        { "minute": 79, "side": "home", "player": "Alysson", "type": "goal" },
+        { "minute": 84, "side": "home", "player": "B Madjo", "type": "goal" },
+        { "minute": 90, "extra": 5, "side": "home", "player": "I Mbaye", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574"] }
+  ],
+  "unconfirmed": []
+}
