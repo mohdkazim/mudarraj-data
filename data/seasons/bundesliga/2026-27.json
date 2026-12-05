@@ -5441,14 +5441,18 @@
    "away": "de-borussia-monchengladbach",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/bayer-04-leverkusen-vs-borussia-moenchengladbach/liveticker"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-05T18:43:21.723Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-fc-augsburg-de-fc-koln",
@@ -5464,14 +5468,37 @@
    "away": "de-fc-koln",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Borna Sosa",
+     "type": "own-goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Mert Kömür",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-05T18:43:21.723Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05",
@@ -5487,14 +5514,18 @@
    "away": "de-mainz-05",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-05T18:43:21.723Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim",
@@ -5510,14 +5541,18 @@
    "away": "de-tsg-hoffenheim",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-05T18:43:21.723Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv",
@@ -5533,14 +5568,18 @@
    "away": "de-hamburger-sv",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-05T18:43:21.723Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-eintracht-frankfurt-de-werder-bremen",

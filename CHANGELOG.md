@@ -5252,3 +5252,12 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result uae-pro-league-2026-27-regular-r10-ae-al-dhafra-ae-bani-yas 0-1 FT
   - ✓ result uae-pro-league-2026-27-regular-r10-ae-sharjah-ae-khorfakkan 2-2 FT
   - ✓ result uae-pro-league-2026-27-regular-r10-ae-hatta-ae-kalba 2-1 FT
+
+## 2026-12-05 (2026-12-05T18:35:00Z)
+- 6 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r12-de-fc-augsburg-de-fc-koln 2-0 FT
+  - ✓ result bundesliga-2026-27-regular-r12-de-bayer-leverkusen-de-borussia-monchengladbach 3-1 FT
+  - ✓ result bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim 1-1 FT
+  - ✓ result bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv 1-2 FT
+  - ✓ result bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05 1-3 FT
+  - ✓ result uae-pro-league-2026-27-regular-r10-ae-hatta-ae-kalba added scorers to the confirmed result

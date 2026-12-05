@@ -3270,9 +3270,32 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/team/hatta-club-11135",
-    "https://www.albayan.ae/sports/uae-stadiums/1569680"
+    "https://www.albayan.ae/sports/uae-stadiums/1569680",
+    "https://www.uaeproleague.ae/en/news-and-gallery/hatta",
+    "https://www.uaeproleague.ae/en/fixtures/22e17f96-7604-11f1-b32b-0289588efdb9"
    ],
-   "updatedAt": "2026-12-05T17:43:29.738Z"
+   "updatedAt": "2026-12-05T17:43:29.738Z",
+   "goals": [
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "Dominique Simon",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Benjamin Tetteh",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "home",
+     "player": "Hamdan Humaid Hasan",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r10-ae-al-dhafra-ae-bani-yas",

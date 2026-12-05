@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-05T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-fc-augsburg-de-fc-koln", "status": "FT", "score": [2,0], "ht": [0,0],
+      "goals": [
+        { "minute": 75, "side": "home", "player": "Borna Sosa", "type": "own-goal" },
+        { "minute": 90, "extra": 1, "side": "home", "player": "Mert Kömür", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-bayer-leverkusen-de-borussia-monchengladbach", "status": "FT", "score": [3,1], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim", "status": "FT", "score": [1,1], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv", "status": "FT", "score": [1,2], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05", "status": "FT", "score": [1,3], "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r10-ae-hatta-ae-kalba", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 34, "side": "home", "player": "Dominique Simon", "type": "goal" },
+        { "minute": 65, "side": "away", "player": "Benjamin Tetteh", "type": "penalty" },
+        { "minute": 90, "extra": 4, "side": "home", "player": "Hamdan Humaid Hasan", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/en/news-and-gallery/hatta", "https://www.uaeproleague.ae/en/fixtures/22e17f96-7604-11f1-b32b-0289588efdb9"] }
+  ],
+  "unconfirmed": []
+}
