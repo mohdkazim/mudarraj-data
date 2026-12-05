@@ -6209,7 +6209,57 @@
    "sources": [
     "https://www.365scores.com/it/news/serie-a/frosinone-inter-4-4-pio-esposito-firma-il-pari-al-90/"
    ],
-   "updatedAt": "2026-12-05T19:42:56.856Z"
+   "updatedAt": "2026-12-05T19:42:56.856Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "home",
+     "player": "Farès Ghedjemis",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    },
+    {
+     "minute": 23,
+     "side": "home",
+     "player": "Anthony Oyono",
+     "type": "goal"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Tomas Bobcek",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Alessio Zerbin",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "Pio Esposito",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Luis Henrique",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Pio Esposito",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-napoli-it-lecce",

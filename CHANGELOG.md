@@ -5267,3 +5267,12 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result serie-a-2026-27-regular-r14-it-frosinone-it-inter-milan 4-4 FT
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-fayha-sa-al-fateh 3-1 FT
   - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-riyadh-sa-al-hazem 2-6 FT
+
+## 2026-12-06 (2026-12-05T20:35:00Z)
+- 6 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result epl-2026-27-regular-r14-gb-eng-aston-villa-gb-eng-crystal-palace 3-3 FT
+  - ✓ result epl-2026-27-regular-r14-gb-eng-leeds-united-gb-eng-ipswich-town 2-1 FT
+  - ✓ result epl-2026-27-regular-r14-gb-eng-manchester-united-gb-eng-coventry-city 3-1 FT
+  - ✓ result epl-2026-27-regular-r14-gb-eng-nottingham-forest-gb-eng-brighton 0-0 FT
+  - ✓ result bundesliga-2026-27-regular-r12-de-eintracht-frankfurt-de-werder-bremen 2-1 FT
+  - ✓ result serie-a-2026-27-regular-r14-it-frosinone-it-inter-milan added scorers to the confirmed result

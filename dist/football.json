@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T19:42:57.065Z",
+ "generatedAt": "2026-12-05T20:39:38.405Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 661,
-  "pending": 5
+  "results": 665,
+  "pending": 2
  },
  "teams": [
   {
@@ -50078,8 +50078,11 @@
    "away": "gb-eng-crystal-palace",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Villa Park",
@@ -50092,8 +50095,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50146,8 +50151,11 @@
    "away": "gb-eng-ipswich-town",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Elland Road",
@@ -50160,8 +50168,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50180,8 +50190,11 @@
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Old Trafford",
@@ -50194,8 +50207,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50307,8 +50322,11 @@
    "away": "gb-eng-brighton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "City Ground",
@@ -50321,8 +50339,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {

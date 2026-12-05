@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T19:42:57.065Z",
+ "generatedAt": "2026-12-05T20:39:38.405Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1125,
-  "pending": 5
+  "results": 1130,
+  "pending": 2
  },
  "teams": [
   {
@@ -78239,8 +78239,11 @@
    "away": "gb-eng-crystal-palace",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Villa Park",
@@ -78253,8 +78256,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78307,8 +78312,11 @@
    "away": "gb-eng-ipswich-town",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Elland Road",
@@ -78321,8 +78329,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78341,8 +78351,11 @@
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Old Trafford",
@@ -78355,8 +78368,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78492,6 +78507,56 @@
     "https://www.365scores.com/it/news/serie-a/frosinone-inter-4-4-pio-esposito-firma-il-pari-al-90/"
    ],
    "updatedAt": "2026-12-05T19:42:56.856Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "home",
+     "player": "Farès Ghedjemis",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    },
+    {
+     "minute": 23,
+     "side": "home",
+     "player": "Anthony Oyono",
+     "type": "goal"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Tomas Bobcek",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Alessio Zerbin",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "Pio Esposito",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Luis Henrique",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Pio Esposito",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -78510,8 +78575,15 @@
    "away": "de-werder-bremen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Deutsche Bank Park",
@@ -78524,9 +78596,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
+    "https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-werder-bremen-match-report-highlights-matchday-12-40307",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Mick Schmetgens",
+     "type": "goal"
+    },
+    {
+     "minute": 29,
+     "side": "home",
+     "player": "Marco Friedl",
+     "type": "own-goal"
+    },
+    {
+     "minute": 64,
+     "side": "home",
+     "player": "Farès Chaïbi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78545,8 +78638,11 @@
    "away": "gb-eng-brighton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "City Ground",
@@ -78559,8 +78655,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-05T20:39:38.190Z",
    "venueFrom": "home-ground"
   },
   {

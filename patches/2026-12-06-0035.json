@@ -1,0 +1,33 @@
+{
+  "run": "2026-12-05T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-aston-villa-gb-eng-crystal-palace", "status": "FT", "score": [3,3],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"] },
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-leeds-united-gb-eng-ipswich-town", "status": "FT", "score": [2,1],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"] },
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-manchester-united-gb-eng-coventry-city", "status": "FT", "score": [3,1],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"] },
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-nottingham-forest-gb-eng-brighton", "status": "FT", "score": [0,0], "goals": [],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-eintracht-frankfurt-de-werder-bremen", "status": "FT", "score": [2,1], "ht": [1,1],
+      "goals": [
+        { "minute": 20, "side": "away", "player": "Mick Schmetgens", "type": "goal" },
+        { "minute": 29, "side": "home", "player": "Marco Friedl", "type": "own-goal" },
+        { "minute": 64, "side": "home", "player": "Farès Chaïbi", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-werder-bremen-match-report-highlights-matchday-12-40307", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r14-it-frosinone-it-inter-milan", "status": "FT", "score": [4,4], "ht": [4,1],
+      "goals": [
+        { "minute": 2, "side": "home", "player": "Farès Ghedjemis", "type": "goal" },
+        { "minute": 9, "side": "away", "player": "Marcus Thuram", "type": "goal" },
+        { "minute": 23, "side": "home", "player": "Anthony Oyono", "type": "goal" },
+        { "minute": 30, "side": "home", "player": "Tomas Bobcek", "type": "goal" },
+        { "minute": 45, "side": "home", "player": "Alessio Zerbin", "type": "goal" },
+        { "minute": 73, "side": "away", "player": "Pio Esposito", "type": "goal" },
+        { "minute": 90, "side": "away", "player": "Luis Henrique", "type": "goal" },
+        { "minute": 90, "side": "away", "player": "Pio Esposito", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/frosinone-inter-4-4-pio-esposito-firma-il-pari-al-90/"] }
+  ],
+  "unconfirmed": []
+}

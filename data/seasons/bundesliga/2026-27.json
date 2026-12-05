@@ -5595,14 +5595,42 @@
    "away": "de-werder-bremen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-werder-bremen-match-report-highlights-matchday-12-40307",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Mick Schmetgens",
+     "type": "goal"
+    },
+    {
+     "minute": 29,
+     "side": "home",
+     "player": "Marco Friedl",
+     "type": "own-goal"
+    },
+    {
+     "minute": 64,
+     "side": "home",
+     "player": "Farès Chaïbi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-05T20:39:38.190Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-schalke-04-de-borussia-dortmund",
