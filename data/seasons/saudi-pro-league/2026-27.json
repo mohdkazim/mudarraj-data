@@ -4926,31 +4926,6 @@
    ]
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-ettifaq",
-   "away": "sa-al-hazem",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
    "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ittihad-sa-al-ahli-saudi",
    "stage": {
     "key": "regular",
@@ -5020,30 +4995,6 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ]
-  },
-  {
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-qadsiah",
-   "away": "sa-al-fateh",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
    ]
@@ -5487,15 +5438,46 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://sabq.org/article/9soqkhg",
-    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268"
+    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-khaleej-club-ittihad-jeddah-8593-12138-649"
    ],
-   "updatedAt": "2026-12-04T20:37:20.728Z"
+   "updatedAt": "2026-12-04T20:37:20.728Z",
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Danilo Pereira",
+     "type": "own-goal"
+    },
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Youssef En-Nesyri",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Mansour Hamzi",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Youssef En-Nesyri",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly",
@@ -5653,7 +5635,7 @@
     "round": 15
    },
    "kickoff": "2026-12-10T14:45:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-faisaly",
    "away": "sa-al-khaleej",
    "homePlaceholder": null,
@@ -5666,7 +5648,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
    ]
   },
   {
@@ -5793,7 +5776,7 @@
     "round": 15
    },
    "kickoff": "2026-12-10T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-diriyah",
    "away": "sa-al-fayha",
    "homePlaceholder": null,
@@ -5806,7 +5789,33 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-11T11:40:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-qadsiah",
+   "away": "sa-al-fateh",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
    ]
   },
   {
@@ -5833,6 +5842,32 @@
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
     "https://www.365scores.com/football/team/neom-sc-55793",
     "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-neom-sc-8941-55793-649"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-12T14:25:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-ettifaq",
+   "away": "sa-al-hazem",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
    ]
   },
   {
@@ -6000,7 +6035,7 @@
     "round": 16
    },
    "kickoff": "2026-12-15T14:50:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-hazem",
    "away": "sa-al-qadsiah",
    "homePlaceholder": null,
@@ -6012,7 +6047,8 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649"
+    "https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649",
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
    ]
   },
   {
@@ -6024,7 +6060,7 @@
     "round": 16
    },
    "kickoff": "2026-12-15T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-ahli-saudi",
    "away": "sa-al-ettifaq",
    "homePlaceholder": null,
@@ -6035,7 +6071,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649"
+    "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649",
+    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
    ]
   },
   {
@@ -6094,7 +6131,7 @@
     "round": 16
    },
    "kickoff": "2026-12-16T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-fayha",
    "away": "sa-al-nassr",
    "homePlaceholder": null,
@@ -6106,7 +6143,8 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649",
+    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
    ]
   },
   {
@@ -6188,7 +6226,7 @@
     "round": 16
    },
    "kickoff": "2026-12-18T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-taawoun",
    "away": "sa-al-faisaly",
    "homePlaceholder": null,
@@ -6199,7 +6237,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649",
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
    ]
   },
   {

@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T22:37:30.813Z",
+ "generatedAt": "2026-12-06T01:50:23.097Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 666,
-  "pending": 2
+  "results": 667,
+  "pending": 1
  },
  "teams": [
   {
@@ -49713,7 +49713,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -49728,9 +49732,30 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569353",
-    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1030"
    ],
    "updatedAt": "2026-12-03T19:38:24.838Z",
+   "goals": [
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "نيكولاس خيمينيز",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "فاكوندو دانيل",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "علي صالح",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -49752,7 +49777,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -49767,9 +49796,30 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569395",
-    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1032"
    ],
    "updatedAt": "2026-12-03T19:38:24.838Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "روبين فيليب",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "أندرسون تاليسكا",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "بابا بيلو إيلو",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -49943,8 +49993,11 @@
    "away": "es-espanyol",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Mendizorroza",
@@ -49957,8 +50010,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
+   "updatedAt": "2026-12-06T01:50:21.155Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50346,9 +50400,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549"
+    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549",
+    "https://www.uaeproleague.ae/ar/fixtures/22e17f9c-7604-11f1-b32b-0289588efdb9"
    ],
    "updatedAt": "2026-12-05T17:43:29.738Z",
+   "goals": [
+    {
+     "minute": 25,
+     "side": "home",
+     "player": "Harib Abdulla",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Rilwanu Sarki",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "away",
+     "player": "Akram Nakach",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {

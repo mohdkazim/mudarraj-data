@@ -3133,15 +3133,40 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569353",
-    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1030"
    ],
-   "updatedAt": "2026-12-03T19:38:24.838Z"
+   "updatedAt": "2026-12-03T19:38:24.838Z",
+   "goals": [
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "نيكولاس خيمينيز",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "فاكوندو دانيل",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "علي صالح",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r10-ae-al-jazira-ae-al-ain",
@@ -3160,15 +3185,40 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569395",
-    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1032"
    ],
-   "updatedAt": "2026-12-03T19:38:24.838Z"
+   "updatedAt": "2026-12-03T19:38:24.838Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "روبين فيليب",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "أندرسون تاليسكا",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "بابا بيلو إيلو",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r10-ae-ajman-ae-united",
@@ -3362,9 +3412,37 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549"
+    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549",
+    "https://www.uaeproleague.ae/ar/fixtures/22e17f9c-7604-11f1-b32b-0289588efdb9"
    ],
-   "updatedAt": "2026-12-05T17:43:29.738Z"
+   "updatedAt": "2026-12-05T17:43:29.738Z",
+   "goals": [
+    {
+     "minute": 25,
+     "side": "home",
+     "player": "Harib Abdulla",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Rilwanu Sarki",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "away",
+     "player": "Akram Nakach",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r11-ae-al-ain-ae-hatta",

@@ -5444,15 +5444,47 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/bayer-04-leverkusen-vs-borussia-moenchengladbach/liveticker"
    ],
-   "updatedAt": "2026-12-05T18:43:21.723Z"
+   "updatedAt": "2026-12-05T18:43:21.723Z",
+   "goals": [
+    {
+     "minute": 4,
+     "side": "away",
+     "player": "Wael Mohya",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "penalty"
+    },
+    {
+     "minute": 89,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "penalty"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-fc-augsburg-de-fc-koln",
@@ -5571,15 +5603,41 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/1-fc-union-berlin-vs-hamburger-sv/liveticker"
    ],
-   "updatedAt": "2026-12-05T18:43:21.723Z"
+   "updatedAt": "2026-12-05T18:43:21.723Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "away",
+     "player": "Fábio Vieira",
+     "type": "penalty"
+    },
+    {
+     "minute": 20,
+     "side": "home",
+     "player": "Andrej Ilić",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "away",
+     "player": "Nicolás Capaldo",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-eintracht-frankfurt-de-werder-bremen",
@@ -5679,6 +5737,29 @@
    ]
   },
   {
+   "id": "bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-11T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-hamburger-sv",
+   "away": "de-schalke-04",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ]
+  },
+  {
    "id": "bundesliga-2026-27-regular-r13-de-borussia-dortmund-de-fc-augsburg",
    "stage": {
     "key": "regular",
@@ -5687,7 +5768,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-borussia-dortmund",
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
@@ -5697,29 +5778,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-borussia-monchengladbach",
-   "away": "de-eintracht-frankfurt",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ]
   },
   {
@@ -5731,7 +5791,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-fc-koln",
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
@@ -5741,51 +5801,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-hamburger-sv",
-   "away": "de-schalke-04",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-mainz-05",
-   "away": "de-sc-freiburg",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ]
   },
   {
@@ -5797,7 +5814,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sc-paderborn",
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
@@ -5807,29 +5824,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-tsg-hoffenheim",
-   "away": "de-bayern-munich",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ]
   },
   {
@@ -5841,7 +5837,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-vfb-stuttgart",
    "away": "de-union-berlin",
    "homePlaceholder": null,
@@ -5851,7 +5847,77 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-borussia-monchengladbach",
+   "away": "de-eintracht-frankfurt",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-13T14:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-mainz-05",
+   "away": "de-sc-freiburg",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-13T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-tsg-hoffenheim",
+   "away": "de-bayern-munich",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ]
   },
   {
@@ -5862,8 +5928,8 @@
     "group": null,
     "round": 13
    },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2026-12-13T18:30:00Z",
+   "timeConfirmed": true,
    "home": "de-werder-bremen",
    "away": "de-bayer-leverkusen",
    "homePlaceholder": null,
@@ -5873,7 +5939,31 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-18T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-bayern-munich",
+   "away": "de-werder-bremen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {
@@ -5885,7 +5975,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-bayer-leverkusen",
    "away": "de-eintracht-frankfurt",
    "homePlaceholder": null,
@@ -5895,29 +5985,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-bayern-munich",
-   "away": "de-werder-bremen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {
@@ -5929,7 +5998,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-fc-augsburg",
    "away": "de-sc-paderborn",
    "homePlaceholder": null,
@@ -5939,7 +6008,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {
@@ -5951,7 +6021,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-mainz-05",
    "away": "de-fc-koln",
    "homePlaceholder": null,
@@ -5961,73 +6031,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-rb-leipzig",
-   "away": "de-borussia-dortmund",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-sc-freiburg",
-   "away": "de-vfb-stuttgart",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-schalke-04",
-   "away": "de-borussia-monchengladbach",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {
@@ -6039,7 +6044,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sv-elversberg",
    "away": "de-hamburger-sv",
    "homePlaceholder": null,
@@ -6049,7 +6054,54 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-rb-leipzig",
+   "away": "de-borussia-dortmund",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-20T14:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-sc-freiburg",
+   "away": "de-vfb-stuttgart",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {
@@ -6060,8 +6112,8 @@
     "group": null,
     "round": 14
    },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2026-12-20T16:30:00Z",
+   "timeConfirmed": true,
    "home": "de-union-berlin",
    "away": "de-tsg-hoffenheim",
    "homePlaceholder": null,
@@ -6071,7 +6123,31 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-20T18:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-schalke-04",
+   "away": "de-borussia-monchengladbach",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {

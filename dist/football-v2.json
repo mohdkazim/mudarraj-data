@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-05T22:37:30.813Z",
+ "generatedAt": "2026-12-06T01:50:23.097Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1132,
-  "pending": 2
+  "results": 1133,
+  "pending": 1
  },
  "teams": [
   {
@@ -71928,43 +71928,6 @@
   {
    "competition": "saudi-pro-league",
    "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-ettifaq",
-   "away": "sa-al-hazem",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al-Ettifaq Club Stadium",
-     "ar": "ملعب نادي الاتفاق"
-    },
-    "city": {
-     "en": "Dammam",
-     "ar": "الدمام"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ittihad-sa-al-ahli-saudi",
    "stage": {
     "key": "regular",
@@ -72067,42 +72030,6 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-qadsiah",
-   "away": "sa-al-fateh",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Prince Mohammed bin Fahd Stadium",
-     "ar": "استاد الأمير محمد بن فهد"
-    },
-    "city": {
-     "en": "Dammam",
-     "ar": "الدمام"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
    ],
@@ -77041,7 +76968,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -77056,9 +76987,30 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569353",
-    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1030"
    ],
    "updatedAt": "2026-12-03T19:38:24.838Z",
+   "goals": [
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "نيكولاس خيمينيز",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "فاكوندو دانيل",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "علي صالح",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -77218,7 +77170,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -77233,9 +77189,30 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/1569395",
-    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/"
+    "https://www.365scores.com/ar/news/magazine/%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-2026-2027-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7-9/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1032"
    ],
    "updatedAt": "2026-12-03T19:38:24.838Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "روبين فيليب",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "أندرسون تاليسكا",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "بابا بيلو إيلو",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -77493,7 +77470,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -77508,9 +77489,36 @@
    "neutral": false,
    "sources": [
     "https://sabq.org/article/9soqkhg",
-    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268"
+    "https://www.arabnews.com/sport/ronaldo-strike-moves-al-nassr-to-second-in-saudi-pro-league-3015268",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-khaleej-club-ittihad-jeddah-8593-12138-649"
    ],
    "updatedAt": "2026-12-04T20:37:20.728Z",
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Danilo Pereira",
+     "type": "own-goal"
+    },
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Youssef En-Nesyri",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Mansour Hamzi",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Youssef En-Nesyri",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -77763,8 +77771,11 @@
    "away": "es-espanyol",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Mendizorroza",
@@ -77777,8 +77788,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
+   "updatedAt": "2026-12-06T01:50:21.155Z",
    "venueFrom": "home-ground"
   },
   {
@@ -78000,7 +78012,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -78015,9 +78031,37 @@
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/bayer-04-leverkusen-vs-borussia-moenchengladbach/liveticker"
    ],
    "updatedAt": "2026-12-05T18:43:21.723Z",
+   "goals": [
+    {
+     "minute": 4,
+     "side": "away",
+     "player": "Wael Mohya",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "penalty"
+    },
+    {
+     "minute": 89,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "penalty"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -78165,7 +78209,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -78180,9 +78228,31 @@
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/1-fc-union-berlin-vs-hamburger-sv/liveticker"
    ],
    "updatedAt": "2026-12-05T18:43:21.723Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "away",
+     "player": "Fábio Vieira",
+     "type": "penalty"
+    },
+    {
+     "minute": 20,
+     "side": "home",
+     "player": "Andrej Ilić",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "away",
+     "player": "Nicolás Capaldo",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -78507,9 +78577,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549"
+    "https://www.365scores.com/football/match/arabian-gulf-league-549/khor-fakkan-sharjah-sc-8351-11134-549",
+    "https://www.uaeproleague.ae/ar/fixtures/22e17f9c-7604-11f1-b32b-0289588efdb9"
    ],
    "updatedAt": "2026-12-05T17:43:29.738Z",
+   "goals": [
+    {
+     "minute": 25,
+     "side": "home",
+     "player": "Harib Abdulla",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Rilwanu Sarki",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "away",
+     "player": "Akram Nakach",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80635,7 +80733,7 @@
     "round": 15
    },
    "kickoff": "2026-12-10T14:45:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-faisaly",
    "away": "sa-al-khaleej",
    "homePlaceholder": null,
@@ -80657,7 +80755,8 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -80847,7 +80946,7 @@
     "round": 15
    },
    "kickoff": "2026-12-10T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-diriyah",
    "away": "sa-al-fayha",
    "homePlaceholder": null,
@@ -80869,7 +80968,80 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-11T11:40:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-qadsiah",
+   "away": "sa-al-fateh",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Prince Mohammed bin Fahd Stadium",
+     "ar": "استاد الأمير محمد بن فهد"
+    },
+    "city": {
+     "en": "Dammam",
+     "ar": "الدمام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-11T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-hamburger-sv",
+   "away": "de-schalke-04",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Volksparkstadion",
+     "ar": "فولكسبارك شتاديون"
+    },
+    "city": {
+     "en": "Hamburg",
+     "ar": "هامبورغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ],
    "venueFrom": "home-ground"
   },
@@ -81084,6 +81256,44 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-12T14:25:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-ettifaq",
+   "away": "sa-al-hazem",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al-Ettifaq Club Stadium",
+     "ar": "ملعب نادي الاتفاق"
+    },
+    "city": {
+     "en": "Dammam",
+     "ar": "الدمام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "bundesliga",
    "season": "2026-27",
    "id": "bundesliga-2026-27-regular-r13-de-borussia-dortmund-de-fc-augsburg",
@@ -81094,7 +81304,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-borussia-dortmund",
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
@@ -81113,41 +81323,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-borussia-monchengladbach",
-   "away": "de-eintracht-frankfurt",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Borussia-Park",
-     "ar": "بوروسيا بارك"
-    },
-    "city": {
-     "en": "Mönchengladbach",
-     "ar": "مونشنغلادباخ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ],
    "venueFrom": "home-ground"
   },
@@ -81162,7 +81339,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-fc-koln",
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
@@ -81181,75 +81358,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-hamburger-sv",
-   "away": "de-schalke-04",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Volksparkstadion",
-     "ar": "فولكسبارك شتاديون"
-    },
-    "city": {
-     "en": "Hamburg",
-     "ar": "هامبورغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-mainz-05",
-   "away": "de-sc-freiburg",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "MEWA Arena",
-     "ar": "ميوا أرينا"
-    },
-    "city": {
-     "en": "Mainz",
-     "ar": "ماينتس"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ],
    "venueFrom": "home-ground"
   },
@@ -81264,7 +81374,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sc-paderborn",
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
@@ -81274,42 +81384,9 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ]
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-tsg-hoffenheim",
-   "away": "de-bayern-munich",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "SNP Arena",
-     "ar": "راين نيكار أرينا"
-    },
-    "city": {
-     "en": "Sinsheim",
-     "ar": "سينسهايم"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ],
-   "venueFrom": "home-ground"
   },
   {
    "competition": "bundesliga",
@@ -81322,7 +81399,7 @@
     "round": 13
    },
    "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-vfb-stuttgart",
    "away": "de-union-berlin",
    "homePlaceholder": null,
@@ -81341,41 +81418,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 13
-   },
-   "kickoff": "2026-12-12T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-werder-bremen",
-   "away": "de-bayer-leverkusen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Weserstadion",
-     "ar": "ويسير-ستاديون"
-    },
-    "city": {
-     "en": "Bremen",
-     "ar": "بريمن"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ],
    "venueFrom": "home-ground"
   },
@@ -81547,6 +81591,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-borussia-monchengladbach",
+   "away": "de-eintracht-frankfurt",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Borussia-Park",
+     "ar": "بوروسيا بارك"
+    },
+    "city": {
+     "en": "Mönchengladbach",
+     "ar": "مونشنغلادباخ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ],
    "venueFrom": "home-ground"
   },
@@ -81859,6 +81938,41 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-13T14:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-mainz-05",
+   "away": "de-sc-freiburg",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "MEWA Arena",
+     "ar": "ميوا أرينا"
+    },
+    "city": {
+     "en": "Mainz",
+     "ar": "ماينتس"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "uae-pro-league",
    "season": "2026-27",
    "id": "uae-pro-league-2026-27-regular-r11-ae-al-dhafra-ae-al-nasr",
@@ -81929,6 +82043,41 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-13T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-tsg-hoffenheim",
+   "away": "de-bayern-munich",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "SNP Arena",
+     "ar": "راين نيكار أرينا"
+    },
+    "city": {
+     "en": "Sinsheim",
+     "ar": "سينسهايم"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r15-gb-eng-coventry-city-gb-eng-aston-villa",
@@ -81993,6 +82142,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2026-12-13T18:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-werder-bremen",
+   "away": "de-bayer-leverkusen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Weserstadion",
+     "ar": "ويسير-ستاديون"
+    },
+    "city": {
+     "en": "Bremen",
+     "ar": "بريمن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
    ],
    "venueFrom": "home-ground"
   },
@@ -82451,7 +82635,7 @@
     "round": 16
    },
    "kickoff": "2026-12-15T14:50:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-hazem",
    "away": "sa-al-qadsiah",
    "homePlaceholder": null,
@@ -82472,7 +82656,8 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649"
+    "https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649",
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -82487,7 +82672,7 @@
     "round": 16
    },
    "kickoff": "2026-12-15T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-ahli-saudi",
    "away": "sa-al-ettifaq",
    "homePlaceholder": null,
@@ -82507,7 +82692,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649"
+    "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649",
+    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -82617,7 +82803,7 @@
     "round": 16
    },
    "kickoff": "2026-12-16T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-fayha",
    "away": "sa-al-nassr",
    "homePlaceholder": null,
@@ -82638,7 +82824,8 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649",
+    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -82783,7 +82970,7 @@
     "round": 16
    },
    "kickoff": "2026-12-18T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-taawoun",
    "away": "sa-al-faisaly",
    "homePlaceholder": null,
@@ -82803,7 +82990,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649",
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -82838,6 +83026,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-18T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-bayern-munich",
+   "away": "de-werder-bremen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Allianz Arena",
+     "ar": "أليانز أرينا"
+    },
+    "city": {
+     "en": "Munich",
+     "ar": "ميونخ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ],
    "venueFrom": "home-ground"
   },
@@ -82920,7 +83143,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-bayer-leverkusen",
    "away": "de-eintracht-frankfurt",
    "homePlaceholder": null,
@@ -82939,41 +83162,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-bayern-munich",
-   "away": "de-werder-bremen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Allianz Arena",
-     "ar": "أليانز أرينا"
-    },
-    "city": {
-     "en": "Munich",
-     "ar": "ميونخ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ],
    "venueFrom": "home-ground"
   },
@@ -82988,7 +83178,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-fc-augsburg",
    "away": "de-sc-paderborn",
    "homePlaceholder": null,
@@ -82998,7 +83188,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ]
   },
   {
@@ -83012,7 +83203,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-mainz-05",
    "away": "de-fc-koln",
    "homePlaceholder": null,
@@ -83031,109 +83222,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-rb-leipzig",
-   "away": "de-borussia-dortmund",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Red Bull Arena",
-     "ar": "ريد بول أرينا"
-    },
-    "city": {
-     "en": "Leipzig",
-     "ar": "لايبزيغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-sc-freiburg",
-   "away": "de-vfb-stuttgart",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Europa-Park Stadion",
-     "ar": "ملعب يوروبا بارك"
-    },
-    "city": {
-     "en": "Freiburg im Breisgau",
-     "ar": "فرايبورغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-schalke-04",
-   "away": "de-borussia-monchengladbach",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Veltins-Arena",
-     "ar": "فيلتينس أرينا"
-    },
-    "city": {
-     "en": "Gelsenkirchen",
-     "ar": "غيلسنكيرشن"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ],
    "venueFrom": "home-ground"
   },
@@ -83148,7 +83238,7 @@
     "round": 14
    },
    "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sv-elversberg",
    "away": "de-hamburger-sv",
    "homePlaceholder": null,
@@ -83167,41 +83257,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r14-de-union-berlin-de-tsg-hoffenheim",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 14
-   },
-   "kickoff": "2026-12-19T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-union-berlin",
-   "away": "de-tsg-hoffenheim",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadion An der Alten Försterei",
-     "ar": "شتاديون آن دير آلته فورشتراي"
-    },
-    "city": {
-     "en": "Berlin",
-     "ar": "برلين"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ],
    "venueFrom": "home-ground"
   },
@@ -83273,6 +83330,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-rb-leipzig",
+   "away": "de-borussia-dortmund",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Red Bull Arena",
+     "ar": "ريد بول أرينا"
+    },
+    "city": {
+     "en": "Leipzig",
+     "ar": "لايبزيغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ],
    "venueFrom": "home-ground"
   },
@@ -83413,6 +83505,76 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-20T14:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-sc-freiburg",
+   "away": "de-vfb-stuttgart",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Europa-Park Stadion",
+     "ar": "ملعب يوروبا بارك"
+    },
+    "city": {
+     "en": "Freiburg im Breisgau",
+     "ar": "فرايبورغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r14-de-union-berlin-de-tsg-hoffenheim",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-20T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-union-berlin",
+   "away": "de-tsg-hoffenheim",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadion An der Alten Försterei",
+     "ar": "شتاديون آن دير آلته فورشتراي"
+    },
+    "city": {
+     "en": "Berlin",
+     "ar": "برلين"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "saudi-super-cup",
    "season": "2026-27",
    "id": "saudi-super-cup-2026-27-sf-sa-al-nassr-sa-al-kholood",
@@ -83480,6 +83642,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 14
+   },
+   "kickoff": "2026-12-20T18:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-schalke-04",
+   "away": "de-borussia-monchengladbach",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Veltins-Arena",
+     "ar": "فيلتينس أرينا"
+    },
+    "city": {
+     "en": "Gelsenkirchen",
+     "ar": "غيلسنكيرشن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
    ],
    "venueFrom": "home-ground"
   },

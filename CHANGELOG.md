@@ -5285,3 +5285,39 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-06 (2026-12-05T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r14-it-napoli-it-lecce 0-1 FT
+
+## 2026-12-06 (2026-12-06T01:50:21Z)
+- 33 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r15-es-alaves-es-espanyol 2-2 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-khaleej-sa-al-ittihad added half-time and scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r12-de-bayer-leverkusen-de-borussia-monchengladbach added half-time and scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv added half-time and scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r10-ae-sharjah-ae-khorfakkan added scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r10-ae-al-jazira-ae-al-ain added half-time and scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r10-ae-al-wahda-ae-al-wasl added half-time and scorers to the confirmed result
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04 kick-off 2026-12-11T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-sc-paderborn-de-sv-elversberg kick-off 2026-12-12T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-fc-koln-de-rb-leipzig kick-off 2026-12-12T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-vfb-stuttgart-de-union-berlin kick-off 2026-12-12T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-borussia-dortmund-de-fc-augsburg kick-off 2026-12-12T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt kick-off 2026-12-12T17:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg kick-off 2026-12-13T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich kick-off 2026-12-13T16:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen kick-off 2026-12-13T18:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen kick-off 2026-12-18T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv kick-off 2026-12-19T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln kick-off 2026-12-19T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-fc-augsburg-de-sc-paderborn kick-off 2026-12-19T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-bayer-leverkusen-de-eintracht-frankfurt kick-off 2026-12-19T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund kick-off 2026-12-19T17:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart kick-off 2026-12-20T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-union-berlin-de-tsg-hoffenheim kick-off 2026-12-20T16:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach kick-off 2026-12-20T18:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh kick-off 2026-12-11T11:40:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem kick-off 2026-12-12T14:25:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej kick-off 2026-12-10T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha kick-off 2026-12-10T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah kick-off 2026-12-15T14:50:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq kick-off 2026-12-15T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-fayha-sa-al-nassr kick-off 2026-12-16T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly kick-off 2026-12-18T17:30:00Z
