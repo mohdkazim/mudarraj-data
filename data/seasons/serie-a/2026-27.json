@@ -6365,14 +6365,47 @@
    "away": "it-atalanta",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata",
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/lazio-atalanta-2-2-cronaca-zaccagni-krstovic-kessie/"
+   ],
+   "goals": [
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Franck Kessié",
+     "type": "penalty"
+    },
+    {
+     "minute": 27,
+     "side": "away",
+     "player": "Nikola Krstovic",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Romano Floriani",
+     "type": "goal"
+    },
+    {
+     "minute": 46,
+     "side": "home",
+     "player": "Mattia Zaccagni",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T16:37:17.583Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-juventus-it-udinese",
