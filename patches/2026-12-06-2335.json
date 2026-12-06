@@ -1,0 +1,33 @@
+{
+  "run": "2026-12-06T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-newcastle-united-gb-eng-sunderland", "status": "FT", "score": [0,1],
+      "goals": [ { "minute": 45, "extra": 5, "side": "away", "player": "T Hume", "type": "penalty" } ],
+      "sources": ["https://www.skysports.com/football/newcastle-united-vs-sunderland/5950143329155635232",
+                  "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+                  "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"] },
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-tottenham-hotspur-gb-eng-arsenal", "status": "FT", "score": [1,1],
+      "sources": ["https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
+                  "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r14-it-juventus-it-udinese", "status": "FT", "score": [4,0], "ht": [1,0],
+      "goals": [
+        { "minute": 17, "side": "home", "player": "Christian Kabasele", "type": "own-goal" },
+        { "minute": 51, "side": "home", "player": "Nick Woltemade", "type": "goal" },
+        { "minute": 77, "side": "home", "player": "Kerim Alajbegovic", "type": "goal" },
+        { "minute": 80, "side": "home", "player": "Jeremie Boga", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/en-us/football/match/serie-a-17/juventus-udinese-226-229-17",
+                  "https://www.365scores.com/it/news/serie-a/juventus-udinese-4-0-woltemade-alajbegovic-e-boga-travolgono-zanetti/"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-sv-elversberg-de-vfb-stuttgart", "status": "FT", "score": [5,2], "ht": [3,0],
+      "goals": [
+        { "minute": 13, "side": "home", "player": "Francis Onyeka", "type": "goal" },
+        { "minute": 19, "side": "home", "player": "Noel Futkeu", "type": "goal" },
+        { "minute": 41, "side": "home", "player": "Noel Futkeu", "type": "goal" },
+        { "minute": 72, "side": "home", "player": "Maurice Krattenmacher", "type": "goal" },
+        { "minute": 74, "side": "away", "player": "Deniz Undav", "type": "goal" },
+        { "minute": 76, "side": "away", "player": "Dženan Pejčinović", "type": "goal" },
+        { "minute": 79, "side": "home", "player": "Lasse Günther", "type": "goal" } ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/elversberg-vfb-stuttgart-match-report-highlights-matchday-12-40321",
+                  "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/sv-elversberg-vs-vfb-stuttgart/liveticker"] }
+  ],
+  "unconfirmed": []
+}

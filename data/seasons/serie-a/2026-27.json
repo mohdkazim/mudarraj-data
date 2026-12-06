@@ -6421,13 +6421,48 @@
    "away": "it-udinese",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=37"
-   ]
+    "https://www.365scores.com/en-us/football/match/serie-a-17/juventus-udinese-226-229-17",
+    "https://www.365scores.com/it/news/serie-a/juventus-udinese-4-0-woltemade-alajbegovic-e-boga-travolgono-zanetti/"
+   ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Christian Kabasele",
+     "type": "own-goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Nick Woltemade",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Kerim Alajbegovic",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Jeremie Boga",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T19:42:57.599Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-ac-milan-it-parma",

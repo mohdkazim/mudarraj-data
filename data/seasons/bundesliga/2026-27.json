@@ -5738,14 +5738,66 @@
    "away": "de-vfb-stuttgart",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 2,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/elversberg-vfb-stuttgart-match-report-highlights-matchday-12-40321",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/sv-elversberg-vs-vfb-stuttgart/liveticker"
+   ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "Francis Onyeka",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Noel Futkeu",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Noel Futkeu",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "home",
+     "player": "Maurice Krattenmacher",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "player": "Deniz Undav",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Dženan Pejčinović",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "home",
+     "player": "Lasse Günther",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T19:42:57.599Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04",

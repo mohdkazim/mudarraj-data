@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-06T17:37:53.673Z",
+ "generatedAt": "2026-12-06T19:42:57.779Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 863,
-  "results": 668,
-  "pending": 2
+  "results": 670,
+  "pending": 1
  },
  "teams": [
   {
@@ -50565,8 +50565,11 @@
    "away": "gb-eng-sunderland",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "St James' Park",
@@ -50579,8 +50582,20 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+    "https://www.skysports.com/football/newcastle-united-vs-sunderland/5950143329155635232",
+    "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"
    ],
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 5,
+     "side": "away",
+     "player": "T Hume",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-06T19:42:57.599Z",
    "venueFrom": "home-ground"
   },
   {
@@ -50599,8 +50614,11 @@
    "away": "gb-eng-arsenal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Tottenham Hotspur Stadium",
@@ -50613,8 +50631,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+    "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
+    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"
    ],
+   "updatedAt": "2026-12-06T19:42:57.599Z",
    "venueFrom": "home-ground"
   },
   {

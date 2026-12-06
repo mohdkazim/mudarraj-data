@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-06T17:37:53.673Z",
+ "generatedAt": "2026-12-06T19:42:57.779Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1137,
-  "pending": 2
+  "results": 1141,
+  "pending": 1
  },
  "teams": [
   {
@@ -79011,8 +79011,11 @@
    "away": "gb-eng-sunderland",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "St James' Park",
@@ -79025,8 +79028,20 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+    "https://www.skysports.com/football/newcastle-united-vs-sunderland/5950143329155635232",
+    "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"
    ],
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 5,
+     "side": "away",
+     "player": "T Hume",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-06T19:42:57.599Z",
    "venueFrom": "home-ground"
   },
   {
@@ -79159,8 +79174,15 @@
    "away": "de-vfb-stuttgart",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 2,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Ursapharm-Arena",
@@ -79173,9 +79195,54 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12"
+    "https://www.bundesliga.com/en/bundesliga/news/elversberg-vfb-stuttgart-match-report-highlights-matchday-12-40321",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/sv-elversberg-vs-vfb-stuttgart/liveticker"
    ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "Francis Onyeka",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Noel Futkeu",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Noel Futkeu",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "home",
+     "player": "Maurice Krattenmacher",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "player": "Deniz Undav",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Dženan Pejčinović",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "home",
+     "player": "Lasse Günther",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T19:42:57.599Z",
    "venueFrom": "home-ground"
   },
   {
@@ -79194,8 +79261,11 @@
    "away": "gb-eng-arsenal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Tottenham Hotspur Stadium",
@@ -79208,8 +79278,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
+    "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
+    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"
    ],
+   "updatedAt": "2026-12-06T19:42:57.599Z",
    "venueFrom": "home-ground"
   },
   {
@@ -79228,8 +79300,15 @@
    "away": "it-udinese",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Allianz Stadium",
@@ -79242,8 +79321,36 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=37"
+    "https://www.365scores.com/en-us/football/match/serie-a-17/juventus-udinese-226-229-17",
+    "https://www.365scores.com/it/news/serie-a/juventus-udinese-4-0-woltemade-alajbegovic-e-boga-travolgono-zanetti/"
    ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Christian Kabasele",
+     "type": "own-goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Nick Woltemade",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Kerim Alajbegovic",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Jeremie Boga",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T19:42:57.599Z",
    "venueFrom": "home-ground"
   },
   {
