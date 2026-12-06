@@ -1,0 +1,19 @@
+{
+ "run": "2026-12-06T22:35:31Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "serie-a-2026-27-regular-r14-it-ac-milan-it-parma",
+   "status": "FT",
+   "score": [1, 0],
+   "goals": [
+    { "minute": 83, "side": "home", "player": "Ardon Jashari", "type": "goal" }
+   ],
+   "sources": [
+    "https://www.365scores.com/it/news/serie-a/milan-parma-1-0-jashari-entra-e-decide-all-83/",
+    "https://www.skysports.com/serie-a-scores-fixtures"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

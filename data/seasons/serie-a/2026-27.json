@@ -6478,13 +6478,26 @@
    "away": "it-parma",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/milan-parma-1-0-jashari-entra-e-decide-all-83/",
+    "https://www.skysports.com/serie-a-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Ardon Jashari",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T22:36:18.295Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-venezia-it-sassuolo",

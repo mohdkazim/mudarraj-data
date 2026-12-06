@@ -5341,3 +5341,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r14-gb-eng-tottenham-hotspur-gb-eng-arsenal 1-1 FT
   - ✓ result serie-a-2026-27-regular-r14-it-juventus-it-udinese 4-0 FT
   - ✓ result bundesliga-2026-27-regular-r12-de-sv-elversberg-de-vfb-stuttgart 5-2 FT
+
+## 2026-12-07 (2026-12-06T22:35:31Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r14-it-ac-milan-it-parma 1-0 FT
