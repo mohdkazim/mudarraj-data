@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-06T01:50:23.097Z",
+ "generatedAt": "2026-12-06T14:37:00.097Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1976,
-  "results": 1133,
+  "results": 1134,
   "pending": 1
  },
  "teams": [
@@ -78901,8 +78901,15 @@
    "away": "it-torino",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Luigi Ferraris",
@@ -78915,8 +78922,35 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=37"
+    "https://365scores.com/it/news/serie-a/genoa-torino-2-2-pellegri-risponde-a-traore-all-89"
    ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "away",
+     "player": "Cesare Casadei",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Hamed Traoré",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Junior Messias",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Pietro Pellegri",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T14:36:59.918Z",
    "venueFrom": "home-ground"
   },
   {

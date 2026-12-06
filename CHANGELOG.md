@@ -5321,3 +5321,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq kick-off 2026-12-15T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-fayha-sa-al-nassr kick-off 2026-12-16T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly kick-off 2026-12-18T17:30:00Z
+
+## 2026-12-06 (2026-12-06T14:35:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r14-it-genoa-it-torino 2-2 FT

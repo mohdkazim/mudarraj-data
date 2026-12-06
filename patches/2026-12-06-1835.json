@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-06T14:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "serie-a-2026-27-regular-r14-it-genoa-it-torino",
+      "status": "FT",
+      "score": [2, 2],
+      "ht": [1, 1],
+      "goals": [
+        { "minute": 13, "side": "away", "player": "Cesare Casadei", "type": "goal" },
+        { "minute": 35, "side": "home", "player": "Hamed Traoré", "type": "goal" },
+        { "minute": 61, "side": "home", "player": "Junior Messias", "type": "goal" },
+        { "minute": 89, "side": "away", "player": "Pietro Pellegri", "type": "goal" }
+      ],
+      "sources": ["https://365scores.com/it/news/serie-a/genoa-torino-2-2-pellegri-risponde-a-traore-all-89"]
+    }
+  ],
+  "unconfirmed": []
+}

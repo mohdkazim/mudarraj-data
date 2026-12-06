@@ -6309,13 +6309,47 @@
    "away": "it-torino",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206&limit=37"
-   ]
+    "https://365scores.com/it/news/serie-a/genoa-torino-2-2-pellegri-risponde-a-traore-all-89"
+   ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "away",
+     "player": "Cesare Casadei",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Hamed Traoré",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Junior Messias",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Pietro Pellegri",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-06T14:36:59.918Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-lazio-it-atalanta",
