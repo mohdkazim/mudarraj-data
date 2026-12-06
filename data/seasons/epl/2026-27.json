@@ -6311,13 +6311,21 @@
    "away": "gb-eng-fulham",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
-   ]
+    "https://www.365scores.com/en-us/football/match/premier-league-7/everton-fulham-107-120-7"
+   ],
+   "updatedAt": "2026-12-06T17:37:53.528Z"
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-newcastle-united-gb-eng-sunderland",

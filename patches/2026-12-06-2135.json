@@ -1,0 +1,11 @@
+{
+  "run": "2026-12-06T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r12-de-schalke-04-de-borussia-dortmund", "status": "FT", "score": [0,1],
+      "goals": [ { "minute": 19, "side": "away", "player": "Serhou Guirassy", "type": "goal" } ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/schalke-borussia-dortmund-match-report-highlights-matchday-12-40318"] },
+    { "op": "result", "match": "epl-2026-27-regular-r14-gb-eng-everton-gb-eng-fulham", "status": "FT", "score": [2,2], "ht": [1,1],
+      "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/everton-fulham-107-120-7"] }
+  ],
+  "unconfirmed": []
+}
