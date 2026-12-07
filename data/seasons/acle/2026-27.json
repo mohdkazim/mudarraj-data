@@ -3646,14 +3646,17 @@
    "away": "ir-tractor",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
-   ]
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn"
+   ],
+   "updatedAt": "2026-12-07T17:36:55.564Z"
   },
   {
    "id": "acle-2026-27-league-west-gwest-r06-ae-al-wasl-sa-al-ittihad",

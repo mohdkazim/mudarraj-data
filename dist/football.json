@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-07T16:36:54.156Z",
+ "generatedAt": "2026-12-07T17:36:55.767Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 871,
-  "results": 677,
+  "results": 678,
   "pending": 2
  },
  "teams": [
@@ -51161,8 +51161,11 @@
    "away": "ir-tractor",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Pakhtakor Stadium",
@@ -51175,9 +51178,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn"
    ],
+   "updatedAt": "2026-12-07T17:36:55.564Z",
    "venueFrom": "home-ground"
   },
   {
