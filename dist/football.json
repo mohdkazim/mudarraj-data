@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-07T19:38:30.173Z",
+ "generatedAt": "2026-12-07T20:37:15.237Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 871,
-  "results": 680,
-  "pending": 1
+  "results": 681,
+  "pending": 2
  },
  "teams": [
   {
@@ -51279,8 +51279,15 @@
    "away": "uz-neftchi-fergana",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Basra International Stadium",
@@ -51293,13 +51300,13 @@
    },
    "neutral": true,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/esteghlal-fc-tehran-neftchi-fargona-9358-15105-623"
    ],
    "venueSources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
     "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf"
-   ]
+   ],
+   "updatedAt": "2026-12-07T20:37:15.083Z"
   },
   {
    "competition": "acle",
