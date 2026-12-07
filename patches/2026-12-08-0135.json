@@ -1,0 +1,37 @@
+{
+ "run": "2026-12-07T21:35:00Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "acle-2026-27-league-west-gwest-r06-sa-al-hilal-ae-al-ain",
+   "status": "FT",
+   "score": [1, 0],
+   "ht": [0, 0],
+   "goals": [
+    { "minute": 88, "side": "home", "player": "Ollie Watkins", "type": "goal" }
+   ],
+   "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-hilal-sfc-ksa-1-0-al-ain-fc-uae"]
+  },
+  {
+   "op": "result",
+   "match": "acle-2026-27-league-west-gwest-r06-qa-al-sadd-iq-al-quwa-al-jawiya",
+   "status": "FT",
+   "score": [6, 1],
+   "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-sadd-sc-qat-6-1-air-force-sc-irq"]
+  },
+  {
+   "op": "result",
+   "match": "serie-a-2026-27-regular-r14-it-venezia-it-sassuolo",
+   "status": "FT",
+   "score": [2, 1],
+   "ht": [0, 1],
+   "goals": [
+    { "minute": 11, "side": "away", "player": "Kieron Bowie", "type": "goal" },
+    { "minute": 48, "side": "home", "player": "Andrea Adorante", "type": "goal" },
+    { "minute": 73, "side": "home", "player": "Andrea Adorante", "type": "goal" }
+   ],
+   "sources": ["https://www.365scores.com/it/news/serie-a/venezia-sassuolo-2-1-adorante-ribalta-i-neroverdi-in-dieci/"]
+  }
+ ],
+ "unconfirmed": []
+}

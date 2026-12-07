@@ -6527,7 +6527,27 @@
    "sources": [
     "https://www.365scores.com/it/news/serie-a/venezia-sassuolo-2-1-adorante-ribalta-i-neroverdi-in-dieci/"
    ],
-   "updatedAt": "2026-12-07T19:38:30.038Z"
+   "updatedAt": "2026-12-07T19:38:30.038Z",
+   "goals": [
+    {
+     "minute": 11,
+     "side": "away",
+     "player": "Kieron Bowie",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Andrea Adorante",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Andrea Adorante",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-fiorentina-it-cagliari",

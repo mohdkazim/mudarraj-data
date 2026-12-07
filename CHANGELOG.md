@@ -5406,3 +5406,9 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-08 (2026-12-07T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result acle-2026-27-league-west-gwest-r06-ir-esteghlal-uz-neftchi-fergana 1-1 FT
+
+## 2026-12-08 (2026-12-07T21:35:00Z)
+- 3 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result acle-2026-27-league-west-gwest-r06-sa-al-hilal-ae-al-ain 1-0 FT
+  - ✓ result acle-2026-27-league-west-gwest-r06-qa-al-sadd-iq-al-quwa-al-jawiya 6-1 FT
+  - ✓ result serie-a-2026-27-regular-r14-it-venezia-it-sassuolo added scorers to the confirmed result

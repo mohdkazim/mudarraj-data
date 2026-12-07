@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-07T20:37:15.237Z",
+ "generatedAt": "2026-12-07T21:37:11.529Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1984,
-  "results": 1155,
-  "pending": 2
+  "results": 1157,
+  "pending": 1
  },
  "teams": [
   {
@@ -80180,6 +80180,26 @@
     "https://www.365scores.com/it/news/serie-a/venezia-sassuolo-2-1-adorante-ribalta-i-neroverdi-in-dieci/"
    ],
    "updatedAt": "2026-12-07T19:38:30.038Z",
+   "goals": [
+    {
+     "minute": 11,
+     "side": "away",
+     "player": "Kieron Bowie",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Andrea Adorante",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Andrea Adorante",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80243,8 +80263,11 @@
    "away": "iq-al-quwa-al-jawiya",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Jassim bin Hamad Stadium",
@@ -80257,9 +80280,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-sadd-sc-qat-6-1-air-force-sc-irq"
    ],
+   "updatedAt": "2026-12-07T21:37:11.327Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80278,8 +80301,15 @@
    "away": "ae-al-ain",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Kingdom Arena",
@@ -80292,9 +80322,17 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-hilal-sfc-ksa-1-0-al-ain-fc-uae"
    ],
+   "goals": [
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-07T21:37:11.327Z",
    "venueFrom": "home-ground"
   },
   {
