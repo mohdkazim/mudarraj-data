@@ -1,0 +1,19 @@
+{
+ "run": "2026-12-07T22:35:00Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "serie-a-2026-27-regular-r14-it-fiorentina-it-cagliari",
+   "status": "FT",
+   "score": [3, 1],
+   "goals": [
+    { "minute": 14, "side": "away", "player": "Michel Adopo", "type": "goal" },
+    { "minute": 39, "side": "home", "player": "Mateo Pellegrino", "type": "goal" },
+    { "minute": 44, "side": "home", "player": "Mateo Pellegrino", "type": "goal" },
+    { "minute": 90, "side": "home", "player": "Christ Inao Oulaï", "type": "goal" }
+   ],
+   "sources": ["https://www.365scores.com/it/news/serie-a/fiorentina-cagliari-3-1-pellegrino-ribalta-i-sardi-con-una-doppietta/"]
+  }
+ ],
+ "unconfirmed": []
+}

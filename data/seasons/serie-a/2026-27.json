@@ -6563,13 +6563,43 @@
    "away": "it-cagliari",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/fiorentina-cagliari-3-1-pellegrino-ribalta-i-sardi-con-una-doppietta/"
+   ],
+   "goals": [
+    {
+     "minute": 14,
+     "side": "away",
+     "player": "Michel Adopo",
+     "type": "goal"
+    },
+    {
+     "minute": 39,
+     "side": "home",
+     "player": "Mateo Pellegrino",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "home",
+     "player": "Mateo Pellegrino",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Christ Inao Oulaï",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-07T22:37:18.296Z"
   },
   {
    "id": "serie-a-2026-27-regular-r15-it-udinese-it-frosinone",
