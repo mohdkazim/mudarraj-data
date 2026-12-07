@@ -5397,3 +5397,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result acle-2026-27-league-west-gwest-r06-ae-al-wasl-sa-al-ittihad 4-2 FT
   - ✓ result acle-2026-27-league-west-gwest-r06-sa-al-qadsiah-qa-al-shamal 3-2 FT
+
+## 2026-12-07 (2026-12-07T19:35:00Z)
+- 2 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r10-sa-abha-sa-al-kholood 1-1 FT
+  - ✓ result serie-a-2026-27-regular-r14-it-venezia-it-sassuolo 2-1 FT

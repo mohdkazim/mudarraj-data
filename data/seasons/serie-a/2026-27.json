@@ -6513,13 +6513,21 @@
    "away": "it-sassuolo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/venezia-sassuolo-2-1-adorante-ribalta-i-neroverdi-in-dieci/"
+   ],
+   "updatedAt": "2026-12-07T19:38:30.038Z"
   },
   {
    "id": "serie-a-2026-27-regular-r14-it-fiorentina-it-cagliari",

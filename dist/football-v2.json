@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-07T18:37:19.590Z",
+ "generatedAt": "2026-12-07T19:38:30.173Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 1984,
-  "results": 1152,
-  "pending": 2
+  "results": 1154,
+  "pending": 1
  },
  "teams": [
   {
@@ -79995,8 +79995,15 @@
    "away": "sa-al-kholood",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Prince Sultan bin Abdulaziz Sports City Stadium",
@@ -80009,10 +80016,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261207&lang=en&region=us",
-    "https://www.spl.com.sa/news/spl-reschedules-three-rounds-to-support-national-team-s-gulf-cup-preps",
-    "https://www.spl.com.sa/en/news/abha-alkholood-fixture-postponed"
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A7%D9%94%D8%A8%D9%87%D8%A7-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF/46uGdli3u85I-tE6cyvUI",
+    "https://sabq.org/article/53qa3zr"
    ],
+   "updatedAt": "2026-12-07T19:38:30.038Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80149,8 +80156,15 @@
    "away": "it-sassuolo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Pier Luigi Penzo",
@@ -80163,8 +80177,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207&limit=37"
+    "https://www.365scores.com/it/news/serie-a/venezia-sassuolo-2-1-adorante-ribalta-i-neroverdi-in-dieci/"
    ],
+   "updatedAt": "2026-12-07T19:38:30.038Z",
    "venueFrom": "home-ground"
   },
   {
