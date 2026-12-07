@@ -5555,9 +5555,36 @@
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12/rb-leipzig-vs-1-fsv-mainz-05/liveticker"
    ],
-   "updatedAt": "2026-12-05T18:43:21.723Z"
+   "updatedAt": "2026-12-05T18:43:21.723Z",
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Phillip Tietz",
+     "type": "goal"
+    },
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Rocco Reitz",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Jae-Sung Lee",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "away",
+     "player": "Max Finkgräfe",
+     "type": "own-goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim",
@@ -5576,15 +5603,34 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 1
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/fc-augsburg-vs-1-fc-koeln/liveticker",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/sport-club-freiburg-vs-tsg-hoffenheim/liveticker"
    ],
-   "updatedAt": "2026-12-05T18:43:21.723Z"
+   "updatedAt": "2026-12-05T18:43:21.723Z",
+   "goals": [
+    {
+     "minute": 26,
+     "side": "home",
+     "player": "Vincenzo Grifo",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Adam Daghim",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r12-de-union-berlin-de-hamburger-sv",

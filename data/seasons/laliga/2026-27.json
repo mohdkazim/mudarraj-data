@@ -7103,6 +7103,64 @@
    "status": "FT",
    "score": {
     "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"
+   ],
+   "updatedAt": "2026-12-06T01:50:21.155Z",
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Lucas Boyé",
+     "type": "penalty"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Clemens Riedel",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Roberto Fernández",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Toni Martínez",
+     "type": "penalty",
+     "extra": 4
+    }
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-racing-santander-es-deportivo-la-coruna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-05T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-racing-santander",
+   "away": "es-deportivo-la-coruna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
     "away": 2
    },
    "venue": null,
@@ -7110,7 +7168,237 @@
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
-   "updatedAt": "2026-12-06T01:50:21.155Z"
+   "updatedAt": "2026-12-07T01:52:17.906Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-rayo-vallecano-es-levante",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-05T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-rayo-vallecano",
+   "away": "es-levante",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ],
+   "updatedAt": "2026-12-07T01:52:17.906Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-villarreal-es-real-sociedad",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-05T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-villarreal",
+   "away": "es-real-sociedad",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ],
+   "updatedAt": "2026-12-07T01:52:17.906Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-barcelona-es-celta-vigo",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-05T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-barcelona",
+   "away": "es-celta-vigo",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rc-celta-15"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Gavi",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "home",
+     "player": "Anthony Gordon",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Williot Swedberg",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-07T01:52:17.906Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-osasuna-es-elche",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-06T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-osasuna",
+   "away": "es-elche",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ],
+   "updatedAt": "2026-12-07T01:52:17.906Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-athletic-club-es-real-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-06T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-athletic-club",
+   "away": "es-real-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-athletic-club-real-madrid-15"
+   ],
+   "goals": [
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Aymeric Laporte",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "away",
+     "player": "Dean Huijsen",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-07T01:52:17.906Z"
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-getafe-es-valencia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-06T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-getafe",
+   "away": "es-valencia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r15-es-atletico-madrid-es-real-betis",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-06T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-atletico-madrid",
+   "away": "es-real-betis",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r15-es-sevilla-es-malaga",
@@ -7121,7 +7409,7 @@
     "round": 15
    },
    "kickoff": "2026-12-07T20:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "es-sevilla",
    "away": "es-malaga",
    "homePlaceholder": null,
@@ -7131,7 +7419,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
+    "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27",
+    "https://www.laliga.com/en-GB/laliga-easports/results"
    ]
   },
   {

@@ -6089,15 +6089,40 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 0
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football/news/13618809/chelsea-3-0-liverpool-moises-caicedo-emmanuel-emegha-and-estevao-on-target-as-blues-beat-10-man-visitors",
-    "https://www.365scores.com/pt-br/news/magazine/chelsea-vence-classico-liverpool-premier-league/"
+    "https://www.365scores.com/pt-br/news/magazine/chelsea-vence-classico-liverpool-premier-league/",
+    "https://www.365scores.com/en-uk/football/match/premier-league-7/chelsea-liverpool-106-108-7"
    ],
-   "updatedAt": "2026-12-05T15:37:10.158Z"
+   "updatedAt": "2026-12-05T15:37:10.158Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Moises Caicedo",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Emmanuel Emegha",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "home",
+     "player": "Estêvão",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-aston-villa-gb-eng-crystal-palace",
@@ -6183,15 +6208,34 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.khaleejtimes.com/sports/football/man-united-end-winless-run-chelsea-thrash-liverpool"
+    "https://www.khaleejtimes.com/sports/football/man-united-end-winless-run-chelsea-thrash-liverpool",
+    "https://www.365scores.com/football/match/premier-league-7/bournemouth-hull-city-11-50-7"
    ],
-   "updatedAt": "2026-12-05T21:41:48.213Z"
+   "updatedAt": "2026-12-05T21:41:48.213Z",
+   "goals": [
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Lucas Gourna-Douath",
+     "type": "goal"
+    },
+    {
+     "minute": 67,
+     "side": "away",
+     "player": "Mohamed Bachir Belloumi",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-leeds-united-gb-eng-ipswich-town",
@@ -6237,15 +6281,46 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 1
+    "away": 1,
+    "ht": [
+     3,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699",
+    "https://www.365scores.com/en-us/football/match/premier-league-7/coventry-manchester-united-24-105-7"
    ],
-   "updatedAt": "2026-12-05T20:39:38.190Z"
+   "updatedAt": "2026-12-05T20:39:38.190Z",
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Matheus Cunha",
+     "type": "goal"
+    },
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Matheus Cunha",
+     "type": "goal"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Bruno Fernandes",
+     "type": "goal"
+    },
+    {
+     "minute": 53,
+     "side": "away",
+     "player": "Jack Rudoni",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-nottingham-forest-gb-eng-brighton",
@@ -6289,13 +6364,36 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december"
-   ]
+    "https://www.365scores.com/football/match/premier-league-7/brentford-manchester-city-63-110-7",
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "Erling Haaland",
+     "type": "penalty"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Igor Thiago",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-07T01:52:17.906Z"
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-everton-gb-eng-fulham",
@@ -6325,7 +6423,33 @@
    "sources": [
     "https://www.365scores.com/en-us/football/match/premier-league-7/everton-fulham-107-120-7"
    ],
-   "updatedAt": "2026-12-06T17:37:53.528Z"
+   "updatedAt": "2026-12-06T17:37:53.528Z",
+   "goals": [
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Thierno Barry",
+     "type": "goal"
+    },
+    {
+     "minute": 22,
+     "side": "away",
+     "player": "Hugo Larsson",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Kiernan Dewsbury-Hall",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "away",
+     "player": "Kenny Tete",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r14-gb-eng-newcastle-united-gb-eng-sunderland",

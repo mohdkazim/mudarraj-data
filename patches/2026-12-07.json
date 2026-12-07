@@ -1,0 +1,697 @@
+{
+ "run": "2026-12-07T01:52:00Z",
+ "changes": [
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-racing-santander",
+   "away": "es-deportivo-la-coruna",
+   "kickoff": "2026-12-05T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-rayo-vallecano",
+   "away": "es-levante",
+   "kickoff": "2026-12-05T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-villarreal",
+   "away": "es-real-sociedad",
+   "kickoff": "2026-12-05T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-barcelona",
+   "away": "es-celta-vigo",
+   "kickoff": "2026-12-05T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-osasuna",
+   "away": "es-elche",
+   "kickoff": "2026-12-06T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-athletic-club",
+   "away": "es-real-madrid",
+   "kickoff": "2026-12-06T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-getafe",
+   "away": "es-valencia",
+   "kickoff": "2026-12-06T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 15
+   },
+   "home": "es-atletico-madrid",
+   "away": "es-real-betis",
+   "kickoff": "2026-12-06T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-racing-santander-es-deportivo-la-coruna",
+   "status": "FT",
+   "score": [
+    1,
+    2
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-rayo-vallecano-es-levante",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-villarreal-es-real-sociedad",
+   "status": "FT",
+   "score": [
+    3,
+    1
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-barcelona-es-celta-vigo",
+   "status": "FT",
+   "score": [
+    4,
+    1
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-rc-celta-15"
+   ],
+   "ht": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Gavi",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "home",
+     "player": "Anthony Gordon",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Williot Swedberg",
+     "type": "goal"
+    }
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-osasuna-es-elche",
+   "status": "FT",
+   "score": [
+    2,
+    0
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-athletic-club-es-real-madrid",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-athletic-club-real-madrid-15"
+   ],
+   "ht": [
+    0,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Aymeric Laporte",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "away",
+     "player": "Dean Huijsen",
+     "type": "goal"
+    }
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-alaves-es-espanyol",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "ht": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Lucas Boyé",
+     "type": "penalty"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Clemens Riedel",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Roberto Fernández",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Toni Martínez",
+     "type": "penalty",
+     "extra": 4
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-brentford-gb-eng-manchester-city",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "Erling Haaland",
+     "type": "penalty"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Igor Thiago",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/football/match/premier-league-7/brentford-manchester-city-63-110-7",
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-chelsea-gb-eng-liverpool",
+   "status": "FT",
+   "score": [
+    3,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Moises Caicedo",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Emmanuel Emegha",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "home",
+     "player": "Estêvão",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-uk/football/match/premier-league-7/chelsea-liverpool-106-108-7"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-everton-gb-eng-fulham",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "ht": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Thierno Barry",
+     "type": "goal"
+    },
+    {
+     "minute": 22,
+     "side": "away",
+     "player": "Hugo Larsson",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Kiernan Dewsbury-Hall",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "away",
+     "player": "Kenny Tete",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/everton-fulham-107-120-7"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-manchester-united-gb-eng-coventry-city",
+   "status": "FT",
+   "score": [
+    3,
+    1
+   ],
+   "ht": [
+    3,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "home",
+     "player": "Matheus Cunha",
+     "type": "goal"
+    },
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Matheus Cunha",
+     "type": "goal"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Bruno Fernandes",
+     "type": "goal"
+    },
+    {
+     "minute": 53,
+     "side": "away",
+     "player": "Jack Rudoni",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/coventry-manchester-united-24-105-7"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-bournemouth-gb-eng-hull-city",
+   "status": "FT",
+   "score": [
+    0,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Lucas Gourna-Douath",
+     "type": "goal"
+    },
+    {
+     "minute": 67,
+     "side": "away",
+     "player": "Mohamed Bachir Belloumi",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/football/match/premier-league-7/bournemouth-hull-city-11-50-7"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "ht": [
+    2,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Ivan Toney",
+     "type": "penalty"
+    },
+    {
+     "minute": 24,
+     "side": "home",
+     "player": "Ivan Toney",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Alexandre Mendy",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-al-faisaly-8946-8949-649"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05",
+   "status": "FT",
+   "score": [
+    1,
+    3
+   ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Phillip Tietz",
+     "type": "goal"
+    },
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Rocco Reitz",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Jae-Sung Lee",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "away",
+     "player": "Max Finkgräfe",
+     "type": "own-goal"
+    }
+   ],
+   "sources": [
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12/rb-leipzig-vs-1-fsv-mainz-05/liveticker"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 26,
+     "side": "home",
+     "player": "Vincenzo Grifo",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Adam Daghim",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/sport-club-freiburg-vs-tsg-hoffenheim/liveticker"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-ettifaq-sa-al-fayha",
+   "kickoff": "2026-12-31T13:10:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches",
+    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-kholood-sa-al-hazem",
+   "kickoff": "2026-12-31T15:10:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-abha-sa-al-fateh",
+   "kickoff": "2027-01-01T12:50:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/team/al-fateh-8942/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-faisaly-sa-al-riyadh",
+   "kickoff": "2027-01-02T13:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-fayha-sa-neom",
+   "kickoff": "2027-01-07T13:35:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-fateh-sa-al-nassr",
+   "kickoff": "2027-01-07T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/team/al-fateh-8942/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-faisaly-sa-al-hilal",
+   "kickoff": "2027-01-08T13:35:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-hazem-sa-abha",
+   "kickoff": "2027-01-09T12:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-riyadh-sa-al-ettifaq",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-qadsiah-sa-al-shabab",
+   "kickoff": "2027-01-09T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
+   ]
+  }
+ ],
+ "unconfirmed": [
+  {
+   "match": "laliga-2026-27-regular-r15-es-atletico-madrid-es-real-betis",
+   "claim": "5-6",
+   "sources": [
+    "https://www.365scores.com/es/news/atletico-5-5-betis-posiciones-tabla-liga/"
+   ]
+  }
+ ]
+}

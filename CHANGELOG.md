@@ -5345,3 +5345,43 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-07 (2026-12-06T22:35:31Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r14-it-ac-milan-it-parma 1-0 FT
+
+## 2026-12-07 (2026-12-07T02:30:00Z)
+- 33 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ fixture laliga-2026-27-regular-r15-es-racing-santander-es-deportivo-la-coruna added
+  - ✓ fixture laliga-2026-27-regular-r15-es-rayo-vallecano-es-levante added
+  - ✓ fixture laliga-2026-27-regular-r15-es-villarreal-es-real-sociedad added
+  - ✓ fixture laliga-2026-27-regular-r15-es-barcelona-es-celta-vigo added
+  - ✓ fixture laliga-2026-27-regular-r15-es-osasuna-es-elche added
+  - ✓ fixture laliga-2026-27-regular-r15-es-athletic-club-es-real-madrid added
+  - ✓ fixture laliga-2026-27-regular-r15-es-getafe-es-valencia added
+  - ✓ fixture laliga-2026-27-regular-r15-es-atletico-madrid-es-real-betis added
+  - ✓ result laliga-2026-27-regular-r15-es-racing-santander-es-deportivo-la-coruna 1-2 FT
+  - ✓ result laliga-2026-27-regular-r15-es-rayo-vallecano-es-levante 2-1 FT
+  - ✓ result laliga-2026-27-regular-r15-es-villarreal-es-real-sociedad 3-1 FT
+  - ✓ result laliga-2026-27-regular-r15-es-barcelona-es-celta-vigo 4-1 FT
+  - ✓ result laliga-2026-27-regular-r15-es-osasuna-es-elche 2-0 FT
+  - ✓ result laliga-2026-27-regular-r15-es-athletic-club-es-real-madrid 1-1 FT
+  - ✓ result laliga-2026-27-regular-r15-es-alaves-es-espanyol added half-time and scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r14-gb-eng-brentford-gb-eng-manchester-city 1-1 FT
+  - ✓ result epl-2026-27-regular-r14-gb-eng-chelsea-gb-eng-liverpool added half-time and scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r14-gb-eng-everton-gb-eng-fulham added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r14-gb-eng-manchester-united-gb-eng-coventry-city added half-time and scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r14-gb-eng-bournemouth-gb-eng-hull-city added half-time and scorers to the confirmed result
+  - ✓ result saudi-pro-league-2026-27-regular-r14-sa-al-ahli-saudi-sa-al-faisaly added half-time and scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r12-de-rb-leipzig-de-mainz-05 added scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r12-de-sc-freiburg-de-tsg-hoffenheim added half-time and scorers to the confirmed result
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-ettifaq-sa-al-fayha kick-off 2026-12-31T13:10:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-kholood-sa-al-hazem kick-off 2026-12-31T15:10:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-abha-sa-al-fateh kick-off 2027-01-01T12:50:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-faisaly-sa-al-riyadh kick-off 2027-01-02T13:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-fayha-sa-neom kick-off 2027-01-07T13:35:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-fateh-sa-al-nassr kick-off 2027-01-07T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-faisaly-sa-al-hilal kick-off 2027-01-08T13:35:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-hazem-sa-abha kick-off 2027-01-09T12:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-riyadh-sa-al-ettifaq kick-off 2027-01-09T15:00:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-qadsiah-sa-al-shabab kick-off 2027-01-09T17:30:00Z
+
+## 2026-12-07 (2026-12-07T01:55:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ fixture laliga-2026-27-regular-r15-es-sevilla-es-malaga kick-off 2026-12-07T20:00:00Z
