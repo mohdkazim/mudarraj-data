@@ -1,0 +1,10 @@
+{
+  "run": "2026-12-07T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acle-2026-27-league-west-gwest-r06-ae-al-wasl-sa-al-ittihad", "status": "FT", "score": [4,2],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-wasl-fc-uae-4-2-al-ittihad-club-ksa"] },
+    { "op": "result", "match": "acle-2026-27-league-west-gwest-r06-sa-al-qadsiah-qa-al-shamal", "status": "FT", "score": [3,2], "ht": [2,0],
+      "sources": ["https://www.365scores.com/es/football/match/afc-champions-league-elite-623/al-shamal-qadisiya-7081-8947-623"] }
+  ],
+  "unconfirmed": []
+}
