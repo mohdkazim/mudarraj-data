@@ -7370,13 +7370,18 @@
    "away": "es-valencia",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-08T01:45:02.580Z"
   },
   {
    "id": "laliga-2026-27-regular-r15-es-atletico-madrid-es-real-betis",
@@ -7392,13 +7397,19 @@
    "away": "es-real-betis",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 6
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures",
+    "https://www.365scores.com/es/news/atletico-5-5-betis-posiciones-tabla-liga/"
+   ],
+   "updatedAt": "2026-12-08T01:45:02.580Z"
   },
   {
    "id": "laliga-2026-27-regular-r15-es-sevilla-es-malaga",
@@ -7414,14 +7425,17 @@
    "away": "es-malaga",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27",
     "https://www.laliga.com/en-GB/laliga-easports/results"
-   ]
+   ],
+   "updatedAt": "2026-12-08T01:45:02.580Z"
   },
   {
    "id": "laliga-2026-27-regular-r08-es-rayo-vallecano-es-athletic-club",
@@ -7473,6 +7487,182 @@
    ]
   },
   {
+   "id": "laliga-2026-27-regular-r16-es-levante-es-alaves",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-levante",
+   "away": "es-alaves",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-villarreal",
+   "away": "es-rayo-vallecano",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-malaga-es-barcelona",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-malaga",
+   "away": "es-barcelona",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-real-betis-es-racing-santander",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-betis",
+   "away": "es-racing-santander",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-atletico-madrid-es-valencia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-atletico-madrid",
+   "away": "es-valencia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-deportivo-la-coruna",
+   "away": "es-athletic-club",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-real-sociedad-es-getafe",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-getafe",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r16-es-real-madrid-es-osasuna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-madrid",
+   "away": "es-osasuna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
    "id": "laliga-2026-27-regular-r16-es-espanyol-es-celta-vigo",
    "stage": {
     "key": "regular",
@@ -7492,6 +7682,226 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-sevilla-es-racing-santander",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-sevilla",
+   "away": "es-racing-santander",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-valencia-es-espanyol",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-valencia",
+   "away": "es-espanyol",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-osasuna-es-villarreal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-osasuna",
+   "away": "es-villarreal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-barcelona",
+   "away": "es-real-sociedad",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-rayo-vallecano-es-malaga",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-rayo-vallecano",
+   "away": "es-malaga",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-celta-vigo",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-alaves-es-elche",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-alaves",
+   "away": "es-elche",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-getafe-es-levante",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-getafe",
+   "away": "es-levante",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-deportivo-la-coruna",
+   "away": "es-real-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r17-es-athletic-club-es-real-betis",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-21T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-athletic-club",
+   "away": "es-real-betis",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ]
   }
  ]

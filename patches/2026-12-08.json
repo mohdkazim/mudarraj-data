@@ -1,0 +1,894 @@
+{
+ "run": "2026-12-08T01:45:02Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-getafe-es-valencia",
+   "status": "FT",
+   "score": [
+    0,
+    3
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-atletico-madrid-es-real-betis",
+   "status": "FT",
+   "score": [
+    5,
+    6
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures",
+    "https://www.365scores.com/es/news/atletico-5-5-betis-posiciones-tabla-liga/"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r15-es-sevilla-es-malaga",
+   "status": "FT",
+   "score": [
+    6,
+    1
+   ],
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-leeds-united-gb-eng-ipswich-town",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "D Calvert-Lewin",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "away",
+     "player": "Florentino",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "D Calvert-Lewin",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-levante",
+   "away": "es-alaves",
+   "kickoff": "2026-12-12T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-villarreal",
+   "away": "es-rayo-vallecano",
+   "kickoff": "2026-12-12T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-malaga",
+   "away": "es-barcelona",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-real-betis",
+   "away": "es-racing-santander",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-atletico-madrid",
+   "away": "es-valencia",
+   "kickoff": "2026-12-13T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-deportivo-la-coruna",
+   "away": "es-athletic-club",
+   "kickoff": "2026-12-13T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-real-sociedad",
+   "away": "es-getafe",
+   "kickoff": "2026-12-13T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "es-real-madrid",
+   "away": "es-osasuna",
+   "kickoff": "2026-12-13T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-sevilla",
+   "away": "es-racing-santander",
+   "kickoff": "2026-12-19T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-valencia",
+   "away": "es-espanyol",
+   "kickoff": "2026-12-19T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-osasuna",
+   "away": "es-villarreal",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-barcelona",
+   "away": "es-real-sociedad",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-rayo-vallecano",
+   "away": "es-malaga",
+   "kickoff": "2026-12-20T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-celta-vigo",
+   "away": "es-atletico-madrid",
+   "kickoff": "2026-12-20T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-alaves",
+   "away": "es-elche",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-getafe",
+   "away": "es-levante",
+   "kickoff": "2026-12-20T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-deportivo-la-coruna",
+   "away": "es-real-madrid",
+   "kickoff": "2026-12-20T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "es-athletic-club",
+   "away": "es-real-betis",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-brentford",
+   "away": "gb-eng-newcastle-united",
+   "kickoff": "2026-12-19T12:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-bournemouth",
+   "away": "gb-eng-coventry-city",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-leeds-united",
+   "away": "gb-eng-fulham",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-manchester-city",
+   "away": "gb-eng-hull-city",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-liverpool",
+   "away": "gb-eng-tottenham-hotspur",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-brighton",
+   "away": "gb-eng-ipswich-town",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-nottingham-forest",
+   "away": "gb-eng-everton",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-sunderland",
+   "away": "gb-eng-crystal-palace",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-arsenal",
+   "away": "gb-eng-manchester-united",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 16
+   },
+   "home": "gb-eng-chelsea",
+   "away": "gb-eng-aston-villa",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-aston-villa",
+   "away": "gb-eng-leeds-united",
+   "kickoff": "2026-12-26T12:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-everton",
+   "away": "gb-eng-sunderland",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-fulham",
+   "away": "gb-eng-brighton",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-ipswich-town",
+   "away": "gb-eng-brentford",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-tottenham-hotspur",
+   "away": "gb-eng-bournemouth",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-hull-city",
+   "away": "gb-eng-liverpool",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-newcastle-united",
+   "away": "gb-eng-manchester-city",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-coventry-city",
+   "away": "gb-eng-chelsea",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-manchester-united",
+   "away": "gb-eng-nottingham-forest",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 17
+   },
+   "home": "gb-eng-crystal-palace",
+   "away": "gb-eng-arsenal",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-hull-city",
+   "away": "gb-eng-leeds-united",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-tottenham-hotspur",
+   "away": "gb-eng-brighton",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-everton",
+   "away": "gb-eng-manchester-city",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-coventry-city",
+   "away": "gb-eng-brentford",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-crystal-palace",
+   "away": "gb-eng-bournemouth",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-fulham",
+   "away": "gb-eng-arsenal",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-manchester-united",
+   "away": "gb-eng-sunderland",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-newcastle-united",
+   "away": "gb-eng-nottingham-forest",
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-aston-villa",
+   "away": "gb-eng-liverpool",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "epl",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "gb-eng-ipswich-town",
+   "away": "gb-eng-chelsea",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

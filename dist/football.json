@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-07T22:37:18.492Z",
+ "generatedAt": "2026-12-08T01:45:02.783Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
-  "matches": 871,
-  "results": 683,
-  "pending": 1
+  "matches": 919,
+  "results": 686,
+  "pending": 0
  },
  "teams": [
   {
@@ -50382,9 +50382,31 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699"
+    "https://gulfnews.com/sport/football/manchester-united-beat-coventry-3-1-after-fan-protests-delay-premier-league-kick-off-1.500772699",
+    "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579"
    ],
    "updatedAt": "2026-12-05T20:39:38.190Z",
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "D Calvert-Lewin",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "away",
+     "player": "Florentino",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "D Calvert-Lewin",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -51093,8 +51115,11 @@
    "away": "es-valencia",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Coliseum",
@@ -51107,8 +51132,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
+   "updatedAt": "2026-12-08T01:45:02.580Z",
    "venueFrom": "home-ground"
   },
   {
@@ -51127,8 +51154,11 @@
    "away": "es-real-betis",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 6
+   },
    "venue": {
     "name": {
      "en": "Riyadh Air Metropolitano",
@@ -51141,8 +51171,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures",
+    "https://www.365scores.com/es/news/atletico-5-5-betis-posiciones-tabla-liga/"
    ],
+   "updatedAt": "2026-12-08T01:45:02.580Z",
    "venueFrom": "home-ground"
   },
   {
@@ -51412,8 +51445,11 @@
    "away": "es-malaga",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Ramón Sánchez-Pizjuán",
@@ -51426,9 +51462,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27",
     "https://www.laliga.com/en-GB/laliga-easports/results"
    ],
+   "updatedAt": "2026-12-08T01:45:02.580Z",
    "venueFrom": "home-ground"
   },
   {
@@ -52713,6 +52749,40 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-levante-es-alaves",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-levante",
+   "away": "es-alaves",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Ciutat de València",
+     "ar": "ملعب سيوتات دي فالنسيا"
+    },
+    "city": {
+     "en": "Valencia",
+     "ar": "فالنسيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r15-gb-eng-fulham-gb-eng-brentford",
@@ -52815,6 +52885,40 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-villarreal",
+   "away": "es-rayo-vallecano",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio de la Cerámica",
+     "ar": "ملعب لا سيراميكا"
+    },
+    "city": {
+     "en": "Villarreal",
+     "ar": "فياريال"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "uae-pro-league",
    "season": "2026-27",
    "id": "uae-pro-league-2026-27-regular-r11-ae-al-wasl-ae-sharjah",
@@ -52880,6 +52984,74 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-malaga-es-barcelona",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-malaga",
+   "away": "es-barcelona",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "La Rosaleda",
+     "ar": "ملعب لا روساليدا"
+    },
+    "city": {
+     "en": "Málaga",
+     "ar": "ملقة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-real-betis-es-racing-santander",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-12T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-betis",
+   "away": "es-racing-santander",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio La Cartuja",
+     "ar": "ملعب لا كارتوخا"
+    },
+    "city": {
+     "en": "Seville",
+     "ar": "إشبيلية"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
    "venueFrom": "home-ground"
   },
@@ -52950,6 +53122,40 @@
    "sources": [
     "https://uaeproleague.ae/en/fixtures/22e17fa7-7604-11f1-b32b-0289588efdb9",
     "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-atletico-madrid-es-valencia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-atletico-madrid",
+   "away": "es-valencia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Riyadh Air Metropolitano",
+     "ar": "ملعب رياض إير ميتروبوليتانو"
+    },
+    "city": {
+     "en": "Madrid",
+     "ar": "مدريد"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
    "venueFrom": "home-ground"
   },
@@ -53052,6 +53258,40 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-deportivo-la-coruna",
+   "away": "es-athletic-club",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Abanca-Riazor",
+     "ar": "ملعب أبانكا ريازور"
+    },
+    "city": {
+     "en": "A Coruña",
+     "ar": "لاكورونيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
    "venueFrom": "home-ground"
   },
@@ -53160,6 +53400,40 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-real-sociedad-es-getafe",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-getafe",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Reale Arena",
+     "ar": "ملعب ريالي أرينا"
+    },
+    "city": {
+     "en": "San Sebastián",
+     "ar": "سان سيباستيان"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r15-gb-eng-crystal-palace-gb-eng-manchester-united",
@@ -53190,6 +53464,40 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r16-es-real-madrid-es-osasuna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-13T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-madrid",
+   "away": "es-osasuna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Santiago Bernabéu",
+     "ar": "ملعب سانتياغو برنابيو"
+    },
+    "city": {
+     "en": "Madrid",
+     "ar": "مدريد"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
    "venueFrom": "home-ground"
   },
@@ -53258,6 +53566,1366 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-brentford-gb-eng-newcastle-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-19T12:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-brentford",
+   "away": "gb-eng-newcastle-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Gtech Community Stadium",
+     "ar": "ملعب جيتك كوميونيتي"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-sevilla-es-racing-santander",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-sevilla",
+   "away": "es-racing-santander",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Ramón Sánchez-Pizjuán",
+     "ar": "ملعب رامون سانشيز بيزخوان"
+    },
+    "city": {
+     "en": "Seville",
+     "ar": "إشبيلية"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-bournemouth-gb-eng-coventry-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-19T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-bournemouth",
+   "away": "gb-eng-coventry-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Vitality Stadium",
+     "ar": "ملعب فيتاليتي"
+    },
+    "city": {
+     "en": "Bournemouth",
+     "ar": "بورنموث"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-19T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-leeds-united",
+   "away": "gb-eng-fulham",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Elland Road",
+     "ar": "ملعب إيلاند رود"
+    },
+    "city": {
+     "en": "Leeds",
+     "ar": "ليدز"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-manchester-city-gb-eng-hull-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-19T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-manchester-city",
+   "away": "gb-eng-hull-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Etihad Stadium",
+     "ar": "ملعب الاتحاد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-valencia-es-espanyol",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-valencia",
+   "away": "es-espanyol",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Mestalla",
+     "ar": "ملعب ميستايا"
+    },
+    "city": {
+     "en": "Valencia",
+     "ar": "فالنسيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-liverpool-gb-eng-tottenham-hotspur",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-liverpool",
+   "away": "gb-eng-tottenham-hotspur",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Anfield",
+     "ar": "ملعب أنفيلد"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-osasuna-es-villarreal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-osasuna",
+   "away": "es-villarreal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "El Sadar",
+     "ar": "ملعب إل سادار"
+    },
+    "city": {
+     "en": "Pamplona",
+     "ar": "بامبلونا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-19T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-barcelona",
+   "away": "es-real-sociedad",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Spotify Camp Nou",
+     "ar": "ملعب سبوتيفاي كامب نو"
+    },
+    "city": {
+     "en": "Barcelona",
+     "ar": "برشلونة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-rayo-vallecano-es-malaga",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-rayo-vallecano",
+   "away": "es-malaga",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio de Vallecas",
+     "ar": "ملعب فاليكاس"
+    },
+    "city": {
+     "en": "Madrid",
+     "ar": "مدريد"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-brighton-gb-eng-ipswich-town",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-20T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-brighton",
+   "away": "gb-eng-ipswich-town",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "American Express Stadium",
+     "ar": "ملعب أمريكان إكسبريس"
+    },
+    "city": {
+     "en": "Brighton",
+     "ar": "برايتون"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-nottingham-forest-gb-eng-everton",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-20T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-nottingham-forest",
+   "away": "gb-eng-everton",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "City Ground",
+     "ar": "ملعب سيتي غراوند"
+    },
+    "city": {
+     "en": "Nottingham",
+     "ar": "نوتينغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-sunderland-gb-eng-crystal-palace",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-20T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-sunderland",
+   "away": "gb-eng-crystal-palace",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadium of Light",
+     "ar": "ملعب النور"
+    },
+    "city": {
+     "en": "Sunderland",
+     "ar": "سندرلاند"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-celta-vigo",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Abanca-Balaídos",
+     "ar": "ملعب أبانكا بالايدوس"
+    },
+    "city": {
+     "en": "Vigo",
+     "ar": "فيغو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-arsenal-gb-eng-manchester-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-20T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-arsenal",
+   "away": "gb-eng-manchester-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Emirates Stadium",
+     "ar": "ملعب الإمارات"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-alaves-es-elche",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-alaves",
+   "away": "es-elche",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Mendizorroza",
+     "ar": "ملعب مينديزوروزا"
+    },
+    "city": {
+     "en": "Vitoria-Gasteiz",
+     "ar": "فيتوريا غاستيز"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-getafe-es-levante",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-getafe",
+   "away": "es-levante",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Coliseum",
+     "ar": "ملعب كوليسيوم"
+    },
+    "city": {
+     "en": "Getafe",
+     "ar": "خيتافي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-20T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-deportivo-la-coruna",
+   "away": "es-real-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Abanca-Riazor",
+     "ar": "ملعب أبانكا ريازور"
+    },
+    "city": {
+     "en": "A Coruña",
+     "ar": "لاكورونيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r16-gb-eng-chelsea-gb-eng-aston-villa",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2026-12-21T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-chelsea",
+   "away": "gb-eng-aston-villa",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stamford Bridge",
+     "ar": "ملعب ستامفورد بريدج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r17-es-athletic-club-es-real-betis",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-21T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-athletic-club",
+   "away": "es-real-betis",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "San Mamés",
+     "ar": "ملعب سان ماميس"
+    },
+    "city": {
+     "en": "Bilbao",
+     "ar": "بلباو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-aston-villa-gb-eng-leeds-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T12:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-aston-villa",
+   "away": "gb-eng-leeds-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Villa Park",
+     "ar": "ملعب فيلا بارك"
+    },
+    "city": {
+     "en": "Birmingham",
+     "ar": "برمنغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-everton-gb-eng-sunderland",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-everton",
+   "away": "gb-eng-sunderland",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Hill Dickinson Stadium",
+     "ar": "ملعب هيل ديكنسون"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-fulham-gb-eng-brighton",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-fulham",
+   "away": "gb-eng-brighton",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Craven Cottage",
+     "ar": "ملعب كرافن كوتيج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-ipswich-town-gb-eng-brentford",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-ipswich-town",
+   "away": "gb-eng-brentford",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Portman Road",
+     "ar": "ملعب بورتمان رود"
+    },
+    "city": {
+     "en": "Ipswich",
+     "ar": "إيبسويتش"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-tottenham-hotspur-gb-eng-bournemouth",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-tottenham-hotspur",
+   "away": "gb-eng-bournemouth",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Tottenham Hotspur Stadium",
+     "ar": "ملعب توتنهام هوتسبير"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-hull-city-gb-eng-liverpool",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-hull-city",
+   "away": "gb-eng-liverpool",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "MKM Stadium",
+     "ar": "ملعب إم كيه إم"
+    },
+    "city": {
+     "en": "Hull",
+     "ar": "هال"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-newcastle-united-gb-eng-manchester-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-26T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-newcastle-united",
+   "away": "gb-eng-manchester-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "St James' Park",
+     "ar": "ملعب سانت جيمس بارك"
+    },
+    "city": {
+     "en": "Newcastle",
+     "ar": "نيوكاسل"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-coventry-city-gb-eng-chelsea",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-27T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-coventry-city",
+   "away": "gb-eng-chelsea",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Coventry Building Society Arena",
+     "ar": "ملعب كوفنتري بيلدينغ سوسايتي أرينا"
+    },
+    "city": {
+     "en": "Coventry",
+     "ar": "كوفنتري"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-manchester-united-gb-eng-nottingham-forest",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-27T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-manchester-united",
+   "away": "gb-eng-nottingham-forest",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Old Trafford",
+     "ar": "ملعب أولد ترافورد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r17-gb-eng-crystal-palace-gb-eng-arsenal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2026-12-27T19:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-crystal-palace",
+   "away": "gb-eng-arsenal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Selhurst Park",
+     "ar": "ملعب سيلهرست بارك"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-hull-city-gb-eng-leeds-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-29T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-hull-city",
+   "away": "gb-eng-leeds-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "MKM Stadium",
+     "ar": "ملعب إم كيه إم"
+    },
+    "city": {
+     "en": "Hull",
+     "ar": "هال"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-tottenham-hotspur-gb-eng-brighton",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-29T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-tottenham-hotspur",
+   "away": "gb-eng-brighton",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Tottenham Hotspur Stadium",
+     "ar": "ملعب توتنهام هوتسبير"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-everton-gb-eng-manchester-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-29T20:15:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-everton",
+   "away": "gb-eng-manchester-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Hill Dickinson Stadium",
+     "ar": "ملعب هيل ديكنسون"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-coventry-city",
+   "away": "gb-eng-brentford",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Coventry Building Society Arena",
+     "ar": "ملعب كوفنتري بيلدينغ سوسايتي أرينا"
+    },
+    "city": {
+     "en": "Coventry",
+     "ar": "كوفنتري"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-crystal-palace",
+   "away": "gb-eng-bournemouth",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Selhurst Park",
+     "ar": "ملعب سيلهرست بارك"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-fulham",
+   "away": "gb-eng-arsenal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Craven Cottage",
+     "ar": "ملعب كرافن كوتيج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-manchester-united",
+   "away": "gb-eng-sunderland",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Old Trafford",
+     "ar": "ملعب أولد ترافورد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-newcastle-united",
+   "away": "gb-eng-nottingham-forest",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "St James' Park",
+     "ar": "ملعب سانت جيمس بارك"
+    },
+    "city": {
+     "en": "Newcastle",
+     "ar": "نيوكاسل"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-aston-villa-gb-eng-liverpool",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T20:15:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-aston-villa",
+   "away": "gb-eng-liverpool",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Villa Park",
+     "ar": "ملعب فيلا بارك"
+    },
+    "city": {
+     "en": "Birmingham",
+     "ar": "برمنغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r18-gb-eng-ipswich-town-gb-eng-chelsea",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2026-12-30T20:15:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-ipswich-town",
+   "away": "gb-eng-chelsea",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Portman Road",
+     "ar": "ملعب بورتمان رود"
+    },
+    "city": {
+     "en": "Ipswich",
+     "ar": "إيبسويتش"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures"
    ],
    "venueFrom": "home-ground"
   },
