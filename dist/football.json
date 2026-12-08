@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-08T18:38:20.589Z",
+ "generatedAt": "2026-12-08T19:41:50.422Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 690,
-  "pending": 1
+  "results": 691,
+  "pending": 0
  },
  "teams": [
   {
@@ -51651,13 +51651,36 @@
    "away": "ae-ajman",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://www.365scores.com/football/match/gulf-club-champions-league-8400/ajman-club-erbil-fc-8254-8652-8400",
+    "https://www.emaratalyoum.com/sports/local/T4ZQEX2W2RFIPNNIY7FJLSRBLI/"
+   ],
+   "goals": [
+    {
+     "minute": 26,
+     "side": "away",
+     "player": "Victor Henrique",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Saad Hadani",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-08T19:41:50.196Z"
   },
   {
    "competition": "gulf-club-cl",

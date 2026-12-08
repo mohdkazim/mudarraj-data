@@ -5481,3 +5481,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acle-2026-27-league-west-gwest-r06-qa-al-gharafa-sa-al-nassr 1-3 FT
   - ✓ result acl2-2026-27-groups-gd-r06-iq-al-shorta-in-east-bengal 3-0 FT
   - ✓ result acl2-2026-27-groups-gd-r06-jo-al-hussein-om-al-seeb 2-0 FT
+
+## 2026-12-08 (2026-12-08T19:41:49Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result gulf-club-cl-2026-27-groups-gc-r05-iq-erbil-ae-ajman 0-2 FT
