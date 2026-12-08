@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-08T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acle-2026-27-league-west-gwest-r06-qa-al-gharafa-sa-al-nassr", "status": "FT", "score": [1,3],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-gharafa-sc-qat-1-3-al-nassr-club-ksa"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gd-r06-iq-al-shorta-in-east-bengal", "status": "FT", "score": [3,0], "ht": [0,0],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-shorta-irq-3-0-east-bengal-fc-ind"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gd-r06-jo-al-hussein-om-al-seeb", "status": "FT", "score": [2,0], "ht": [1,0],
+      "goals": [
+        { "minute": 35, "side": "home", "player": "Masoud Juma", "type": "goal" },
+        { "minute": 52, "side": "home", "player": "Aref Haitham", "type": "goal" }
+      ],
+      "sources": ["https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-hussein-jor-2-0-al-seeb-club-oma"] }
+  ],
+  "unconfirmed": [
+    { "match": "gulf-club-cl-2026-27-groups-gc-r05-iq-erbil-ae-ajman", "claim": "0-2",
+      "sources": ["https://www.emaratalyoum.com/sports/local/T4ZQEX2W2RFIPNNIY7FJLSRBLI/"] }
+  ]
+}

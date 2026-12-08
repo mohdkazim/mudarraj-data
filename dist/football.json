@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-08T17:36:43.013Z",
+ "generatedAt": "2026-12-08T18:38:20.589Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 687,
-  "pending": 0
+  "results": 690,
+  "pending": 1
  },
  "teams": [
   {
@@ -51515,8 +51515,15 @@
    "away": "in-east-bengal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Zawraa Stadium",
@@ -51529,9 +51536,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-shorta-irq-3-0-east-bengal-fc-ind"
    ],
+   "updatedAt": "2026-12-08T18:38:20.420Z",
    "venueFrom": "home-ground"
   },
   {
@@ -51550,8 +51557,15 @@
    "away": "om-al-seeb",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Amman International Stadium",
@@ -51564,9 +51578,23 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-hussein-jor-2-0-al-seeb-club-oma"
    ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Masoud Juma",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "Aref Haitham",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-08T18:38:20.420Z",
    "venueFrom": "home-ground"
   },
   {
@@ -51585,8 +51613,11 @@
    "away": "sa-al-nassr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Thani bin Jassim Stadium",
@@ -51599,9 +51630,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-gharafa-sc-qat-1-3-al-nassr-club-ksa"
    ],
+   "updatedAt": "2026-12-08T18:38:20.420Z",
    "venueFrom": "home-ground"
   },
   {
