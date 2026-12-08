@@ -5471,3 +5471,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest added
   - ✓ fixture epl-2026-27-regular-r18-gb-eng-aston-villa-gb-eng-liverpool added
   - ✓ fixture epl-2026-27-regular-r18-gb-eng-ipswich-town-gb-eng-chelsea added
+
+## 2026-12-08 (2026-12-08T17:35:26Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result gulf-club-cl-2026-27-groups-gc-r05-kw-kazma-sa-al-ettifaq 1-2 FT
