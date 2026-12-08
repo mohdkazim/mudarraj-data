@@ -3861,8 +3861,15 @@
    "away": "ae-shabab-al-ahli",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Prince Abdullah Al Faisal Sports City Stadium",
@@ -3874,12 +3881,12 @@
     }
    },
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4719&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/afc-champions-league-elite-623/al-ahli-jeddah-shabab-al-ahly-8347-8946-623"
    ],
    "venueSources": [
     "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf"
-   ]
+   ],
+   "updatedAt": "2026-12-08T20:38:03.796Z"
   },
   {
    "id": "acle-2026-27-league-west-gwest-r07-uz-pakhtakor-ir-esteghlal",

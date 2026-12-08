@@ -1,0 +1,11 @@
+{
+  "run": "2026-12-08T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acle-2026-27-league-west-gwest-r06-sa-al-ahli-saudi-ae-shabab-al-ahli", "status": "FT", "score": [4,0], "ht": [1,0],
+      "sources": ["https://www.365scores.com/en-us/football/match/afc-champions-league-elite-623/al-ahli-jeddah-shabab-al-ahly-8347-8946-623"] }
+  ],
+  "unconfirmed": [
+    { "match": "ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord", "claim": "3-2",
+      "sources": ["https://www.skysports.com/football/viking-vs-feyenoord/7426869266385434232"] }
+  ]
+}
