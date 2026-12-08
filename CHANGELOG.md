@@ -5492,3 +5492,15 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-09 (2026-12-08T21:35:00Z)
 - 0 change(s) applied, 0 rejected, 2 waiting for a second source
+
+## 2026-12-09 (2026-12-08T22:35:00Z)
+- 9 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord 3-2 FT
+  - ✓ result ucl-2026-27-league-phase-r06-es-villarreal-az-sabah 4-2 FT
+  - ✓ result ucl-2026-27-league-phase-r06-de-bayern-munich-cz-slavia-prague 3-5 FT
+  - ✓ result ucl-2026-27-league-phase-r06-es-barcelona-gb-eng-manchester-city 2-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-aston-villa-fr-paris-saint-germain 1-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-it-napoli-be-club-brugge 2-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-manchester-united-de-rb-leipzig 1-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-it-roma-pt-sporting-cp 0-0 FT
+  - ✓ result ucl-2026-27-league-phase-r06-gr-aek-athens-tr-galatasaray 3-3 FT

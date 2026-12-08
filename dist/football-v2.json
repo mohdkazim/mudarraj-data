@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-08T21:37:03.379Z",
+ "generatedAt": "2026-12-08T22:37:41.009Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1167,
-  "pending": 2
+  "results": 1176,
+  "pending": 0
  },
  "teams": [
   {
@@ -80735,8 +80735,11 @@
    "away": "az-sabah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Estadio de la Cerámica",
@@ -80749,9 +80752,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80770,8 +80774,11 @@
    "away": "nl-feyenoord",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Viking Stadion",
@@ -80784,9 +80791,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80848,8 +80856,11 @@
    "away": "cz-slavia-prague",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "Allianz Arena",
@@ -80862,9 +80873,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80883,8 +80895,11 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Spotify Camp Nou",
@@ -80897,9 +80912,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80918,8 +80934,11 @@
    "away": "fr-paris-saint-germain",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Villa Park",
@@ -80932,9 +80951,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80953,8 +80973,11 @@
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Old Trafford",
@@ -80967,9 +80990,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80988,8 +81012,11 @@
    "away": "tr-galatasaray",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "OPAP Arena",
@@ -81002,9 +81029,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81023,8 +81051,11 @@
    "away": "be-club-brugge",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Stadio Diego Armando Maradona",
@@ -81037,9 +81068,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81058,8 +81090,11 @@
    "away": "pt-sporting-cp",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Stadio Olimpico",
@@ -81072,9 +81107,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
    ],
+   "updatedAt": "2026-12-08T22:37:40.827Z",
    "venueFrom": "home-ground"
   },
   {

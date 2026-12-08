@@ -1,0 +1,123 @@
+{
+  "run": "2026-12-08T22:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord",
+      "status": "FT",
+      "score": [
+        3,
+        2
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-es-villarreal-az-sabah",
+      "status": "FT",
+      "score": [
+        4,
+        2
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-de-bayern-munich-cz-slavia-prague",
+      "status": "FT",
+      "score": [
+        3,
+        5
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-es-barcelona-gb-eng-manchester-city",
+      "status": "FT",
+      "score": [
+        2,
+        1
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-gb-eng-aston-villa-fr-paris-saint-germain",
+      "status": "FT",
+      "score": [
+        1,
+        1
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-it-napoli-be-club-brugge",
+      "status": "FT",
+      "score": [
+        2,
+        1
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-gb-eng-manchester-united-de-rb-leipzig",
+      "status": "FT",
+      "score": [
+        1,
+        1
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-it-roma-pt-sporting-cp",
+      "status": "FT",
+      "score": [
+        0,
+        0
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "ucl-2026-27-league-phase-r06-gr-aek-athens-tr-galatasaray",
+      "status": "FT",
+      "score": [
+        3,
+        3
+      ],
+      "sources": [
+        "https://www.skysports.com/champions-league-scores-fixtures",
+        "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}

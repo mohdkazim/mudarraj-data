@@ -4834,14 +4834,18 @@
    "away": "az-sabah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord",
@@ -4857,14 +4861,18 @@
    "away": "nl-feyenoord",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-de-bayern-munich-cz-slavia-prague",
@@ -4880,14 +4888,18 @@
    "away": "cz-slavia-prague",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 5
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-es-barcelona-gb-eng-manchester-city",
@@ -4903,14 +4915,18 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-gb-eng-aston-villa-fr-paris-saint-germain",
@@ -4926,14 +4942,18 @@
    "away": "fr-paris-saint-germain",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-gb-eng-manchester-united-de-rb-leipzig",
@@ -4949,14 +4969,18 @@
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-gr-aek-athens-tr-galatasaray",
@@ -4972,14 +4996,18 @@
    "away": "tr-galatasaray",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-it-napoli-be-club-brugge",
@@ -4995,14 +5023,18 @@
    "away": "be-club-brugge",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-it-roma-pt-sporting-cp",
@@ -5018,14 +5050,18 @@
    "away": "pt-sporting-cp",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
-   ]
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+   ],
+   "updatedAt": "2026-12-08T22:37:40.827Z"
   },
   {
    "id": "ucl-2026-27-league-phase-r06-es-real-betis-it-como",
