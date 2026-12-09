@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-09T20:42:30.966Z",
+ "generatedAt": "2026-12-09T21:37:53.063Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1184,
-  "pending": 2
+  "results": 1185,
+  "pending": 1
  },
  "teams": [
   {
@@ -81745,8 +81745,15 @@
    "away": "it-como",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Estadio La Cartuja",
@@ -81759,9 +81766,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/it/news/champions-league/real-betis-como-0-0-tre-legni-un-punto-a-siviglia/",
+    "https://www.arabnews.com/football/champions-league-surprise-packages-como-and-betis-share-spoils-3015856"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-09T21:37:52.918Z",
    "venueFrom": "home-ground"
   },
   {
