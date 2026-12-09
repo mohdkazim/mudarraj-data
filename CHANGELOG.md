@@ -5535,3 +5535,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acl2-2026-27-groups-ga-r06-bh-al-khaldiya-kw-kuwait-sc 0-0 FT
   - ✓ result acl2-2026-27-groups-gc-r06-om-al-nahda-jo-al-faisaly 3-2 FT
   - ✓ result acl2-2026-27-groups-gc-r06-qa-al-rayyan-sa-al-taawoun 1-3 FT
+
+## 2026-12-09 (2026-12-09T19:38:12Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
