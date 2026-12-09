@@ -5524,3 +5524,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result acl2-2026-27-groups-gb-r06-tm-arkadag-ae-al-jazira 1-2 FT
   - ✓ result acl2-2026-27-groups-gb-r06-ir-gol-gohar-sirjan-bh-al-muharraq 0-0 FT
+
+## 2026-12-09 (2026-12-09T17:35:36Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result gulf-club-cl-2026-27-groups-gb-r05-bh-al-riffa-ae-al-nasr 1-3 FT

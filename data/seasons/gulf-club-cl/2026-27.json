@@ -1033,13 +1033,18 @@
    "away": "ae-al-nasr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/1570652",
+    "https://www.emaratalyoum.com/sports/local/Q3WWIUGLCVEC3K6GUHRC333MTU/"
+   ],
+   "updatedAt": "2026-12-09T17:37:02.540Z"
   },
   {
    "id": "gulf-club-cl-2026-27-groups-ga-r05-ye-shaab-hadramaut-sa-neom",
