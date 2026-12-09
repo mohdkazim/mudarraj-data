@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-09T17:37:02.718Z",
+ "generatedAt": "2026-12-09T18:38:15.970Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1180,
+  "results": 1184,
   "pending": 0
  },
  "teams": [
@@ -81563,8 +81563,11 @@
    "away": "uz-nasaf",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Al Nahyan Stadium",
@@ -81577,9 +81580,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-a-al-wahda-fc-uae-2-1-pfc-nasaf-uzb"
    ],
+   "updatedAt": "2026-12-09T18:38:15.761Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81598,8 +81601,15 @@
    "away": "kw-kuwait-sc",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Bahrain National Stadium",
@@ -81612,9 +81622,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-a-al-khaldiya-sc-bhr-0-0-kuwait-sc-kuw",
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/al-khalidiyah-kuwait-sc-10290-68794-568"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-09T18:38:15.761Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81633,8 +81645,11 @@
    "away": "jo-al-faisaly",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Sultan Qaboos Sports Complex",
@@ -81647,9 +81662,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-c-al-nahda-oma-3-2-al-faisaly-jor"
    ],
+   "updatedAt": "2026-12-09T18:38:15.761Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81668,8 +81683,11 @@
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Ahmad bin Ali Stadium",
@@ -81682,9 +81700,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-c-al-rayyan-sc-qat-1-3-al-taawoun-fc-ksa"
    ],
+   "updatedAt": "2026-12-09T18:38:15.761Z",
    "venueFrom": "home-ground"
   },
   {
