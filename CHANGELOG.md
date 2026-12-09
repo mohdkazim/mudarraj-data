@@ -5504,3 +5504,18 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result ucl-2026-27-league-phase-r06-gb-eng-manchester-united-de-rb-leipzig 1-1 FT
   - ✓ result ucl-2026-27-league-phase-r06-it-roma-pt-sporting-cp 0-0 FT
   - ✓ result ucl-2026-27-league-phase-r06-gr-aek-athens-tr-galatasaray 3-3 FT
+
+## 2026-12-09 (2026-12-09T01:49:18Z)
+- 12 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r14-gb-eng-tottenham-hotspur-gb-eng-arsenal added scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-de-bayern-munich-cz-slavia-prague added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-it-napoli-be-club-brugge added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-es-barcelona-gb-eng-manchester-city added scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-aston-villa-fr-paris-saint-germain added scorers to the confirmed result
+  - ✓ result acle-2026-27-league-west-gwest-r06-sa-al-ahli-saudi-ae-shabab-al-ahli added scorers to the confirmed result
+  - ✓ result acle-2026-27-league-west-gwest-r06-ir-esteghlal-uz-neftchi-fergana added scorers to the confirmed result
+  - ✓ result acle-2026-27-league-west-gwest-r06-qa-al-sadd-iq-al-quwa-al-jawiya added half-time and scorers to the confirmed result
+  - ✓ result acle-2026-27-league-west-gwest-r06-uz-pakhtakor-ir-tractor added half-time and scorers to the confirmed result
+  - ✓ result saudi-pro-league-2026-27-regular-r10-sa-abha-sa-al-kholood added scorers to the confirmed result
+  - ✓ result gulf-club-cl-2026-27-groups-ga-r05-om-al-shabab-oman-qa-al-duhail 2-2 FT

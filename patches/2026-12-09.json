@@ -1,0 +1,469 @@
+{
+ "run": "2026-12-09T01:49:18Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r14-gb-eng-tottenham-hotspur-gb-eng-arsenal",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "M Kudus",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "player": "Gabriel Magalhães",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "ucl-2026-27-league-phase-r06-de-bayern-munich-cz-slavia-prague",
+   "status": "FT",
+   "score": [
+    3,
+    5
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "H Ito",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "D Jurásek",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "O Kubiak",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "D Jurásek",
+     "type": "goal",
+     "extra": 1
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "L Karl",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "O Kubiak",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "home",
+     "player": "M Olise",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "away",
+     "player": "M Suleiman",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/bayern-munich-vs-slavia-prague/577690"
+   ],
+   "ht": [
+    1,
+    3
+   ]
+  },
+  {
+   "op": "result",
+   "match": "ucl-2026-27-league-phase-r06-it-napoli-be-club-brugge",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "R Højlund",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "away",
+     "player": "N Tresoldi",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "K De Bruyne",
+     "type": "penalty"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/napoli-vs-club-brugge/5509456352976844232"
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  {
+   "op": "result",
+   "match": "ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord",
+   "status": "FT",
+   "score": [
+    3,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "K Askildsen",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "P Christiansen",
+     "type": "goal"
+    },
+    {
+     "minute": 25,
+     "side": "away",
+     "player": "G Read",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "G Stensness",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "L Valente",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/viking-vs-feyenoord/7426869266385434232"
+   ],
+   "ht": [
+    2,
+    1
+   ]
+  },
+  {
+   "op": "result",
+   "match": "ucl-2026-27-league-phase-r06-es-barcelona-gb-eng-manchester-city",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "F López",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "E Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/barcelona-vs-manchester-city/577689"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "ucl-2026-27-league-phase-r06-gb-eng-aston-villa-fr-paris-saint-germain",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "L Goretzka",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "W Pacho",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "acle-2026-27-league-west-gwest-r06-sa-al-ahli-saudi-ae-shabab-al-ahli",
+   "status": "FT",
+   "score": [
+    4,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Eduard Spertsyan",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Wenderson Galeno",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Firas Al-Braikan",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Ivan Toney",
+     "type": "goal",
+     "extra": 4
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-us/football/match/afc-champions-league-elite-623/al-ahli-jeddah-shabab-al-ahly-8347-8946-623"
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  {
+   "op": "result",
+   "match": "acle-2026-27-league-west-gwest-r06-ir-esteghlal-uz-neftchi-fergana",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Jasir Asani",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Khurshid Giyosov",
+     "type": "goal",
+     "extra": 1
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/esteghlal-fc-tehran-neftchi-fargona-9358-15105-623"
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  {
+   "op": "result",
+   "match": "acle-2026-27-league-west-gwest-r06-qa-al-sadd-iq-al-quwa-al-jawiya",
+   "status": "FT",
+   "score": [
+    6,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "Yusuf Abdurisag",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Mohamed Camara",
+     "type": "goal"
+    },
+    {
+     "minute": 25,
+     "side": "away",
+     "player": "Abbas Fawzi",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "Akram Afif",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Roberto Firmino",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Yusuf Abdurisag",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Claudinho",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/al-sadd-quwa-al-jawiya-6992-11283-623"
+   ],
+   "ht": [
+    5,
+    1
+   ]
+  },
+  {
+   "op": "result",
+   "match": "acle-2026-27-league-west-gwest-r06-uz-pakhtakor-ir-tractor",
+   "status": "FT",
+   "score": [
+    3,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Stephen Chinedu",
+     "type": "goal"
+    },
+    {
+     "minute": 15,
+     "side": "home",
+     "player": "Oybek Bozorov",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Shahriar Moghanlou",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Milad Zakipour",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Oybek Bozorov",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/pakhtakor-tractor-fc-9353-10345-623"
+   ],
+   "ht": [
+    2,
+    1
+   ]
+  },
+  {
+   "op": "result",
+   "match": "saudi-pro-league-2026-27-regular-r10-sa-abha-sa-al-kholood",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Michy Batshuayi",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "Julien Domingues",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/abha-club-al-khlood-14898-55800-649"
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  {
+   "op": "result",
+   "match": "gulf-club-cl-2026-27-groups-ga-r05-om-al-shabab-oman-qa-al-duhail",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "ht": [
+    1,
+    1
+   ],
+   "sources": [
+    "https://www.365scores.com/football/match/gulf-club-champions-league-8400/al-duhail-al-shabab-8329-12185-8400"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

@@ -3649,14 +3649,51 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 2
+    "away": 2,
+    "ht": [
+     2,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/pakhtakor-tractor-fc-9353-10345-623"
    ],
-   "updatedAt": "2026-12-07T17:36:55.564Z"
+   "updatedAt": "2026-12-07T17:36:55.564Z",
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Stephen Chinedu",
+     "type": "goal"
+    },
+    {
+     "minute": 15,
+     "side": "home",
+     "player": "Oybek Bozorov",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Shahriar Moghanlou",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Milad Zakipour",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Oybek Bozorov",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acle-2026-27-league-west-gwest-r06-ae-al-wasl-sa-al-ittihad",
@@ -3755,7 +3792,22 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
     "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf"
    ],
-   "updatedAt": "2026-12-07T20:37:15.083Z"
+   "updatedAt": "2026-12-07T20:37:15.083Z",
+   "goals": [
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Jasir Asani",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Khurshid Giyosov",
+     "type": "goal",
+     "extra": 1
+    }
+   ]
   },
   {
    "id": "acle-2026-27-league-west-gwest-r06-qa-al-sadd-iq-al-quwa-al-jawiya",
@@ -3774,14 +3826,63 @@
    "status": "FT",
    "score": {
     "home": 6,
-    "away": 1
+    "away": 1,
+    "ht": [
+     5,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-sadd-sc-qat-6-1-air-force-sc-irq"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-sadd-sc-qat-6-1-air-force-sc-irq",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/al-sadd-quwa-al-jawiya-6992-11283-623"
    ],
-   "updatedAt": "2026-12-07T21:37:11.327Z"
+   "updatedAt": "2026-12-07T21:37:11.327Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "Yusuf Abdurisag",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Mohamed Camara",
+     "type": "goal"
+    },
+    {
+     "minute": 25,
+     "side": "away",
+     "player": "Abbas Fawzi",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "Akram Afif",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Roberto Firmino",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Yusuf Abdurisag",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Claudinho",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acle-2026-27-league-west-gwest-r06-sa-al-hilal-ae-al-ain",
@@ -3886,7 +3987,34 @@
    "venueSources": [
     "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf"
    ],
-   "updatedAt": "2026-12-08T20:38:03.796Z"
+   "updatedAt": "2026-12-08T20:38:03.796Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Eduard Spertsyan",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Wenderson Galeno",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Firas Al-Braikan",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Ivan Toney",
+     "type": "goal",
+     "extra": 4
+    }
+   ]
   },
   {
    "id": "acle-2026-27-league-west-gwest-r07-uz-pakhtakor-ir-esteghlal",

@@ -6533,9 +6533,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
-    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"
+    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle",
+    "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583"
    ],
-   "updatedAt": "2026-12-06T19:42:57.599Z"
+   "updatedAt": "2026-12-06T19:42:57.599Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "M Kudus",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "player": "Gabriel Magalhães",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-fulham-gb-eng-brentford",

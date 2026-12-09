@@ -1003,13 +1003,21 @@
    "away": "qa-al-duhail",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://www.365scores.com/football/match/gulf-club-champions-league-8400/al-duhail-al-shabab-8329-12185-8400"
+   ],
+   "updatedAt": "2026-12-09T01:49:18.383Z"
   },
   {
    "id": "gulf-club-cl-2026-27-groups-gb-r05-bh-al-riffa-ae-al-nasr",

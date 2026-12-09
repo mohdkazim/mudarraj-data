@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-08T22:37:41.009Z",
+ "generatedAt": "2026-12-09T01:49:18.551Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1176,
+  "results": 1177,
   "pending": 0
  },
  "teams": [
@@ -79812,9 +79812,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
-    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle"
+    "https://www.khaleejtimes.com/sports/football/arsenal-salvage-draw-at-tottenham-sunderland-beat-newcastle",
+    "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583"
    ],
    "updatedAt": "2026-12-06T19:42:57.599Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "M Kudus",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "away",
+     "player": "Gabriel Magalhães",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80050,9 +80065,24 @@
    "neutral": false,
    "sources": [
     "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A7%D9%94%D8%A8%D9%87%D8%A7-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF/46uGdli3u85I-tE6cyvUI",
-    "https://sabq.org/article/53qa3zr"
+    "https://sabq.org/article/53qa3zr",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/abha-club-al-khlood-14898-55800-649"
    ],
    "updatedAt": "2026-12-07T19:38:30.038Z",
+   "goals": [
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Michy Batshuayi",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "Julien Domingues",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80074,7 +80104,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 2
+    "away": 2,
+    "ht": [
+     2,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -80088,9 +80122,42 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/pakhtakor-tractor-fc-9353-10345-623"
    ],
    "updatedAt": "2026-12-07T17:36:55.564Z",
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Stephen Chinedu",
+     "type": "goal"
+    },
+    {
+     "minute": 15,
+     "side": "home",
+     "player": "Oybek Bozorov",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Shahriar Moghanlou",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Milad Zakipour",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Oybek Bozorov",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80278,7 +80345,22 @@
     "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
     "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf"
    ],
-   "updatedAt": "2026-12-07T20:37:15.083Z"
+   "updatedAt": "2026-12-07T20:37:15.083Z",
+   "goals": [
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Jasir Asani",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Khurshid Giyosov",
+     "type": "goal",
+     "extra": 1
+    }
+   ]
   },
   {
    "competition": "acle",
@@ -80299,7 +80381,11 @@
    "status": "FT",
    "score": {
     "home": 6,
-    "away": 1
+    "away": 1,
+    "ht": [
+     5,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -80313,9 +80399,54 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-sadd-sc-qat-6-1-air-force-sc-irq"
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-sadd-sc-qat-6-1-air-force-sc-irq",
+    "https://www.365scores.com/football/match/afc-champions-league-elite-623/al-sadd-quwa-al-jawiya-6992-11283-623"
    ],
    "updatedAt": "2026-12-07T21:37:11.327Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "Yusuf Abdurisag",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "Mohamed Camara",
+     "type": "goal"
+    },
+    {
+     "minute": 25,
+     "side": "away",
+     "player": "Abbas Fawzi",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "Akram Afif",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Roberto Firmino",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Yusuf Abdurisag",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Claudinho",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80701,8 +80832,15 @@
    "away": "qa-al-duhail",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Rustaq Sports Complex",
@@ -80715,8 +80853,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
+    "https://www.365scores.com/football/match/gulf-club-champions-league-8400/al-duhail-al-shabab-8329-12185-8400"
    ],
+   "updatedAt": "2026-12-09T01:49:18.383Z",
    "venueFrom": "home-ground"
   },
   {
@@ -80777,7 +80916,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 2
+    "away": 2,
+    "ht": [
+     2,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -80792,9 +80935,42 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/viking-vs-feyenoord/7426869266385434232"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "K Askildsen",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "P Christiansen",
+     "type": "goal"
+    },
+    {
+     "minute": 25,
+     "side": "away",
+     "player": "G Read",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "G Stensness",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "L Valente",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80838,7 +81014,34 @@
    "venueSources": [
     "https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf"
    ],
-   "updatedAt": "2026-12-08T20:38:03.796Z"
+   "updatedAt": "2026-12-08T20:38:03.796Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Eduard Spertsyan",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Wenderson Galeno",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Firas Al-Braikan",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Ivan Toney",
+     "type": "goal",
+     "extra": 4
+    }
+   ]
   },
   {
    "competition": "ucl",
@@ -80859,7 +81062,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 5
+    "away": 5,
+    "ht": [
+     1,
+     3
+    ]
    },
    "venue": {
     "name": {
@@ -80874,9 +81081,61 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/bayern-munich-vs-slavia-prague/577690"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "H Ito",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "D Jurásek",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "O Kubiak",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "D Jurásek",
+     "type": "goal",
+     "extra": 1
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "L Karl",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "O Kubiak",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "home",
+     "player": "M Olise",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "away",
+     "player": "M Suleiman",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80913,9 +81172,30 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/barcelona-vs-manchester-city/577689"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "F López",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "E Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -80952,9 +81232,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "L Goretzka",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "W Pacho",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -81054,7 +81349,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -81069,9 +81368,30 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/napoli-vs-club-brugge/5509456352976844232"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "R Højlund",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "away",
+     "player": "N Tresoldi",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "K De Bruyne",
+     "type": "penalty"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
