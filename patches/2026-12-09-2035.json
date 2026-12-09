@@ -1,0 +1,10 @@
+{
+  "run": "2026-12-09T16:35:00Z",
+  "changes": [
+    { "op": "result", "match": "acl2-2026-27-groups-gb-r06-tm-arkadag-ae-al-jazira", "status": "FT", "score": [1,2], "ht": [0,2],
+      "sources": ["https://www.365scores.com/football/match/afc-champions-league-two-568/arkadag-jazira-abu-dhabi-8344-74158-568", "https://www.365scores.com/football/league/afc-champions-league-two-568"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gb-r06-ir-gol-gohar-sirjan-bh-al-muharraq", "status": "FT", "score": [0,0], "goals": [],
+      "sources": ["https://www.365scores.com/football/league/afc-champions-league-two-568"] }
+  ],
+  "unconfirmed": []
+}

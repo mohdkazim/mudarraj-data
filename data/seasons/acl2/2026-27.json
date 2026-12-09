@@ -3670,8 +3670,11 @@
    "away": "bh-al-muharraq",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Hisor Central Stadium",
@@ -3684,13 +3687,14 @@
    },
    "neutral": true,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
+    "https://www.365scores.com/football/league/afc-champions-league-two-568"
    ],
    "venueSources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
     "https://assets.the-afc.com/2026-27_ACL_Two/Downloads/AFC-Champions-League-Two-2026-27-Group-Stage-Match-Schedule-25Sep-upd.pdf"
-   ]
+   ],
+   "goals": [],
+   "updatedAt": "2026-12-09T16:36:47.219Z"
   },
   {
    "id": "acl2-2026-27-groups-gb-r06-tm-arkadag-ae-al-jazira",
@@ -3706,14 +3710,22 @@
    "away": "ae-al-jazira",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.cup/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4804&r=6&s=2026-2027"
-   ]
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/arkadag-jazira-abu-dhabi-8344-74158-568",
+    "https://www.365scores.com/football/league/afc-champions-league-two-568"
+   ],
+   "updatedAt": "2026-12-09T16:36:47.219Z"
   },
   {
    "id": "acl2-2026-27-groups-ga-r06-ae-al-wahda-uz-nasaf",

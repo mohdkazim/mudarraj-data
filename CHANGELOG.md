@@ -5519,3 +5519,8 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acle-2026-27-league-west-gwest-r06-uz-pakhtakor-ir-tractor added half-time and scorers to the confirmed result
   - ✓ result saudi-pro-league-2026-27-regular-r10-sa-abha-sa-al-kholood added scorers to the confirmed result
   - ✓ result gulf-club-cl-2026-27-groups-ga-r05-om-al-shabab-oman-qa-al-duhail 2-2 FT
+
+## 2026-12-09 (2026-12-09T16:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result acl2-2026-27-groups-gb-r06-tm-arkadag-ae-al-jazira 1-2 FT
+  - ✓ result acl2-2026-27-groups-gb-r06-ir-gol-gohar-sirjan-bh-al-muharraq 0-0 FT
