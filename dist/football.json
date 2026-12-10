@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-09T22:37:13.609Z",
+ "generatedAt": "2026-12-10T01:50:30.706Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 710,
-  "pending": 4
+  "results": 720,
+  "pending": 1
  },
  "teams": [
   {
@@ -52292,7 +52292,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 3
+    "away": 3,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -52307,9 +52311,49 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/aek-athens-vs-galatasaray/6708792027714833232"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 25,
+     "side": "home",
+     "player": "Luka Jović",
+     "type": "penalty"
+    },
+    {
+     "minute": 41,
+     "side": "away",
+     "player": "Lucas Torreira",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Barış Alper Yılmaz",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Zine",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "away",
+     "player": "Barış Alper Yılmaz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Zine",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -52771,8 +52815,11 @@
    "away": "ua-shakhtar-donetsk",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Tehelné pole",
@@ -52785,9 +52832,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -52806,13 +52854,26 @@
    "away": "qa-qatar-sc",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://ina.iq/ar/sport/282166-.html",
+    "https://www.raya.com/2026/12/10/%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D8%A7%D9%88%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%A3%D8%BA%D9%84%D9%89-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Yohan Boli",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z"
   },
   {
    "competition": "laliga",
@@ -52830,8 +52891,11 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "Estadio de Vallecas",
@@ -52844,13 +52908,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-8",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4335&r=8&s=2026-2027",
-    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-10-01",
-    "https://www.skysports.com/la-liga-results",
-    "https://www.laliga.com/en-GB/clubs/rayo-vallecano/next-matches"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -52869,8 +52930,15 @@
    "away": "tr-fenerbahce",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Raiffeisen Arena",
@@ -52883,9 +52951,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -52904,8 +52973,11 @@
    "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Signal Iduna Park",
@@ -52918,9 +52990,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.arabnews.com/football/beier-late-show-helps-dortmund-sink-inter-in-champions-league-3015889"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -52939,8 +53012,15 @@
    "away": "fr-lille",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "MHPArena",
@@ -52953,9 +53033,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/es/football/match/uefa-champions-league-572/lille-stuttgart-338-478-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Ayase Ueda",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -52974,8 +53063,11 @@
    "away": "no-bod-glimt",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Stade Bollaert-Delelis",
@@ -52988,9 +53080,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53009,8 +53102,11 @@
    "away": "es-real-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Emirates Stadium",
@@ -53023,9 +53119,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://gulfnews.com/sport/football/kylian-mbappe-breaks-lionel-messi-and-cristiano-ronaldo-records-in-19-minutes-as-real-madrid-stun-arsenal-1.500777847"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53044,8 +53141,11 @@
    "away": "pt-porto",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Anfield",
@@ -53058,9 +53158,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.arabnews.com/football/porto-rally-to-stun-liverpool-in-champions-league-3015888",
+    "https://skysports.com/football/liverpool-vs-fc-porto/live/577700"
    ],
+   "goals": [
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Florian Wirtz",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Pepê",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Borja Sainz",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53079,8 +53201,15 @@
    "away": "es-atletico-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Philips Stadion",
@@ -53093,9 +53222,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/es-mx/football/match/uefa-champions-league-572/atletico-madrid-psv-eindhoven-134-725-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {

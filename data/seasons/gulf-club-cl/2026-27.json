@@ -1082,13 +1082,26 @@
    "away": "qa-qatar-sc",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://ina.iq/ar/sport/282166-.html",
+    "https://www.raya.com/2026/12/10/%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D8%A7%D9%88%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%A3%D8%BA%D9%84%D9%89-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Yohan Boli",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z"
   }
  ]
 }

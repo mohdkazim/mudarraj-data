@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-09T22:37:13.609Z",
+ "generatedAt": "2026-12-10T01:50:30.706Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1185,
-  "pending": 4
+  "results": 1195,
+  "pending": 1
  },
  "teams": [
   {
@@ -71892,152 +71892,6 @@
   {
    "competition": "saudi-pro-league",
    "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-abha-sa-al-riyadh",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-abha",
-   "away": "sa-al-riyadh",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Prince Sultan bin Abdulaziz Sports City Stadium",
-     "ar": "ملعب مدينة الأمير سلطان بن عبدالعزيز الرياضية"
-    },
-    "city": {
-     "en": "Abha",
-     "ar": "أبها"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ittihad-sa-al-ahli-saudi",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-ittihad",
-   "away": "sa-al-ahli-saudi",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "King Abdullah Sports City Stadium",
-     "ar": "استاد مدينة الملك عبدالله الرياضية"
-    },
-    "city": {
-     "en": "Jeddah",
-     "ar": "جدة"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-kholood-sa-al-hilal",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-kholood",
-   "away": "sa-al-hilal",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al Hazem Club Stadium",
-     "ar": "ملعب نادي الحزم"
-    },
-    "city": {
-     "en": "Ar Rass",
-     "ar": "الرس"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2026-11-26T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-nassr",
-   "away": "sa-al-shabab",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al-Awwal Park",
-     "ar": "الأول بارك"
-    },
-    "city": {
-     "en": "Riyadh",
-     "ar": "الرياض"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r13-sa-al-faisaly-sa-al-diriyah",
    "stage": {
     "key": "regular",
@@ -81310,7 +81164,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 3
+    "away": 3,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -81325,9 +81183,49 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/aek-athens-vs-galatasaray/6708792027714833232"
    ],
    "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 25,
+     "side": "home",
+     "player": "Luka Jović",
+     "type": "penalty"
+    },
+    {
+     "minute": 41,
+     "side": "away",
+     "player": "Lucas Torreira",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Barış Alper Yılmaz",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Zine",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "away",
+     "player": "Barış Alper Yılmaz",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Zine",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -81789,8 +81687,11 @@
    "away": "ua-shakhtar-donetsk",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Tehelné pole",
@@ -81803,9 +81704,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81824,13 +81726,26 @@
    "away": "qa-qatar-sc",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://ina.iq/ar/sport/282166-.html",
+    "https://www.raya.com/2026/12/10/%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D8%A7%D9%88%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%A3%D8%BA%D9%84%D9%89-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Yohan Boli",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z"
   },
   {
    "competition": "laliga",
@@ -81848,8 +81763,11 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "Estadio de Vallecas",
@@ -81862,13 +81780,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-8",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4335&r=8&s=2026-2027",
-    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8",
-    "https://www.skysports.com/la-liga-scores-fixtures/2026-10-01",
-    "https://www.skysports.com/la-liga-results",
-    "https://www.laliga.com/en-GB/clubs/rayo-vallecano/next-matches"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81887,8 +81802,15 @@
    "away": "tr-fenerbahce",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Raiffeisen Arena",
@@ -81901,9 +81823,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81922,8 +81845,11 @@
    "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Signal Iduna Park",
@@ -81936,9 +81862,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.arabnews.com/football/beier-late-show-helps-dortmund-sink-inter-in-champions-league-3015889"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81957,8 +81884,15 @@
    "away": "fr-lille",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "MHPArena",
@@ -81971,9 +81905,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/es/football/match/uefa-champions-league-572/lille-stuttgart-338-478-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Ayase Ueda",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -81992,8 +81935,11 @@
    "away": "no-bod-glimt",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Stade Bollaert-Delelis",
@@ -82006,9 +81952,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -82027,8 +81974,11 @@
    "away": "es-real-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Emirates Stadium",
@@ -82041,9 +81991,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://gulfnews.com/sport/football/kylian-mbappe-breaks-lionel-messi-and-cristiano-ronaldo-records-in-19-minutes-as-real-madrid-stun-arsenal-1.500777847"
    ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -82062,8 +82013,11 @@
    "away": "pt-porto",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Anfield",
@@ -82076,9 +82030,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.arabnews.com/football/porto-rally-to-stun-liverpool-in-champions-league-3015888",
+    "https://skysports.com/football/liverpool-vs-fc-porto/live/577700"
    ],
+   "goals": [
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Florian Wirtz",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Pepê",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Borja Sainz",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
    "venueFrom": "home-ground"
   },
   {
@@ -82097,8 +82073,15 @@
    "away": "es-atletico-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Philips Stadion",
@@ -82111,8 +82094,46 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4480&r=6&s=2026-2027"
+    "https://www.365scores.com/es-mx/football/match/uefa-champions-league-572/atletico-madrid-psv-eindhoven-134-725-572",
+    "https://www.skysports.com/champions-league-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-abha-sa-al-riyadh",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-10T12:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-abha",
+   "away": "sa-al-riyadh",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Prince Sultan bin Abdulaziz Sports City Stadium",
+     "ar": "ملعب مدينة الأمير سلطان بن عبدالعزيز الرياضية"
+    },
+    "city": {
+     "en": "Abha",
+     "ar": "أبها"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -82151,43 +82172,6 @@
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
     "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
     "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2026-12-10T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-nassr",
-   "away": "sa-al-hilal",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al-Awwal Park",
-     "ar": "الأول بارك"
-    },
-    "city": {
-     "en": "Riyadh",
-     "ar": "الرياض"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
-    "https://www.365scores.com/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -82263,6 +82247,81 @@
     "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
     "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
     "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-kholood-sa-al-hilal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-11T14:50:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-kholood",
+   "away": "sa-al-hilal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al Hazem Club Stadium",
+     "ar": "ملعب نادي الحزم"
+    },
+    "city": {
+     "en": "Ar Rass",
+     "ar": "الرس"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-ittihad-sa-al-ahli-saudi",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-11T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-ittihad",
+   "away": "sa-al-ahli-saudi",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "King Abdullah Sports City Stadium",
+     "ar": "استاد مدينة الملك عبدالله الرياضية"
+    },
+    "city": {
+     "en": "Jeddah",
+     "ar": "جدة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -83018,6 +83077,44 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2026-12-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-nassr",
+   "away": "sa-al-shabab",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al-Awwal Park",
+     "ar": "الأول بارك"
+    },
+    "city": {
+     "en": "Riyadh",
+     "ar": "الرياض"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
+    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -84054,7 +84151,7 @@
     "round": 16
    },
    "kickoff": "2026-12-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-fateh",
    "away": "sa-al-kholood",
    "homePlaceholder": null,
@@ -84074,7 +84171,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649"
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -84186,7 +84284,7 @@
     "round": 16
    },
    "kickoff": "2026-12-17T14:45:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-riyadh",
    "away": "sa-al-ittihad",
    "homePlaceholder": null,
@@ -84206,7 +84304,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-8593-12135-649"
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-8593-12135-649",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -84221,7 +84320,7 @@
     "round": 16
    },
    "kickoff": "2026-12-17T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-hilal",
    "away": "sa-abha",
    "homePlaceholder": null,
@@ -84241,7 +84340,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-uk/football/match/mbs-league-649/abha-club-al-hilal-riyadh-5457-14898-649"
+    "https://www.365scores.com/en-uk/football/match/mbs-league-649/abha-club-al-hilal-riyadh-5457-14898-649",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -84256,7 +84356,7 @@
     "round": 16
    },
    "kickoff": "2026-12-18T13:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-khaleej",
    "away": "sa-al-diriyah",
    "homePlaceholder": null,
@@ -84277,7 +84377,8 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
     "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -86686,6 +86787,44 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
     "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-01T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-nassr",
+   "away": "sa-al-hilal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al-Awwal Park",
+     "ar": "الأول بارك"
+    },
+    "city": {
+     "en": "Riyadh",
+     "ar": "الرياض"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
+    "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
+    "https://www.365scores.com/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649",
+    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
    ],
    "venueFrom": "home-ground"
   },

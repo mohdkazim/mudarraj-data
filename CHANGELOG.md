@@ -5548,3 +5548,26 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-10 (2026-12-09T22:35:00Z)
 - 0 change(s) applied, 0 rejected, 4 waiting for a second source
+
+## 2026-12-10 (2026-12-10T02:30:00Z)
+- 20 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r08-es-rayo-vallecano-es-athletic-club 0-5 FT
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-arsenal-es-real-madrid 2-4 FT
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-liverpool-pt-porto 1-2 FT
+  - ✓ result ucl-2026-27-league-phase-r06-de-borussia-dortmund-it-inter-milan 2-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-at-lask-tr-fenerbahce 2-2 FT
+  - ✓ result ucl-2026-27-league-phase-r06-de-vfb-stuttgart-fr-lille 0-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-nl-psv-eindhoven-es-atletico-madrid 1-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-fr-lens-no-bod-glimt 4-0 FT
+  - ✓ result ucl-2026-27-league-phase-r06-sk-slovan-bratislava-ua-shakhtar-donetsk 0-3 FT
+  - ✓ result gulf-club-cl-2026-27-groups-gb-r05-iq-al-zawraa-qa-qatar-sc 0-1 FT
+  - ✓ result ucl-2026-27-league-phase-r06-gr-aek-athens-tr-galatasaray added half-time and scorers to the confirmed result
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-abha-sa-al-riyadh kick-off 2026-12-10T12:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-kholood-sa-al-hilal kick-off 2026-12-11T14:50:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-ittihad-sa-al-ahli-saudi kick-off 2026-12-11T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab kick-off 2026-12-12T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal kick-off 2027-01-01T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood kick-off 2026-12-16T14:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad kick-off 2026-12-17T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha kick-off 2026-12-17T17:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah kick-off 2026-12-18T13:00:00Z
