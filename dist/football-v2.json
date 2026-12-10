@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-10T14:36:07.649Z",
+ "generatedAt": "2026-12-10T17:36:49.424Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1196,
+  "results": 1197,
   "pending": 1
  },
  "teams": [
@@ -82159,8 +82159,15 @@
    "away": "sa-al-khaleej",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Majma'ah Sports City",
@@ -82173,12 +82180,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
-    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
+    "https://www.365scores.com/en-us/football/team/al-faysaly-8949",
+    "https://sabq.org/article/5h7n9f9"
    ],
+   "updatedAt": "2026-12-10T17:36:49.272Z",
    "venueFrom": "home-ground"
   },
   {
