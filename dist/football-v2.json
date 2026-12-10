@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-10T17:36:49.424Z",
+ "generatedAt": "2026-12-10T19:36:48.017Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1197,
+  "results": 1198,
   "pending": 1
  },
  "teams": [
@@ -82202,8 +82202,15 @@
    "away": "sa-al-fayha",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al-Awwal Park",
@@ -82216,12 +82223,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801",
-    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-diriyah-13801-20733-649#id=4789403",
+    "https://www.365scores.com/en-us/football/team/diriyah-13801"
    ],
+   "updatedAt": "2026-12-10T19:36:47.835Z",
    "venueFrom": "home-ground"
   },
   {
