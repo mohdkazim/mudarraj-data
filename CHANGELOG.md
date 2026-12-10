@@ -5571,3 +5571,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-riyadh-sa-al-ittihad kick-off 2026-12-17T14:45:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha kick-off 2026-12-17T17:30:00Z
   - ✓ fixture saudi-pro-league-2026-27-regular-r16-sa-al-khaleej-sa-al-diriyah kick-off 2026-12-18T13:00:00Z
+
+## 2026-12-10 (2026-12-10T14:35:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-abha-sa-al-riyadh 0-0 FT
