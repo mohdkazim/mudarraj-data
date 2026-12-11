@@ -1,0 +1,92 @@
+{
+  "run": "2026-12-11T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "gulf-club-cl-2026-27-groups-ga-r05-ye-shaab-hadramaut-sa-neom", "status": "FT", "score": [0,1], "ht": [0,0],
+      "sources": ["https://www.okaz.com.sa/sport/na/2279815", "https://www.365scores.com/en-us/football/match/gulf-club-champions-league-8400/neom-sc-sha'ab-hadramaut-11492-55793-8400"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r08-es-rayo-vallecano-es-athletic-club", "status": "FT", "score": [0,5], "ht": [0,2],
+      "goals": [
+        { "minute": 37, "side": "away", "player": "Beñat Gerenabarrena", "type": "goal" },
+        { "minute": 45, "extra": 2, "side": "away", "player": "Oihan Sancet", "type": "goal" },
+        { "minute": 64, "side": "away", "player": "Iñigo Ruiz de Galarreta", "type": "goal" },
+        { "minute": 73, "side": "away", "player": "Aymeric Laporte", "type": "goal" },
+        { "minute": 90, "extra": 2, "side": "away", "player": "Alex Berenguer", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-gb-eng-arsenal-es-real-madrid", "status": "FT", "score": [2,4], "ht": [2,4],
+      "goals": [
+        { "minute": 2, "side": "away", "player": "Kylian Mbappé", "type": "goal" },
+        { "minute": 4, "side": "away", "player": "Yan Diomande", "type": "goal" },
+        { "minute": 13, "side": "home", "player": "Martin Ødegaard", "type": "goal" },
+        { "minute": 19, "side": "away", "player": "Kylian Mbappé", "type": "goal" },
+        { "minute": 38, "side": "home", "player": "Viktor Gyökeres", "type": "goal" },
+        { "minute": 45, "extra": 3, "side": "away", "player": "Jude Bellingham", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-gb-eng-manchester-united-de-rb-leipzig", "status": "FT", "score": [1,1],
+      "goals": [
+        { "minute": 33, "side": "home", "player": "M Mount", "type": "goal" },
+        { "minute": 63, "side": "away", "player": "R Baku", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-fr-lens-no-bod-glimt", "status": "FT", "score": [4,0], "ht": [2,0],
+      "goals": [
+        { "minute": 20, "side": "home", "player": "Florian Thauvin", "type": "goal" },
+        { "minute": 34, "side": "home", "player": "Franjo Ivanovic", "type": "goal" },
+        { "minute": 61, "side": "home", "player": "Andrija Bulatovic", "type": "goal" },
+        { "minute": 68, "side": "home", "player": "Florian Thauvin", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/rc-lens-vs-bodo-glimt/6516667457057263232", "https://www.365scores.com/es/football/match/uefa-champions-league-572/bodo-glimt-lens-481-1978-572"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-at-lask-tr-fenerbahce", "status": "FT", "score": [2,2], "ht": [0,1],
+      "goals": [
+        { "minute": 26, "side": "away", "player": "Mattéo Guendouzi", "type": "goal" },
+        { "minute": 58, "side": "home", "player": "Samuel Adeniran", "type": "goal" },
+        { "minute": 76, "side": "away", "player": "Mason Greenwood", "type": "goal" },
+        { "minute": 83, "side": "home", "player": "Christoph Lang", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/linz-ask-vs-fenerbahce/8889858684814025232", "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-de-borussia-dortmund-it-inter-milan", "status": "FT", "score": [2,1], "ht": [0,1],
+      "goals": [
+        { "minute": 44, "side": "away", "player": "Federico Dimarco", "type": "goal" },
+        { "minute": 63, "side": "home", "player": "Serhou Guirassy", "type": "penalty" },
+        { "minute": 90, "extra": 5, "side": "home", "player": "Maximilian Beier", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/borussia-dortmund-vs-inter-milan/5358245428415749232"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-nl-psv-eindhoven-es-atletico-madrid", "status": "FT", "score": [1,1], "ht": [0,1],
+      "goals": [
+        { "minute": 20, "side": "away", "player": "Alejandro Grimaldo", "type": "penalty" },
+        { "minute": 85, "side": "home", "player": "Ricardo Pepi", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/psv-eindhoven-vs-atletico-madrid/7027446144994433232", "https://www.365scores.com/es-mx/football/match/uefa-champions-league-572/atletico-madrid-psv-eindhoven-134-725-572"] },
+    { "op": "result", "match": "ucl-2026-27-league-phase-r06-es-villarreal-az-sabah", "status": "FT", "score": [4,2], "ht": [2,1],
+      "goals": [
+        { "minute": 10, "side": "home", "player": "Ayoze Pérez", "type": "goal" },
+        { "minute": 12, "side": "home", "player": "Ayoze Pérez", "type": "goal" },
+        { "minute": 27, "side": "away", "player": "Veljko Simic", "type": "goal" },
+        { "minute": 65, "side": "away", "player": "Steve Solvet", "type": "goal" },
+        { "minute": 71, "side": "home", "player": "Pape Gueye", "type": "goal" },
+        { "minute": 90, "extra": 5, "side": "home", "player": "Georges Mikautadze", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/villarreal-vs-sabah/5524449730029805232"] },
+    { "op": "result", "match": "acl2-2026-27-groups-gd-r06-iq-al-shorta-in-east-bengal", "status": "FT", "score": [3,0], "ht": [0,0],
+      "goals": [
+        { "minute": 61, "side": "home", "player": "Leonel Ateba", "type": "goal" },
+        { "minute": 77, "side": "home", "player": "Ahmed Zero", "type": "goal" },
+        { "minute": 88, "side": "home", "player": "Mohanad Ali", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/football/match/afc-champions-league-two-568/al-shorta-baghdad-east-bengal-8246-15458-568"] },
+    { "op": "result", "match": "acl2-2026-27-groups-ga-r06-ae-al-wahda-uz-nasaf", "status": "FT", "score": [2,1], "ht": [1,0],
+      "goals": [
+        { "minute": 21, "side": "home", "player": "Christian Benteke", "type": "goal" },
+        { "minute": 52, "side": "home", "player": "Arnau Pradas", "type": "goal" },
+        { "minute": 80, "side": "away", "player": "Bobur Abdikholikov", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/es/football/match/afc-champions-league-two-568/nasaf-qarshi-wahda-abu-dhabi-8350-8596-568"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha", "status": "FT", "score": [1,1], "ht": [1,1],
+      "goals": [
+        { "minute": 25, "side": "away", "player": "Hugo Moura", "type": "goal" },
+        { "minute": 44, "side": "home", "player": "Darwin Nunez", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-diriyah-13801-20733-649"] }
+  ],
+  "unconfirmed": []
+}

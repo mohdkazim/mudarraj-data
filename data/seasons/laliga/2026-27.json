@@ -7454,15 +7454,54 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 5
+    "away": 5,
+    "ht": [
+     0,
+     2
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/la-liga-scores-fixtures",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-athletic-club-8"
    ],
-   "updatedAt": "2026-12-10T01:50:27.747Z"
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Beñat Gerenabarrena",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "away",
+     "player": "Oihan Sancet",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Iñigo Ruiz de Galarreta",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "Aymeric Laporte",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "away",
+     "player": "Alex Berenguer",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r16-es-elche-es-sevilla",

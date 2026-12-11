@@ -5664,9 +5664,24 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-diriyah-13801-20733-649#id=4789403",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-diriyah-13801-20733-649"
    ],
-   "updatedAt": "2026-12-10T19:36:47.835Z"
+   "updatedAt": "2026-12-10T19:36:47.835Z",
+   "goals": [
+    {
+     "minute": 25,
+     "side": "away",
+     "player": "Hugo Moura",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "home",
+     "player": "Darwin Nunez",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh",

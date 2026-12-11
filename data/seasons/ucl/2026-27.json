@@ -4837,15 +4837,59 @@
    "status": "FT",
    "score": {
     "home": 4,
-    "away": 2
+    "away": 2,
+    "ht": [
+     2,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/villarreal-vs-sabah/5524449730029805232"
    ],
-   "updatedAt": "2026-12-08T22:37:40.827Z"
+   "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Ayoze Pérez",
+     "type": "goal"
+    },
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Ayoze Pérez",
+     "type": "goal"
+    },
+    {
+     "minute": 27,
+     "side": "away",
+     "player": "Veljko Simic",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Steve Solvet",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "home",
+     "player": "Pape Gueye",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Georges Mikautadze",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r06-no-viking-nl-feyenoord",
@@ -5107,9 +5151,24 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/"
+    "https://www.365scores.com/pt-br/news/magazine/bayern-perde-veja-resultados-champions/",
+    "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691"
    ],
-   "updatedAt": "2026-12-08T22:37:40.827Z"
+   "updatedAt": "2026-12-08T22:37:40.827Z",
+   "goals": [
+    {
+     "minute": 33,
+     "side": "home",
+     "player": "M Mount",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "R Baku",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r06-gr-aek-athens-tr-galatasaray",
@@ -5347,9 +5406,36 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
-    "https://www.skysports.com/champions-league-scores-fixtures"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.skysports.com/football/linz-ask-vs-fenerbahce/8889858684814025232"
    ],
-   "updatedAt": "2026-12-10T01:50:27.747Z"
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "goals": [
+    {
+     "minute": 26,
+     "side": "away",
+     "player": "Mattéo Guendouzi",
+     "type": "goal"
+    },
+    {
+     "minute": 58,
+     "side": "home",
+     "player": "Samuel Adeniran",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Mason Greenwood",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Christoph Lang",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r06-de-borussia-dortmund-it-inter-milan",
@@ -5368,15 +5454,41 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://www.arabnews.com/football/beier-late-show-helps-dortmund-sink-inter-in-champions-league-3015889"
+    "https://www.arabnews.com/football/beier-late-show-helps-dortmund-sink-inter-in-champions-league-3015889",
+    "https://www.skysports.com/football/borussia-dortmund-vs-inter-milan/5358245428415749232"
    ],
-   "updatedAt": "2026-12-10T01:50:27.747Z"
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "goals": [
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Federico Dimarco",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Serhou Guirassy",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Maximilian Beier",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r06-de-vfb-stuttgart-fr-lille",
@@ -5434,15 +5546,47 @@
    "status": "FT",
    "score": {
     "home": 4,
-    "away": 0
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/uefa-champions-league-572/fenerbahce-sk-lask-linz-946-1743-572",
-    "https://www.skysports.com/champions-league-scores-fixtures"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.skysports.com/football/rc-lens-vs-bodo-glimt/6516667457057263232",
+    "https://www.365scores.com/es/football/match/uefa-champions-league-572/bodo-glimt-lens-481-1978-572"
    ],
-   "updatedAt": "2026-12-10T01:50:27.747Z"
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "goals": [
+    {
+     "minute": 20,
+     "side": "home",
+     "player": "Florian Thauvin",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "Franjo Ivanovic",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Andrija Bulatovic",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Florian Thauvin",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r06-gb-eng-arsenal-es-real-madrid",
@@ -5461,15 +5605,59 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 4
+    "away": 4,
+    "ht": [
+     2,
+     4
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/champions-league-scores-fixtures",
-    "https://gulfnews.com/sport/football/kylian-mbappe-breaks-lionel-messi-and-cristiano-ronaldo-records-in-19-minutes-as-real-madrid-stun-arsenal-1.500777847"
+    "https://gulfnews.com/sport/football/kylian-mbappe-breaks-lionel-messi-and-cristiano-ronaldo-records-in-19-minutes-as-real-madrid-stun-arsenal-1.500777847",
+    "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696"
    ],
-   "updatedAt": "2026-12-10T01:50:27.747Z"
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "away",
+     "player": "Kylian Mbappé",
+     "type": "goal"
+    },
+    {
+     "minute": 4,
+     "side": "away",
+     "player": "Yan Diomande",
+     "type": "goal"
+    },
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "Martin Ødegaard",
+     "type": "goal"
+    },
+    {
+     "minute": 19,
+     "side": "away",
+     "player": "Kylian Mbappé",
+     "type": "goal"
+    },
+    {
+     "minute": 38,
+     "side": "home",
+     "player": "Viktor Gyökeres",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 3,
+     "side": "away",
+     "player": "Jude Bellingham",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r06-gb-eng-liverpool-pt-porto",
@@ -5546,9 +5734,24 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/es-mx/football/match/uefa-champions-league-572/atletico-madrid-psv-eindhoven-134-725-572",
-    "https://www.skysports.com/champions-league-scores-fixtures"
+    "https://www.skysports.com/champions-league-scores-fixtures",
+    "https://www.skysports.com/football/psv-eindhoven-vs-atletico-madrid/7027446144994433232"
    ],
-   "updatedAt": "2026-12-10T01:50:27.747Z"
+   "updatedAt": "2026-12-10T01:50:27.747Z",
+   "goals": [
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Alejandro Grimaldo",
+     "type": "penalty"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Ricardo Pepi",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "ucl-2026-27-league-phase-r07-no-bod-glimt-es-atletico-madrid",

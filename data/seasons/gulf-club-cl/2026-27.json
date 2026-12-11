@@ -1060,13 +1060,22 @@
    "away": "sa-neom",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/league/gulf-club-champions-league-8400"
-   ]
+    "https://www.okaz.com.sa/sport/na/2279815",
+    "https://www.365scores.com/en-us/football/match/gulf-club-champions-league-8400/neom-sc-sha'ab-hadramaut-11492-55793-8400"
+   ],
+   "updatedAt": "2026-12-11T01:41:30.373Z"
   },
   {
    "id": "gulf-club-cl-2026-27-groups-gb-r05-iq-al-zawraa-qa-qatar-sc",

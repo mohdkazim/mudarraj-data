@@ -3608,9 +3608,30 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-shorta-irq-3-0-east-bengal-fc-ind"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-shorta-irq-3-0-east-bengal-fc-ind",
+    "https://www.365scores.com/football/match/afc-champions-league-two-568/al-shorta-baghdad-east-bengal-8246-15458-568"
    ],
-   "updatedAt": "2026-12-08T18:38:20.420Z"
+   "updatedAt": "2026-12-08T18:38:20.420Z",
+   "goals": [
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Leonel Ateba",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Ahmed Zero",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Mohanad Ali",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-gd-r06-jo-al-hussein-om-al-seeb",
@@ -3744,14 +3765,39 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-a-al-wahda-fc-uae-2-1-pfc-nasaf-uzb"
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-a-al-wahda-fc-uae-2-1-pfc-nasaf-uzb",
+    "https://www.365scores.com/es/football/match/afc-champions-league-two-568/nasaf-qarshi-wahda-abu-dhabi-8350-8596-568"
    ],
-   "updatedAt": "2026-12-09T18:38:15.761Z"
+   "updatedAt": "2026-12-09T18:38:15.761Z",
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Christian Benteke",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "Arnau Pradas",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Bobur Abdikholikov",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "acl2-2026-27-groups-ga-r06-bh-al-khaldiya-kw-kuwait-sc",

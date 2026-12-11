@@ -5583,3 +5583,18 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-10 (2026-12-10T19:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha 1-1 FT
+
+## 2026-12-11 (2026-12-11T01:36:00Z)
+- 12 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result gulf-club-cl-2026-27-groups-ga-r05-ye-shaab-hadramaut-sa-neom 0-1 FT
+  - ✓ result laliga-2026-27-regular-r08-es-rayo-vallecano-es-athletic-club added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-arsenal-es-real-madrid added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-gb-eng-manchester-united-de-rb-leipzig added scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-fr-lens-no-bod-glimt added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-at-lask-tr-fenerbahce added scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-de-borussia-dortmund-it-inter-milan added half-time and scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-nl-psv-eindhoven-es-atletico-madrid added scorers to the confirmed result
+  - ✓ result ucl-2026-27-league-phase-r06-es-villarreal-az-sabah added half-time and scorers to the confirmed result
+  - ✓ result acl2-2026-27-groups-gd-r06-iq-al-shorta-in-east-bengal added scorers to the confirmed result
+  - ✓ result acl2-2026-27-groups-ga-r06-ae-al-wahda-uz-nasaf added half-time and scorers to the confirmed result
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha added scorers to the confirmed result
