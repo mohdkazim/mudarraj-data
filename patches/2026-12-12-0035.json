@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-11T20:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "saudi-pro-league-2026-27-regular-r15-sa-al-ittihad-sa-al-ahli-saudi",
+      "status": "FT",
+      "score": [1, 1],
+      "ht": [0, 1],
+      "goals": [
+        { "minute": 10, "side": "away", "player": "Ivan Toney", "type": "goal" },
+        { "minute": 80, "side": "home", "player": "Steven Bergwijn", "type": "penalty" }
+      ],
+      "sources": ["https://www.365scores.com/ar/news/magazine/%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A/"]
+    }
+  ],
+  "unconfirmed": []
+}
