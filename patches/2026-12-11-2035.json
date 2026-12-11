@@ -1,0 +1,13 @@
+{
+  "run": "2026-12-11T16:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 27, "side": "home", "player": "Mateo Retegui", "type": "goal" },
+        { "minute": 40, "side": "away", "player": "Mourad Batna", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "Mohammed Al Qahtani", "type": "goal" }
+      ],
+      "sources": ["https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B3%D8%A7%D8%AD%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%94%D9%88%D9%84%D9%89-%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2034/bltd458bf2d89b6238c", "https://sabq.org/article/g5ssdo3"] }
+  ],
+  "unconfirmed": []
+}
