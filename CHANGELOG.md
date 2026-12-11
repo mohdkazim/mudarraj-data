@@ -5598,3 +5598,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result acl2-2026-27-groups-gd-r06-iq-al-shorta-in-east-bengal added scorers to the confirmed result
   - ✓ result acl2-2026-27-groups-ga-r06-ae-al-wahda-uz-nasaf added half-time and scorers to the confirmed result
   - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha added scorers to the confirmed result
+
+## 2026-12-11 (2026-12-11T14:35:00Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
