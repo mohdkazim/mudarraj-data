@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-11T20:41:43.543Z",
+ "generatedAt": "2026-12-11T22:36:48.285Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1202,
+  "results": 1204,
   "pending": 0
  },
  "teams": [
@@ -82742,8 +82742,15 @@
    "away": "de-schalke-04",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     0,
+     3
+    ]
+   },
    "venue": {
     "name": {
      "en": "Volksparkstadion",
@@ -82756,9 +82763,36 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+    "https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377"
    ],
+   "goals": [
+    {
+     "minute": 10,
+     "side": "away",
+     "player": "Kenan Karaman",
+     "type": "goal"
+    },
+    {
+     "minute": 11,
+     "side": "away",
+     "player": "Moussa Sylla",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "side": "away",
+     "player": "Hee Chan Hwang",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Sebastiaan Bornauw",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-11T22:36:48.123Z",
    "venueFrom": "home-ground"
   },
   {
@@ -82777,8 +82811,15 @@
    "away": "it-frosinone",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 3,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Friuli",
@@ -82791,8 +82832,41 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=37"
+    "https://www.365scores.com/it/news/serie-a/udinese-frosinone-2-3-monterisi-al-90-punisce-zanetti/"
    ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Farès Ghedjemis",
+     "type": "goal"
+    },
+    {
+     "minute": 10,
+     "side": "away",
+     "player": "Romano Schmid",
+     "type": "goal"
+    },
+    {
+     "minute": 32,
+     "side": "home",
+     "player": "James Abankwah",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Nicolò Zaniolo",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Ilario Monterisi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-11T22:36:48.123Z",
    "venueFrom": "home-ground"
   },
   {

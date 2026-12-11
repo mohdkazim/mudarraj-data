@@ -6615,13 +6615,53 @@
    "away": "it-frosinone",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 3,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/udinese-frosinone-2-3-monterisi-al-90-punisce-zanetti/"
+   ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Farès Ghedjemis",
+     "type": "goal"
+    },
+    {
+     "minute": 10,
+     "side": "away",
+     "player": "Romano Schmid",
+     "type": "goal"
+    },
+    {
+     "minute": 32,
+     "side": "home",
+     "player": "James Abankwah",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Nicolò Zaniolo",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Ilario Monterisi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-11T22:36:48.123Z"
   },
   {
    "id": "serie-a-2026-27-regular-r15-it-cagliari-it-venezia",

@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-11T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04", "status": "FT", "score": [1,3], "ht": [0,3],
+      "goals": [
+        { "minute": 10, "side": "away", "player": "Kenan Karaman", "type": "goal" },
+        { "minute": 11, "side": "away", "player": "Moussa Sylla", "type": "goal" },
+        { "minute": 45, "extra": 4, "side": "away", "player": "Hee Chan Hwang", "type": "goal" },
+        { "minute": 83, "side": "home", "player": "Sebastiaan Bornauw", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r15-it-udinese-it-frosinone", "status": "FT", "score": [2,3], "ht": [1,2],
+      "goals": [
+        { "minute": 3, "side": "away", "player": "Farès Ghedjemis", "type": "goal" },
+        { "minute": 10, "side": "away", "player": "Romano Schmid", "type": "goal" },
+        { "minute": 32, "side": "home", "player": "James Abankwah", "type": "goal" },
+        { "minute": 75, "side": "home", "player": "Nicolò Zaniolo", "type": "goal" },
+        { "minute": 90, "side": "away", "player": "Ilario Monterisi", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/udinese-frosinone-2-3-monterisi-al-90-punisce-zanetti/"] }
+  ],
+  "unconfirmed": []
+}
