@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-11T16:37:00.364Z",
+ "generatedAt": "2026-12-11T19:36:52.277Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1200,
+  "results": 1201,
   "pending": 0
  },
  "teams": [
@@ -82616,8 +82616,15 @@
    "away": "sa-al-hilal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Hazem Club Stadium",
@@ -82630,11 +82637,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+    "https://sabq.org/article/mze9qji",
+    "https://www.okaz.com.sa/sport/na/2280168"
    ],
+   "goals": [
+    {
+     "minute": 33,
+     "side": "home",
+     "player": "Iker Kortajarena",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "penalty"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 12,
+     "side": "home",
+     "player": "Iker Kortajarena",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-11T19:36:52.091Z",
    "venueFrom": "home-ground"
   },
   {

@@ -1,0 +1,14 @@
+{
+  "run": "2026-12-11T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-kholood-sa-al-hilal", "status": "FT", "score": [2,2], "ht": [1,0],
+      "goals": [
+        { "minute": 33, "side": "home", "player": "Iker Kortajarena", "type": "goal" },
+        { "minute": 65, "side": "away", "player": "Ollie Watkins", "type": "penalty" },
+        { "minute": 83, "side": "away", "player": "Ollie Watkins", "type": "goal" },
+        { "minute": 90, "extra": 12, "side": "home", "player": "Iker Kortajarena", "type": "goal" }
+      ],
+      "sources": ["https://sabq.org/article/mze9qji", "https://www.okaz.com.sa/sport/na/2280168"] }
+  ],
+  "unconfirmed": []
+}

@@ -5605,3 +5605,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-11 (2026-12-11T16:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-qadsiah-sa-al-fateh 2-1 FT
+
+## 2026-12-11 (2026-12-11T19:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-kholood-sa-al-hilal 2-2 FT
