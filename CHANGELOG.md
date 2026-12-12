@@ -5635,3 +5635,12 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-12 (2026-12-12T17:35:00Z)
 - 1 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r13-de-sc-paderborn-de-sv-elversberg 1-4 FT
+
+## 2026-12-12 (2026-12-12T18:35:00Z)
+- 6 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun 0-0 FT
+  - ✓ result bundesliga-2026-27-regular-r13-de-fc-koln-de-rb-leipzig 4-1 FT
+  - ✓ result bundesliga-2026-27-regular-r13-de-borussia-dortmund-de-fc-augsburg 4-2 FT
+  - ✓ result bundesliga-2026-27-regular-r13-de-vfb-stuttgart-de-union-berlin 2-1 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-liverpool-gb-eng-leeds-united 0-0 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-fulham-gb-eng-brentford 0-2 FT

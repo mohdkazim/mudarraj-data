@@ -1,0 +1,47 @@
+{
+  "run": "2026-12-12T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun", "status": "FT", "score": [0,0], "ht": [0,0], "goals": [],
+      "sources": ["https://www.365scores.com/en-us/football/match/saudi-league-649/al-taawoun-neom-sc-8941-55793-649",
+                  "https://sabq.org/article/m0jhk0b"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-fc-koln-de-rb-leipzig", "status": "FT", "score": [4,1], "ht": [3,1],
+      "goals": [
+        { "minute": 5, "side": "home", "player": "Mikey Moore", "type": "goal" },
+        { "minute": 32, "side": "home", "player": "Mikey Moore", "type": "goal" },
+        { "minute": 36, "side": "home", "player": "Saïd El Mala", "type": "penalty" },
+        { "minute": 45, "extra": 1, "side": "away", "player": "Christoph Baumgartner", "type": "goal" },
+        { "minute": 73, "side": "home", "player": "Ragnar Ache", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/1-fc-koeln-vs-rb-leipzig/liveticker",
+                  "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-borussia-dortmund-de-fc-augsburg", "status": "FT", "score": [4,2], "ht": [4,0],
+      "goals": [
+        { "minute": 17, "side": "home", "player": "Juma Bah", "type": "own-goal" },
+        { "minute": 29, "side": "home", "player": "Fabio Silva", "type": "goal" },
+        { "minute": 36, "side": "home", "player": "Felix Nmecha", "type": "goal" },
+        { "minute": 41, "side": "home", "player": "Serhou Guirassy", "type": "goal" },
+        { "minute": 46, "side": "away", "player": "Anton Kade", "type": "goal" },
+        { "minute": 69, "side": "away", "player": "Fabian Rieder", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker",
+                  "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-vfb-stuttgart-de-union-berlin", "status": "FT", "score": [2,1],
+      "sources": ["https://www.skysports.com/football-scores-fixtures",
+                  "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-liverpool-gb-eng-leeds-united", "status": "FT", "score": [0,0], "goals": [],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures",
+                  "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-fulham-gb-eng-brentford", "status": "FT", "score": [0,2],
+      "goals": [
+        { "minute": 5, "side": "away", "player": "Jaidon Anthony", "type": "goal" },
+        { "minute": 12, "side": "away", "player": "Keane Lewis-Potter", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures",
+                  "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227"] }
+  ],
+  "unconfirmed": [
+    { "match": "laliga-2026-27-regular-r16-es-levante-es-alaves", "claim": "3-3", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano", "claim": "2-0", "sources": ["https://www.skysports.com/football-scores-fixtures"] },
+    { "match": "uae-pro-league-2026-27-regular-r11-ae-al-wasl-ae-sharjah", "claim": "1-1", "sources": ["https://www.emaratalyoum.com/sports/local/ELNNTQAMCZBNDLQ7ZFFSI24NIQ/"] }
+  ]
+}

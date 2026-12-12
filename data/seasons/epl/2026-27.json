@@ -6566,13 +6566,32 @@
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227"
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "Jaidon Anthony",
+     "type": "goal"
+    },
+    {
+     "minute": 12,
+     "side": "away",
+     "player": "Keane Lewis-Potter",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T18:43:20.599Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-ipswich-town-gb-eng-newcastle-united",
@@ -6610,13 +6629,19 @@
    "away": "gb-eng-leeds-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227"
+   ],
+   "goals": [],
+   "updatedAt": "2026-12-12T18:43:20.599Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-manchester-city-gb-eng-chelsea",

@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-12T17:42:18.076Z",
+ "generatedAt": "2026-12-12T18:43:20.747Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 723,
-  "pending": 2
+  "results": 725,
+  "pending": 4
  },
  "teams": [
   {
@@ -53747,8 +53747,11 @@
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Craven Cottage",
@@ -53761,8 +53764,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227"
    ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "Jaidon Anthony",
+     "type": "goal"
+    },
+    {
+     "minute": 12,
+     "side": "away",
+     "player": "Keane Lewis-Potter",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T18:43:20.599Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53815,8 +53834,11 @@
    "away": "gb-eng-leeds-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Anfield",
@@ -53829,8 +53851,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-12T18:43:20.599Z",
    "venueFrom": "home-ground"
   },
   {

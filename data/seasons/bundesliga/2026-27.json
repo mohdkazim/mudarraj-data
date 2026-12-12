@@ -5916,14 +5916,60 @@
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 2,
+    "ht": [
+     4,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Juma Bah",
+     "type": "own-goal"
+    },
+    {
+     "minute": 29,
+     "side": "home",
+     "player": "Fabio Silva",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Felix Nmecha",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Serhou Guirassy",
+     "type": "goal"
+    },
+    {
+     "minute": 46,
+     "side": "away",
+     "player": "Anton Kade",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "away",
+     "player": "Fabian Rieder",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T18:43:20.599Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-fc-koln-de-rb-leipzig",
@@ -5939,14 +5985,55 @@
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "ht": [
+     3,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/1-fc-koeln-vs-rb-leipzig/liveticker",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Mikey Moore",
+     "type": "goal"
+    },
+    {
+     "minute": 32,
+     "side": "home",
+     "player": "Mikey Moore",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Saïd El Mala",
+     "type": "penalty"
+    },
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "away",
+     "player": "Christoph Baumgartner",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Ragnar Ache",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T18:43:20.599Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-sc-paderborn-de-sv-elversberg",
@@ -6026,14 +6113,18 @@
    "away": "de-union-berlin",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker"
+   ],
+   "updatedAt": "2026-12-12T18:43:20.599Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt",
