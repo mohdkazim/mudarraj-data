@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-12T19:37:15.131Z",
+ "generatedAt": "2026-12-12T20:37:44.413Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 726,
-  "pending": 3
+  "results": 727,
+  "pending": 4
  },
  "teams": [
   {
@@ -53999,8 +53999,11 @@
    "away": "es-barcelona",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 6
+   },
    "venue": {
     "name": {
      "en": "La Rosaleda",
@@ -54013,8 +54016,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
    ],
+   "updatedAt": "2026-12-12T20:37:44.245Z",
    "venueFrom": "home-ground"
   },
   {

@@ -6704,13 +6704,30 @@
    "away": "it-sassuolo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/lecce-sassuolo-0-1-thorstvedt-decide-d-aversa-rompe-il-digiuno/",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Kristian Thorstvedt",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T20:37:44.245Z"
   },
   {
    "id": "serie-a-2026-27-regular-r15-it-como-it-bologna",

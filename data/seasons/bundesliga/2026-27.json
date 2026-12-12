@@ -6116,15 +6116,40 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 1
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker"
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker",
+    "https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-union-berlin-match-report-highlights-matchday-13-40389"
    ],
-   "updatedAt": "2026-12-12T18:43:20.599Z"
+   "updatedAt": "2026-12-12T18:43:20.599Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "Chris Führich",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Bilal El Khannouss",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "away",
+     "player": "Tom Rothe",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt",
@@ -6140,14 +6165,48 @@
    "away": "de-eintracht-frankfurt",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-eintracht-frankfurt-match-report-highlights-matchday-13-40398",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 6,
+     "side": "home",
+     "player": "Florian Neuhaus",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "away",
+     "player": "Younes Ebnoutalib",
+     "type": "goal"
+    },
+    {
+     "minute": 67,
+     "side": "home",
+     "player": "Wael Mohya",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "away",
+     "player": "Jeremiaha Maluze",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T20:37:44.245Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg",

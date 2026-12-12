@@ -1,0 +1,32 @@
+{
+  "run": "2026-12-12T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-malaga-es-barcelona", "status": "FT", "score": [0,6],
+      "sources": ["https://www.skysports.com/football-scores-fixtures",
+                  "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r15-it-lecce-it-sassuolo", "status": "FT", "score": [0,1], "ht": [0,1],
+      "goals": [ { "minute": 34, "side": "away", "player": "Kristian Thorstvedt", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/lecce-sassuolo-0-1-thorstvedt-decide-d-aversa-rompe-il-digiuno/",
+                  "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt", "status": "FT", "score": [2,2], "ht": [1,1],
+      "goals": [
+        { "minute": 6, "side": "home", "player": "Florian Neuhaus", "type": "goal" },
+        { "minute": 36, "side": "away", "player": "Younes Ebnoutalib", "type": "goal" },
+        { "minute": 67, "side": "home", "player": "Wael Mohya", "type": "goal" },
+        { "minute": 79, "side": "away", "player": "Jeremiaha Maluze", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/borussia-monchengladbach-eintracht-frankfurt-match-report-highlights-matchday-13-40398",
+                  "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-vfb-stuttgart-de-union-berlin", "status": "FT", "score": [2,1], "ht": [1,0],
+      "goals": [
+        { "minute": 37, "side": "home", "player": "Chris Führich", "type": "goal" },
+        { "minute": 65, "side": "home", "player": "Bilal El Khannouss", "type": "goal" },
+        { "minute": 75, "side": "away", "player": "Tom Rothe", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-union-berlin-match-report-highlights-matchday-13-40389"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r15-gb-eng-manchester-city-gb-eng-chelsea", "claim": "3-3",
+      "sources": ["https://www.skysports.com/football/news/13622319/man-city-3-3-chelsea-var-takes-centre-stage-in-chaotic-game-at-etihad-as-enzo-maresca-denied-victory-against-former-side"] }
+  ]
+}

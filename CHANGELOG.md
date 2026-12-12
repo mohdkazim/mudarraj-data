@@ -5648,3 +5648,10 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-12 (2026-12-12T19:35:00Z)
 - 1 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r11-ae-al-wasl-ae-sharjah 1-1 FT
+
+## 2026-12-13 (2026-12-12T20:35:00Z)
+- 4 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r16-es-malaga-es-barcelona 0-6 FT
+  - ✓ result serie-a-2026-27-regular-r15-it-lecce-it-sassuolo 0-1 FT
+  - ✓ result bundesliga-2026-27-regular-r13-de-borussia-monchengladbach-de-eintracht-frankfurt 2-2 FT
+  - ✓ result bundesliga-2026-27-regular-r13-de-vfb-stuttgart-de-union-berlin added half-time and scorers to the confirmed result
