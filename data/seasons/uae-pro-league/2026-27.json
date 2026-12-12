@@ -3458,14 +3458,48 @@
    "away": "ae-hatta",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f9e-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571352",
+    "https://www.emaratalyoum.com/sports/local/G3XRXHJHMNALFF6ROBS6EDB3AA/"
+   ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Baba Ilou",
+     "type": "goal"
+    },
+    {
+     "minute": 26,
+     "side": "home",
+     "player": "Baba Ilou",
+     "type": "goal"
+    },
+    {
+     "minute": 31,
+     "side": "home",
+     "player": "Alejandro Romero",
+     "type": "penalty"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Houssine Rahimi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T15:37:54.082Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r11-ae-bani-yas-ae-shabab-al-ahli",
@@ -3481,14 +3515,48 @@
    "away": "ae-shabab-al-ahli",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa1-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571353",
+    "https://www.emaratalyoum.com/sports/local/BN24ZZASDJC2TOXGKOPE26LNYE/"
+   ],
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Matheus Lima",
+     "type": "goal"
+    },
+    {
+     "minute": 36,
+     "side": "away",
+     "player": "Mohammad Juma",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "away",
+     "player": "Matheus Lima",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "home",
+     "player": "Suhail Al Noobi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T15:37:54.082Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r11-ae-al-wasl-ae-sharjah",

@@ -1,0 +1,24 @@
+{
+  "run": "2026-12-12T15:35:39Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-al-ain-ae-hatta", "status": "FT", "score": [4,0], "ht": [3,0],
+      "goals": [
+        { "minute": 11, "side": "home", "player": "Baba Ilou", "type": "goal" },
+        { "minute": 26, "side": "home", "player": "Baba Ilou", "type": "goal" },
+        { "minute": 31, "side": "home", "player": "Alejandro Romero", "type": "penalty" },
+        { "minute": 75, "side": "home", "player": "Houssine Rahimi", "type": "goal" }
+      ],
+      "sources": ["https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571352", "https://www.emaratalyoum.com/sports/local/G3XRXHJHMNALFF6ROBS6EDB3AA/"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-bani-yas-ae-shabab-al-ahli", "status": "FT", "score": [1,3], "ht": [0,2],
+      "goals": [
+        { "minute": 15, "side": "away", "player": "Matheus Lima", "type": "goal" },
+        { "minute": 36, "side": "away", "player": "Mohammad Juma", "type": "goal" },
+        { "minute": 55, "side": "away", "player": "Matheus Lima", "type": "goal" },
+        { "minute": 87, "side": "home", "player": "Suhail Al Noobi", "type": "goal" }
+      ],
+      "sources": ["https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571353", "https://www.emaratalyoum.com/sports/local/BN24ZZASDJC2TOXGKOPE26LNYE/"] }
+  ],
+  "unconfirmed": [
+    { "match": "saudi-pro-league-2026-27-regular-r15-sa-neom-sa-al-taawoun", "claim": "0-0", "sources": ["https://sabq.org/article/m0jhk0b"] }
+  ]
+}
