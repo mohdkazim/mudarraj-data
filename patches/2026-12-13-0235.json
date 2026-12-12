@@ -1,0 +1,13 @@
+{
+  "run": "2026-12-12T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r15-it-como-it-bologna", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 31, "side": "away", "player": "Lewis Ferguson", "type": "goal" },
+        { "minute": 70, "side": "home", "player": "Jacobo Ramón", "type": "goal" },
+        { "minute": 76, "side": "home", "player": "Álex Valle", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/como-bologna-2-1-ramon-e-valle-ribaltano-ferguson/"] }
+  ],
+  "unconfirmed": []
+}

@@ -5661,3 +5661,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r15-gb-eng-manchester-city-gb-eng-chelsea 3-3 FT
   - ✓ result laliga-2026-27-regular-r16-es-levante-es-alaves 3-3 FT
   - ✓ result laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano 2-0 FT
+
+## 2026-12-13 (2026-12-12T22:35:00Z)
+- 1 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r15-it-como-it-bologna 2-1 FT

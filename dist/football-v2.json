@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-12T21:38:33.272Z",
+ "generatedAt": "2026-12-12T22:42:07.466Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1221,
+  "results": 1222,
   "pending": 3
  },
  "teams": [
@@ -83991,8 +83991,11 @@
    "away": "it-bologna",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Stadio Giuseppe Sinigaglia",
@@ -84005,8 +84008,29 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=37"
+    "https://www.365scores.com/it/news/serie-a/como-bologna-2-1-ramon-e-valle-ribaltano-ferguson/"
    ],
+   "goals": [
+    {
+     "minute": 31,
+     "side": "away",
+     "player": "Lewis Ferguson",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Jacobo Ramón",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "home",
+     "player": "Álex Valle",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T22:42:07.241Z",
    "venueFrom": "home-ground"
   },
   {
