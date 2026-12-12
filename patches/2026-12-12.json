@@ -1,0 +1,14 @@
+{
+  "run": "2026-12-12T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej", "status": "FT", "score": [3,1], "ht": [2,0],
+      "goals": [
+        { "minute": 36, "side": "home", "player": "Alexandre Mendy", "type": "goal" },
+        { "minute": 45, "extra": 1, "side": "home", "player": "Alexandre Mendy", "type": "goal" },
+        { "minute": 69, "side": "away", "player": "Angelo Fulgini", "type": "goal" },
+        { "minute": 74, "side": "home", "player": "Andrei Girotto", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/football/match/saudi-league-649/al-faysaly-al-khaleej-club-8949-12138-649#id=4789406"] }
+  ],
+  "unconfirmed": []
+}

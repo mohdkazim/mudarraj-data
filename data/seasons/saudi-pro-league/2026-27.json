@@ -5633,9 +5633,37 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/team/al-faysaly-8949",
-    "https://sabq.org/article/5h7n9f9"
+    "https://sabq.org/article/5h7n9f9",
+    "https://www.365scores.com/football/match/saudi-league-649/al-faysaly-al-khaleej-club-8949-12138-649#id=4789406"
    ],
-   "updatedAt": "2026-12-10T17:36:49.272Z"
+   "updatedAt": "2026-12-10T17:36:49.272Z",
+   "goals": [
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Alexandre Mendy",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "home",
+     "player": "Alexandre Mendy",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "away",
+     "player": "Angelo Fulgini",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "home",
+     "player": "Andrei Girotto",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r15-sa-al-diriyah-sa-al-fayha",

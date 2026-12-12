@@ -5618,3 +5618,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r13-de-hamburger-sv-de-schalke-04 1-3 FT
   - ✓ result serie-a-2026-27-regular-r15-it-udinese-it-frosinone 2-3 FT
+
+## 2026-12-12 (2026-12-12T01:36:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-faisaly-sa-al-khaleej added scorers to the confirmed result
