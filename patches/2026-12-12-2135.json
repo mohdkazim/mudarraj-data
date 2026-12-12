@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-12T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-sc-paderborn-de-sv-elversberg", "status": "FT", "score": [1,4], "ht": [0,2],
+      "goals": [
+        { "minute": 43, "side": "away", "player": "Lukas Petkov", "type": "goal" },
+        { "minute": 45, "extra": 1, "side": "away", "player": "Francis Onyeka", "type": "goal" },
+        { "minute": 49, "side": "away", "player": "Noel Futkeu", "type": "goal" },
+        { "minute": 51, "side": "away", "player": "Francis Onyeka", "type": "goal" },
+        { "minute": 81, "side": "home", "player": "Deniz Zeitler", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/sc-paderborn-07-vs-sv-elversberg/liveticker",
+                  "https://www.bundesliga.com/en/bundesliga/news/paderborn-elversberg-match-report-highlights-matchday-13-40386"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r15-gb-eng-ipswich-town-gb-eng-newcastle-united", "claim": "0-3",
+      "sources": ["https://www.skysports.com/football/news/13622315/ipswich-0-3-newcastle-gary-oneils-side-concede-three-goals-inside-opening-10-minutes-as-they-fall-into-premier-league-relegation-zone"] }
+  ]
+}

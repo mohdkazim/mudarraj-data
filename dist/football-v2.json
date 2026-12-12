@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-12T16:37:12.110Z",
+ "generatedAt": "2026-12-12T17:42:18.076Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1207,
-  "pending": 1
+  "results": 1208,
+  "pending": 2
  },
  "teams": [
   {
@@ -83304,14 +83304,55 @@
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 4,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/sc-paderborn-07-vs-sv-elversberg/liveticker",
+    "https://www.bundesliga.com/en/bundesliga/news/paderborn-elversberg-match-report-highlights-matchday-13-40386"
+   ],
+   "goals": [
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Lukas Petkov",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "away",
+     "player": "Francis Onyeka",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Noel Futkeu",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Francis Onyeka",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Deniz Zeitler",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T17:42:17.739Z"
   },
   {
    "competition": "bundesliga",
