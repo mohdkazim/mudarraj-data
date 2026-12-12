@@ -3572,14 +3572,36 @@
    "away": "ae-sharjah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa5-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
-   ]
+    "https://www.emaratalyoum.com/sports/local/ELNNTQAMCZBNDLQ7ZFFSI24NIQ/",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571406"
+   ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Nicolas Gimenez",
+     "type": "goal"
+    },
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-12T19:37:14.995Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r11-ae-kalba-ae-al-wahda",

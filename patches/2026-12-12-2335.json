@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-12T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-al-wasl-ae-sharjah", "status": "FT", "score": [1,1], "ht": [1,1],
+      "goals": [
+        { "minute": 11, "side": "home", "player": "Nicolas Gimenez", "type": "goal" },
+        { "minute": 42, "side": "away", "player": "Kodjo Laba", "type": "goal" }
+      ],
+      "sources": ["https://www.emaratalyoum.com/sports/local/ELNNTQAMCZBNDLQ7ZFFSI24NIQ/", "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571406"] }
+  ],
+  "unconfirmed": []
+}

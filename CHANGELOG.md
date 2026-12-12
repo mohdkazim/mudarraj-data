@@ -5644,3 +5644,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r13-de-vfb-stuttgart-de-union-berlin 2-1 FT
   - ✓ result epl-2026-27-regular-r15-gb-eng-liverpool-gb-eng-leeds-united 0-0 FT
   - ✓ result epl-2026-27-regular-r15-gb-eng-fulham-gb-eng-brentford 0-2 FT
+
+## 2026-12-12 (2026-12-12T19:35:00Z)
+- 1 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-al-wasl-ae-sharjah 1-1 FT
