@@ -6657,13 +6657,18 @@
    "away": "gb-eng-chelsea",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.365scores.com/es/news/man-city-chelsea-distancia-con-arsenal-premier/",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-12T21:38:33.126Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-arsenal-gb-eng-bournemouth",

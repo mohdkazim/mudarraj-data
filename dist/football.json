@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-12T20:37:44.413Z",
+ "generatedAt": "2026-12-12T21:38:33.272Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 727,
-  "pending": 4
+  "results": 730,
+  "pending": 3
  },
  "teams": [
   {
@@ -53713,8 +53713,11 @@
    "away": "es-alaves",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Ciutat de València",
@@ -53727,8 +53730,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
    ],
+   "updatedAt": "2026-12-12T21:38:33.126Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53874,8 +53879,11 @@
    "away": "es-rayo-vallecano",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Estadio de la Cerámica",
@@ -53888,8 +53896,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
    ],
+   "updatedAt": "2026-12-12T21:38:33.126Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53965,8 +53975,11 @@
    "away": "gb-eng-chelsea",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Etihad Stadium",
@@ -53979,8 +53992,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.365scores.com/es/news/man-city-chelsea-distancia-con-arsenal-premier/",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "updatedAt": "2026-12-12T21:38:33.126Z",
    "venueFrom": "home-ground"
   },
   {

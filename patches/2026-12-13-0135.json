@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-12T21:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-manchester-city-gb-eng-chelsea", "status": "FT", "score": [3,3],
+      "sources": ["https://www.365scores.com/es/news/man-city-chelsea-distancia-con-arsenal-premier/",
+                  "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-levante-es-alaves", "status": "FT", "score": [3,3],
+      "sources": ["https://www.skysports.com/football-scores-fixtures",
+                  "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano", "status": "FT", "score": [2,0],
+      "sources": ["https://www.skysports.com/football-scores-fixtures",
+                  "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"] }
+  ],
+  "unconfirmed": [
+    { "match": "saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab", "claim": "2-1",
+      "sources": ["https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230"] },
+    { "match": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem", "claim": "2-1",
+      "sources": ["https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230"] }
+  ]
+}
