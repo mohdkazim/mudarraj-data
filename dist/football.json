@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T21:42:22.749Z",
+ "generatedAt": "2026-12-13T22:43:01.666Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 741,
+  "results": 742,
   "pending": 3
  },
  "teams": [
@@ -54714,8 +54714,11 @@
    "away": "es-osasuna",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Santiago Bernabéu",
@@ -54728,8 +54731,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/es/news/puntajes-del-real-madrid-ante-osasuna/"
    ],
+   "updatedAt": "2026-12-13T22:43:01.524Z",
    "venueFrom": "home-ground"
   },
   {

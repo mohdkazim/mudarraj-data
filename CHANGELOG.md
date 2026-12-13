@@ -5712,3 +5712,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-14 (2026-12-13T21:35:00Z)
 - 1 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen 0-3 FT
+
+## 2026-12-14 (2026-12-13T22:35:00Z)
+- 2 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r15-it-napoli-it-ac-milan 1-1 FT
+  - ✓ result laliga-2026-27-regular-r16-es-real-madrid-es-osasuna 5-0 FT
