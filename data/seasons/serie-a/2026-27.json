@@ -6789,13 +6789,41 @@
    "away": "it-roma",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/lazio-roma-2-1-zaccagni-rigore-decide-il-derby/"
+   ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Tijanni Noslin",
+     "type": "goal"
+    },
+    {
+     "minute": 31,
+     "side": "away",
+     "player": "Donyell Malen",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Mattia Zaccagni",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-13T14:36:21.731Z"
   },
   {
    "id": "serie-a-2026-27-regular-r15-it-inter-milan-it-torino",
