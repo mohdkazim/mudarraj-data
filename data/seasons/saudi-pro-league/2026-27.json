@@ -5906,17 +5906,18 @@
    "away": "sa-al-hazem",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
-   ]
+    "https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230",
+    "https://www.okaz.com.sa/sport/na/2280295"
+   ],
+   "updatedAt": "2026-12-13T01:46:37.569Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab",
@@ -5932,17 +5933,18 @@
    "away": "sa-al-shabab",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261126&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
-    "https://www.spl.com.sa/ar/news/rsl-schedule-2026-27",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
-   ]
+    "https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230",
+    "https://www.okaz.com.sa/sport/saudi/2280304"
+   ],
+   "updatedAt": "2026-12-13T01:46:37.569Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad",

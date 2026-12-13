@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-12T22:42:07.466Z",
+ "generatedAt": "2026-12-13T01:46:37.693Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 730,
-  "pending": 3
+  "results": 732,
+  "pending": 1
  },
  "teams": [
   {
@@ -53541,8 +53541,11 @@
    "away": "es-sevilla",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Martínez Valero",
@@ -53555,8 +53558,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-13T01:46:37.569Z",
    "venueFrom": "home-ground"
   },
   {
@@ -53805,8 +53811,11 @@
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Portman Road",
@@ -53819,8 +53828,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football/news/13622315/ipswich-0-3-newcastle-gary-oneils-side-concede-three-goals-inside-opening-10-minutes-as-they-fall-into-premier-league-relegation-zone",
+    "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227",
+    "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/live/559590"
    ],
+   "goals": [
+    {
+     "minute": 1,
+     "side": "away",
+     "player": "Matias Fernandez-Pardo",
+     "type": "goal"
+    },
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "Matias Fernandez-Pardo",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Dara O'Shea",
+     "type": "own-goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T01:46:37.569Z",
    "venueFrom": "home-ground"
   },
   {

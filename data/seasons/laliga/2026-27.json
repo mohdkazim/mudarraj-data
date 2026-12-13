@@ -7517,13 +7517,19 @@
    "away": "es-sevilla",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/la-liga-scores-fixtures"
+   ],
+   "goals": [],
+   "updatedAt": "2026-12-13T01:46:37.569Z"
   },
   {
    "id": "laliga-2026-27-regular-r16-es-levante-es-alaves",

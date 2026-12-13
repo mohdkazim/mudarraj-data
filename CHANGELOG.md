@@ -5665,3 +5665,10 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-13 (2026-12-12T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r15-it-como-it-bologna 2-1 FT
+
+## 2026-12-13 (2026-12-13T01:46:00Z)
+- 4 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r16-es-elche-es-sevilla 0-0 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-ipswich-town-gb-eng-newcastle-united 0-3 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab 2-1 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem 2-1 FT

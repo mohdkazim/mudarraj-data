@@ -6607,13 +6607,39 @@
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/football/news/13622315/ipswich-0-3-newcastle-gary-oneils-side-concede-three-goals-inside-opening-10-minutes-as-they-fall-into-premier-league-relegation-zone",
+    "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227",
+    "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/live/559590"
+   ],
+   "goals": [
+    {
+     "minute": 1,
+     "side": "away",
+     "player": "Matias Fernandez-Pardo",
+     "type": "goal"
+    },
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "Matias Fernandez-Pardo",
+     "type": "goal"
+    },
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Dara O'Shea",
+     "type": "own-goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T01:46:37.569Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-liverpool-gb-eng-leeds-united",

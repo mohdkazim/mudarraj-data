@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-13T01:46:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-elche-es-sevilla", "status": "FT", "score": [0,0], "goals": [],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results", "https://www.skysports.com/la-liga-scores-fixtures"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-ipswich-town-gb-eng-newcastle-united", "status": "FT", "score": [0,3],
+      "goals": [
+        { "minute": 1, "side": "away", "player": "Matias Fernandez-Pardo", "type": "goal" },
+        { "minute": 7, "side": "away", "player": "Matias Fernandez-Pardo", "type": "goal" },
+        { "minute": 9, "side": "away", "player": "Dara O'Shea", "type": "own-goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/news/13622315/ipswich-0-3-newcastle-gary-oneils-side-concede-three-goals-inside-opening-10-minutes-as-they-fall-into-premier-league-relegation-zone",
+                  "https://www.arabnews.com/football/liverpool-miss-chance-to-heap-pressure-on-arsenal-after-leeds-stalemate-3016227",
+                  "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/live/559590"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-nassr-sa-al-shabab", "status": "FT", "score": [2,1],
+      "sources": ["https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230", "https://www.okaz.com.sa/sport/saudi/2280304"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r15-sa-al-ettifaq-sa-al-hazem", "status": "FT", "score": [2,1],
+      "sources": ["https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230", "https://www.okaz.com.sa/sport/na/2280295"] }
+  ],
+  "unconfirmed": [
+    { "match": "laliga-2026-27-regular-r16-es-real-betis-es-racing-santander", "claim": "1-1", "sources": ["https://www.skysports.com/la-liga-scores-fixtures"] }
+  ]
+}
