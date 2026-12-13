@@ -7648,13 +7648,48 @@
    "away": "es-valencia",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     2,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/es/news/atletico-madrid-valencia-diferencia/",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+   ],
+   "goals": [
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "José Copete",
+     "type": "own-goal"
+    },
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Umar Sadiq",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "Alejandro Grimaldo",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Arnaut Danjuma",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T15:38:19.375Z"
   },
   {
    "id": "laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club",
