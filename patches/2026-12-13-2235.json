@@ -1,0 +1,13 @@
+{
+  "run": "2026-12-13T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich", "status": "FT", "score": [3,1], "ht": [1,1],
+      "sources": ["https://www.365scores.com/en-us/football/match/bundesliga-25/bayern-munich-hoffenheim-331-351-25", "https://www.skysports.com/football-scores-fixtures/2026-12-13"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club", "status": "FT", "score": [1,1], "ht": [1,0],
+      "sources": ["https://www.365scores.com/es/football/match/laliga-11/athletic-bilbao-deportivo-la-coruna-144-148-11", "https://www.skysports.com/football-scores-fixtures/2026-12-13"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r15-gb-eng-coventry-city-gb-eng-aston-villa", "claim": "0-6", "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-13"] },
+    { "match": "uae-pro-league-2026-27-regular-r11-ae-united-ae-al-jazira", "claim": "0-1", "sources": ["https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571582"] }
+  ]
+}

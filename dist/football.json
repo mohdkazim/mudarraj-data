@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T17:37:17.989Z",
+ "generatedAt": "2026-12-13T18:42:57.235Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 738,
-  "pending": 1
+  "results": 739,
+  "pending": 3
  },
  "teams": [
   {
@@ -54443,8 +54443,15 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Abanca-Riazor",
@@ -54457,8 +54464,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/es/football/match/laliga-11/athletic-bilbao-deportivo-la-coruna-144-148-11",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
    ],
+   "updatedAt": "2026-12-13T18:42:57.020Z",
    "venueFrom": "home-ground"
   },
   {

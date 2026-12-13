@@ -6280,14 +6280,22 @@
    "away": "de-bayern-munich",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.365scores.com/en-us/football/match/bundesliga-25/bayern-munich-hoffenheim-331-351-25",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+   ],
+   "updatedAt": "2026-12-13T18:42:57.020Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen",

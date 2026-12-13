@@ -5693,3 +5693,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-13 (2026-12-13T17:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg 1-4 FT
+
+## 2026-12-13 (2026-12-13T18:35:00Z)
+- 2 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich 3-1 FT
+  - ✓ result laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club 1-1 FT

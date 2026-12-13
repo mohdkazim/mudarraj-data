@@ -7705,13 +7705,22 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/es/football/match/laliga-11/athletic-bilbao-deportivo-la-coruna-144-148-11",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+   ],
+   "updatedAt": "2026-12-13T18:42:57.020Z"
   },
   {
    "id": "laliga-2026-27-regular-r16-es-real-sociedad-es-getafe",

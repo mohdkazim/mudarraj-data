@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T17:37:17.989Z",
+ "generatedAt": "2026-12-13T18:42:57.235Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1235,
-  "pending": 1
+  "results": 1237,
+  "pending": 3
  },
  "teams": [
   {
@@ -84654,8 +84654,15 @@
    "away": "es-athletic-club",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Abanca-Riazor",
@@ -84668,8 +84675,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/es/football/match/laliga-11/athletic-bilbao-deportivo-la-coruna-144-148-11",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
    ],
+   "updatedAt": "2026-12-13T18:42:57.020Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84758,8 +84767,15 @@
    "away": "de-bayern-munich",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "SNP Arena",
@@ -84772,9 +84788,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+    "https://www.365scores.com/en-us/football/match/bundesliga-25/bayern-munich-hoffenheim-331-351-25",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
    ],
+   "updatedAt": "2026-12-13T18:42:57.020Z",
    "venueFrom": "home-ground"
   },
   {
