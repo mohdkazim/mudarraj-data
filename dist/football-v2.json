@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T20:37:46.057Z",
+ "generatedAt": "2026-12-13T21:42:22.749Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1240,
-  "pending": 2
+  "results": 1241,
+  "pending": 3
  },
  "teams": [
   {
@@ -85012,8 +85012,11 @@
    "away": "de-bayer-leverkusen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Weserstadion",
@@ -85026,9 +85029,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+    "https://www.bundesliga.com/en/bundesliga/news/werder-bremen-bayer-leverkusen-match-report-highlights-matchday-13-40415",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 26,
+     "side": "away",
+     "player": "Christian Kofane",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Afonso Moreira",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "away",
+     "player": "Malik Tillman",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T21:42:22.584Z",
    "venueFrom": "home-ground"
   },
   {

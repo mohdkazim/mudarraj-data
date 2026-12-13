@@ -5708,3 +5708,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-14 (2026-12-13T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result epl-2026-27-regular-r15-gb-eng-coventry-city-gb-eng-aston-villa 0-6 FT
+
+## 2026-12-14 (2026-12-13T21:35:00Z)
+- 1 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen 0-3 FT

@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-13T21:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen", "status": "FT", "score": [0,3],
+      "goals": [
+        { "minute": 26, "side": "away", "player": "Christian Kofane", "type": "goal" },
+        { "minute": 51, "side": "away", "player": "Afonso Moreira", "type": "goal" },
+        { "minute": 88, "side": "away", "player": "Malik Tillman", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/werder-bremen-bayer-leverkusen-match-report-highlights-matchday-13-40415", "https://www.skysports.com/football-scores-fixtures"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r15-gb-eng-crystal-palace-gb-eng-manchester-united", "claim": "2-1",
+      "sources": ["https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win"] }
+  ]
+}
