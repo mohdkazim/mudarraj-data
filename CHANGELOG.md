@@ -5689,3 +5689,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result serie-a-2026-27-regular-r15-it-inter-milan-it-torino 3-3 FT
   - ✓ result uae-pro-league-2026-27-regular-r11-ae-kalba-ae-al-wahda 2-0 FT
   - ✓ result uae-pro-league-2026-27-regular-r11-ae-khorfakkan-ae-ajman 4-5 FT
+
+## 2026-12-13 (2026-12-13T17:35:00Z)
+- 1 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg 1-4 FT

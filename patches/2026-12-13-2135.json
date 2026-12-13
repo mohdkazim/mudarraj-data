@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-13T17:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "bundesliga-2026-27-regular-r13-de-mainz-05-de-sc-freiburg",
+      "status": "FT",
+      "score": [1, 4],
+      "goals": [
+        { "minute": 1, "side": "home", "player": "Königsdörffer", "type": "goal" },
+        { "minute": 8, "side": "away", "player": "Matanović", "type": "goal" },
+        { "minute": 35, "side": "away", "player": "Matanović", "type": "goal" },
+        { "minute": 79, "side": "away", "player": "Beste", "type": "goal" },
+        { "minute": 86, "side": "away", "player": "Suzuki", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/mainz-sport-club-freiburg-match-report-highlights-matchday-13-40407"]
+    }
+  ],
+  "unconfirmed": []
+}

@@ -6222,14 +6222,49 @@
    "away": "de-sc-freiburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 4
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/mainz-sport-club-freiburg-match-report-highlights-matchday-13-40407"
+   ],
+   "goals": [
+    {
+     "minute": 1,
+     "side": "home",
+     "player": "Königsdörffer",
+     "type": "goal"
+    },
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Matanović",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "Matanović",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "away",
+     "player": "Beste",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "away",
+     "player": "Suzuki",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T17:37:17.803Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich",

@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T16:39:14.408Z",
+ "generatedAt": "2026-12-13T17:37:17.989Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1234,
+  "results": 1235,
   "pending": 1
  },
  "teams": [
@@ -84584,8 +84584,11 @@
    "away": "de-sc-freiburg",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "MEWA Arena",
@@ -84598,9 +84601,41 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13"
+    "https://www.bundesliga.com/en/bundesliga/news/mainz-sport-club-freiburg-match-report-highlights-matchday-13-40407"
    ],
+   "goals": [
+    {
+     "minute": 1,
+     "side": "home",
+     "player": "Königsdörffer",
+     "type": "goal"
+    },
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Matanović",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "Matanović",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "away",
+     "player": "Beste",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "away",
+     "player": "Suzuki",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T17:37:17.803Z",
    "venueFrom": "home-ground"
   },
   {
