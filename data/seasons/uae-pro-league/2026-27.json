@@ -3698,14 +3698,22 @@
    "away": "ae-al-jazira",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa3-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571582",
+    "https://www.emaratalyoum.com/sports/local/2DYWHHUQ7ZEETONNBHTTCODAKA/"
+   ],
+   "updatedAt": "2026-12-13T19:39:38.522Z"
   }
  ]
 }

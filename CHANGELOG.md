@@ -5698,3 +5698,9 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich 3-1 FT
   - ✓ result laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club 1-1 FT
+
+## 2026-12-13 (2026-12-13T19:35:00Z)
+- 3 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r15-it-parma-it-fiorentina 1-0 FT
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-united-ae-al-jazira 0-1 FT
+  - ✓ result bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich added scorers to the confirmed result

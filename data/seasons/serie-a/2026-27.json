@@ -6908,13 +6908,30 @@
    "away": "it-fiorentina",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=37"
-   ]
+    "https://365scores.com/it/news/serie-a/parma-fiorentina-1-0-elphege-decide-mastantuono-sbaglia-il-rigore",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+   ],
+   "goals": [
+    {
+     "minute": 38,
+     "side": "home",
+     "player": "Nesta Elphege",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T19:39:38.522Z"
   },
   {
    "id": "serie-a-2026-27-regular-r15-it-napoli-it-ac-milan",

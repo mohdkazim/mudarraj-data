@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-13T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r15-it-parma-it-fiorentina", "status": "FT", "score": [1,0], "ht": [1,0],
+      "goals": [ { "minute": 38, "side": "home", "player": "Nesta Elphege", "type": "goal" } ],
+      "sources": ["https://365scores.com/it/news/serie-a/parma-fiorentina-1-0-elphege-decide-mastantuono-sbaglia-il-rigore", "https://www.skysports.com/football-scores-fixtures/2026-12-13"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-united-ae-al-jazira", "status": "FT", "score": [0,1], "ht": [0,0],
+      "sources": ["https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571582", "https://www.emaratalyoum.com/sports/local/2DYWHHUQ7ZEETONNBHTTCODAKA/"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich", "status": "FT", "score": [3,1], "ht": [1,1],
+      "goals": [
+        { "minute": 19, "side": "home", "player": "Adam Hložek", "type": "penalty" },
+        { "minute": 29, "side": "away", "player": "Nathaniel Brown", "type": "goal" },
+        { "minute": 65, "side": "home", "player": "Adam Hložek", "type": "goal" },
+        { "minute": 85, "side": "home", "player": "Fisnik Asllani", "type": "goal" } ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410"] }
+  ],
+  "unconfirmed": [
+    { "match": "laliga-2026-27-regular-r16-es-real-sociedad-es-getafe", "claim": "2-0", "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-13"] }
+  ]
+}

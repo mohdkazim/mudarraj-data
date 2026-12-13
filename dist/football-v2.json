@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T18:42:57.235Z",
+ "generatedAt": "2026-12-13T19:39:38.704Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1237,
+  "results": 1239,
   "pending": 3
  },
  "teams": [
@@ -84732,8 +84732,15 @@
    "away": "ae-al-jazira",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Maktoum Stadium",
@@ -84746,9 +84753,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa3-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571582",
+    "https://www.emaratalyoum.com/sports/local/2DYWHHUQ7ZEETONNBHTTCODAKA/"
    ],
+   "updatedAt": "2026-12-13T19:39:38.522Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84789,9 +84797,36 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/bundesliga-25/bayern-munich-hoffenheim-331-351-25",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13",
+    "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410"
    ],
    "updatedAt": "2026-12-13T18:42:57.020Z",
+   "goals": [
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Adam Hložek",
+     "type": "penalty"
+    },
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Nathaniel Brown",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Adam Hložek",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Fisnik Asllani",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -84844,8 +84879,15 @@
    "away": "it-fiorentina",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Ennio Tardini",
@@ -84858,8 +84900,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=37"
+    "https://365scores.com/it/news/serie-a/parma-fiorentina-1-0-elphege-decide-mastantuono-sbaglia-il-rigore",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
    ],
+   "goals": [
+    {
+     "minute": 38,
+     "side": "home",
+     "player": "Nesta Elphege",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T19:39:38.522Z",
    "venueFrom": "home-ground"
   },
   {

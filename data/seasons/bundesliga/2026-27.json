@@ -6293,9 +6293,36 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/bundesliga-25/bayern-munich-hoffenheim-331-351-25",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13",
+    "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410"
    ],
-   "updatedAt": "2026-12-13T18:42:57.020Z"
+   "updatedAt": "2026-12-13T18:42:57.020Z",
+   "goals": [
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Adam Hložek",
+     "type": "penalty"
+    },
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Nathaniel Brown",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Adam Hložek",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "home",
+     "player": "Fisnik Asllani",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r13-de-werder-bremen-de-bayer-leverkusen",
