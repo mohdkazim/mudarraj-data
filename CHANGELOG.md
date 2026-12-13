@@ -5680,3 +5680,12 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-13 (2026-12-13T15:35:00Z)
 - 1 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result laliga-2026-27-regular-r16-es-atletico-madrid-es-valencia 2-2 FT
+
+## 2026-12-13 (2026-12-13T16:35:00Z)
+- 6 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result epl-2026-27-regular-r15-gb-eng-arsenal-gb-eng-bournemouth 4-1 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-brighton-gb-eng-everton 2-1 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-sunderland-gb-eng-nottingham-forest 2-2 FT
+  - ✓ result serie-a-2026-27-regular-r15-it-inter-milan-it-torino 3-3 FT
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-kalba-ae-al-wahda 2-0 FT
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-khorfakkan-ae-ajman 4-5 FT

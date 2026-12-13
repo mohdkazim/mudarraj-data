@@ -1,0 +1,37 @@
+{
+  "run": "2026-12-13T16:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-arsenal-gb-eng-bournemouth", "status": "FT", "score": [4,1],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.365scores.com/pt-br/news/magazine/arsenal-goleia-bournemouth-premier-league/"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-brighton-gb-eng-everton", "status": "FT", "score": [2,1], "ht": [1,0],
+      "goals": [
+        { "minute": 21, "side": "home", "player": "Pascal Gross", "type": "goal" },
+        { "minute": 61, "side": "home", "player": "Charalampos Kostoulas", "type": "goal" },
+        { "minute": 72, "side": "away", "player": "Tyler Dibling", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.365scores.com/football/match/premier-league-7/brighton-everton-38-107-7"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-sunderland-gb-eng-nottingham-forest", "status": "FT", "score": [2,2], "ht": [1,1],
+      "goals": [
+        { "minute": 4, "side": "home", "player": "Wilson Isidor", "type": "goal" },
+        { "minute": 45, "extra": 2, "side": "away", "player": "Dan Ndoye", "type": "goal" },
+        { "minute": 52, "side": "away", "player": "Liam Delap", "type": "goal" },
+        { "minute": 61, "side": "home", "player": "Luke O'Nien", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.365scores.com/en-us/football/match/premier-league-7/nottingham-forest-sunderland-29-117-7", "https://www.skysports.com/football/sunderland-vs-nottingham-forest/live/559593"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r15-it-inter-milan-it-torino", "status": "FT", "score": [3,3], "ht": [1,2],
+      "goals": [
+        { "minute": 8, "side": "away", "player": "Che Adams", "type": "goal" },
+        { "minute": 14, "side": "home", "player": "Nicolo Barella", "type": "goal" },
+        { "minute": 29, "side": "away", "player": "Rolando Mandragora", "type": "goal" },
+        { "minute": 50, "side": "home", "player": "Lautaro Martinez", "type": "goal" },
+        { "minute": 60, "side": "away", "player": "Giovanni Simeone", "type": "goal" },
+        { "minute": 89, "side": "home", "player": "Lautaro Martinez", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/inter-torino-3-3-lautaro-firma-il-pari-all-89-lazio-a-5/", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-kalba-ae-al-wahda", "status": "FT", "score": [2,0],
+      "sources": ["https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571550", "https://www.emaratalyoum.com/sports/local/2MDWNDOGT5AU7AJVGGG5KUXZKY/"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-khorfakkan-ae-ajman", "status": "FT", "score": [4,5], "ht": [1,1],
+      "sources": ["https://www.emaratalyoum.com/sports/local/OFYDRTGMXJHDZKBLMKS3XGT5XM/", "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571556"] }
+  ],
+  "unconfirmed": []
+}

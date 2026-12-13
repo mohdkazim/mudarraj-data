@@ -6839,13 +6839,60 @@
    "away": "it-torino",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/inter-torino-3-3-lautaro-firma-il-pari-all-89-lazio-a-5/",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Che Adams",
+     "type": "goal"
+    },
+    {
+     "minute": 14,
+     "side": "home",
+     "player": "Nicolo Barella",
+     "type": "goal"
+    },
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Rolando Mandragora",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "home",
+     "player": "Lautaro Martinez",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "away",
+     "player": "Giovanni Simeone",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "home",
+     "player": "Lautaro Martinez",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z"
   },
   {
    "id": "serie-a-2026-27-regular-r15-it-parma-it-fiorentina",

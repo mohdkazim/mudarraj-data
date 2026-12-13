@@ -6710,13 +6710,18 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/arsenal-goleia-bournemouth-premier-league/"
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-brighton-gb-eng-everton",
@@ -6732,13 +6737,42 @@
    "away": "gb-eng-everton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/football/match/premier-league-7/brighton-everton-38-107-7"
+   ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Pascal Gross",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Charalampos Kostoulas",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Tyler Dibling",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-sunderland-gb-eng-nottingham-forest",
@@ -6754,13 +6788,50 @@
    "away": "gb-eng-nottingham-forest",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/en-us/football/match/premier-league-7/nottingham-forest-sunderland-29-117-7",
+    "https://www.skysports.com/football/sunderland-vs-nottingham-forest/live/559593"
+   ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Wilson Isidor",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "away",
+     "player": "Dan Ndoye",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "away",
+     "player": "Liam Delap",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Luke O'Nien",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-coventry-city-gb-eng-aston-villa",

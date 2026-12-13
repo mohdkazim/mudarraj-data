@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T15:38:19.531Z",
+ "generatedAt": "2026-12-13T16:39:14.408Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1228,
-  "pending": 3
+  "results": 1234,
+  "pending": 1
  },
  "teams": [
   {
@@ -84179,8 +84179,11 @@
    "away": "ae-al-wahda",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Kalba Stadium",
@@ -84193,9 +84196,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa9-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571550",
+    "https://www.emaratalyoum.com/sports/local/2MDWNDOGT5AU7AJVGGG5KUXZKY/"
    ],
+   "updatedAt": "2026-12-13T16:39:14.275Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84214,8 +84218,15 @@
    "away": "ae-ajman",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 5,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Saqr bin Mohammed Al Qassimi Stadium",
@@ -84228,9 +84239,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa7-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
+    "https://www.emaratalyoum.com/sports/local/OFYDRTGMXJHDZKBLMKS3XGT5XM/",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571556"
    ],
+   "updatedAt": "2026-12-13T16:39:14.275Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84318,8 +84330,11 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Emirates Stadium",
@@ -84332,8 +84347,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/pt-br/news/magazine/arsenal-goleia-bournemouth-premier-league/"
    ],
+   "updatedAt": "2026-12-13T16:39:14.275Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84352,8 +84369,15 @@
    "away": "gb-eng-everton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "American Express Stadium",
@@ -84366,8 +84390,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/football/match/premier-league-7/brighton-everton-38-107-7"
    ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Pascal Gross",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Charalampos Kostoulas",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Tyler Dibling",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84386,8 +84432,15 @@
    "away": "gb-eng-nottingham-forest",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadium of Light",
@@ -84400,8 +84453,38 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.365scores.com/en-us/football/match/premier-league-7/nottingham-forest-sunderland-29-117-7",
+    "https://www.skysports.com/football/sunderland-vs-nottingham-forest/live/559593"
    ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Wilson Isidor",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "away",
+     "player": "Dan Ndoye",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "away",
+     "player": "Liam Delap",
+     "type": "goal"
+    },
+    {
+     "minute": 61,
+     "side": "home",
+     "player": "Luke O'Nien",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z",
    "venueFrom": "home-ground"
   },
   {
@@ -84420,8 +84503,15 @@
    "away": "it-torino",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 3,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "San Siro",
@@ -84434,8 +84524,48 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261213&limit=37"
+    "https://www.365scores.com/it/news/serie-a/inter-torino-3-3-lautaro-firma-il-pari-all-89-lazio-a-5/",
+    "https://www.skysports.com/football-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Che Adams",
+     "type": "goal"
+    },
+    {
+     "minute": 14,
+     "side": "home",
+     "player": "Nicolo Barella",
+     "type": "goal"
+    },
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Rolando Mandragora",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "home",
+     "player": "Lautaro Martinez",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "away",
+     "player": "Giovanni Simeone",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "home",
+     "player": "Lautaro Martinez",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z",
    "venueFrom": "home-ground"
   },
   {

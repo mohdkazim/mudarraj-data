@@ -3617,14 +3617,18 @@
    "away": "ae-al-wahda",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa9-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571550",
+    "https://www.emaratalyoum.com/sports/local/2MDWNDOGT5AU7AJVGGG5KUXZKY/"
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r11-ae-khorfakkan-ae-ajman",
@@ -3640,14 +3644,22 @@
    "away": "ae-ajman",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 5,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17fa7-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
-   ]
+    "https://www.emaratalyoum.com/sports/local/OFYDRTGMXJHDZKBLMKS3XGT5XM/",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571556"
+   ],
+   "updatedAt": "2026-12-13T16:39:14.275Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r11-ae-al-dhafra-ae-al-nasr",
