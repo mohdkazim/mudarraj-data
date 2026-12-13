@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T19:39:38.704Z",
+ "generatedAt": "2026-12-13T20:37:46.057Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 740,
-  "pending": 3
+  "results": 741,
+  "pending": 2
  },
  "teams": [
   {
@@ -54564,8 +54564,15 @@
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 6,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Coventry Building Society Arena",
@@ -54578,8 +54585,49 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.365scores.com/en-us/football/match/premier-league-7/aston-villa-coventry-24-109-7",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13",
+    "https://www.skysports.com/football/news/13622334/coventry-0-6-aston-villa-nicolas-jackson-scores-hat-trick-as-unai-emerys-side-cruise-to-premier-league-win"
    ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "away",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    },
+    {
+     "minute": 18,
+     "side": "away",
+     "player": "Johan Manzambi",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T20:37:45.864Z",
    "venueFrom": "home-ground"
   },
   {

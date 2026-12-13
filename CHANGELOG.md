@@ -5704,3 +5704,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result serie-a-2026-27-regular-r15-it-parma-it-fiorentina 1-0 FT
   - ✓ result uae-pro-league-2026-27-regular-r11-ae-united-ae-al-jazira 0-1 FT
   - ✓ result bundesliga-2026-27-regular-r13-de-tsg-hoffenheim-de-bayern-munich added scorers to the confirmed result
+
+## 2026-12-14 (2026-12-13T20:35:00Z)
+- 1 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result epl-2026-27-regular-r15-gb-eng-coventry-city-gb-eng-aston-villa 0-6 FT

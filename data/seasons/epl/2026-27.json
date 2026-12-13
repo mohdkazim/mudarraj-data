@@ -6847,13 +6847,61 @@
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 6,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.365scores.com/en-us/football/match/premier-league-7/aston-villa-coventry-24-109-7",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13",
+    "https://www.skysports.com/football/news/13622334/coventry-0-6-aston-villa-nicolas-jackson-scores-hat-trick-as-unai-emerys-side-cruise-to-premier-league-win"
+   ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "away",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    },
+    {
+     "minute": 18,
+     "side": "away",
+     "player": "Johan Manzambi",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-13T20:37:45.864Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-crystal-palace-gb-eng-manchester-united",
