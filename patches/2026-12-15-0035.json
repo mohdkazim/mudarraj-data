@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-14T20:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "serie-a-2026-27-regular-r15-it-atalanta-it-genoa",
+      "status": "FT",
+      "score": [3, 0],
+      "ht": [1, 0],
+      "goals": [
+        { "minute": 28, "side": "home", "player": "Eljif Elmas", "type": "goal" },
+        { "minute": 56, "side": "home", "player": "Nikola Krstovic", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "Gianluca Scamacca", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/atalanta-genoa-3-0-elmas-krstovic-e-scamacca-firmano-il-successo/"]
+    }
+  ],
+  "unconfirmed": []
+}

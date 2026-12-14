@@ -5729,3 +5729,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result laliga-2026-27-regular-r16-es-malaga-es-barcelona added half-time and scorers to the confirmed result
   - ✓ table-check epl overall reference table epl overall (20 rows)
   - ✓ table-check laliga overall reference table laliga overall (20 rows)
+
+## 2026-12-15 (2026-12-14T20:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r15-it-atalanta-it-genoa 3-0 FT
