@@ -6917,13 +6917,39 @@
    "away": "gb-eng-manchester-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
-   ]
+    "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+    "https://gulfnews.com/sport/football/crystal-palace-beat-manchester-united-2-1-as-mateta-scores-twice-1.500782550",
+    "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369"
+   ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Jean-Philippe Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Jean-Philippe Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Bryan Mbeumo",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z"
   },
   {
    "id": "epl-2026-27-regular-r15-gb-eng-hull-city-gb-eng-tottenham-hotspur",

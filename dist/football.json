@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-13T22:43:01.666Z",
+ "generatedAt": "2026-12-14T01:54:33.565Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 742,
-  "pending": 3
+  "results": 746,
+  "pending": 0
  },
  "teams": [
   {
@@ -53722,7 +53722,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 3
+    "away": 3,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -53737,9 +53741,49 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-deportivo-alaves-16"
    ],
    "updatedAt": "2026-12-12T21:38:33.126Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Petar Ratkov",
+     "type": "goal"
+    },
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Petar Ratkov",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Petar Ratkov",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 12,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "penalty"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -53914,7 +53958,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 0
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -53929,9 +53977,25 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16"
    ],
    "updatedAt": "2026-12-12T21:38:33.126Z",
+   "goals": [
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Nicolas Pepe",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Pape Gueye",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -54049,7 +54113,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 6
+    "away": 6,
+    "ht": [
+     0,
+     3
+    ]
    },
    "venue": {
     "name": {
@@ -54064,9 +54132,49 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16"
    ],
    "updatedAt": "2026-12-12T20:37:44.245Z",
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Fermín López",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Fermín López",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "side": "away",
+     "player": "Raphinha",
+     "type": "penalty"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Gabriel Jesus",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Gabriel Jesus",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "away",
+     "player": "Karim Adeyemi",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -54085,8 +54193,15 @@
    "away": "es-racing-santander",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Estadio La Cartuja",
@@ -54099,8 +54214,25 @@
    },
    "neutral": false,
    "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-betis-r-racing-club-16",
+    "https://www.laliga.com/en-GB/laliga-easports/results",
     "https://www.skysports.com/la-liga-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "away",
+     "player": "Yassir Zabiri",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Isco",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z",
    "venueFrom": "home-ground"
   },
   {
@@ -54486,8 +54618,11 @@
    "away": "ae-al-nasr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Hamdan bin Zayed Stadium",
@@ -54500,9 +54635,19 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f9f-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=11&s=2026-2027"
+    "https://www.uaeproleague.ae/en/fixtures/22e17f9f-7604-11f1-b32b-0289588efdb9",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4712113/%D8%A7%D9%84%D8%B8%D9%81%D8%B1%D8%A9-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A8%D9%80--%D8%A7%D9%84%D9%86%D8%B5%D8%B1",
+    "https://www.emaratalyoum.com/sports/local/IPCRNIGL7VBZBHEL37P52XCGMY/"
    ],
+   "goals": [
+    {
+     "minute": 27,
+     "side": "home",
+     "player": "Karim El Berkaoui",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z",
    "venueFrom": "home-ground"
   },
   {
@@ -54646,8 +54791,15 @@
    "away": "es-getafe",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Reale Arena",
@@ -54660,8 +54812,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
    ],
+   "goals": [
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Carlos Soler",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Mikel Oyarzabal",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z",
    "venueFrom": "home-ground"
   },
   {
@@ -54680,8 +54848,11 @@
    "away": "gb-eng-manchester-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Selhurst Park",
@@ -54694,8 +54865,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+    "https://gulfnews.com/sport/football/crystal-palace-beat-manchester-united-2-1-as-mateta-scores-twice-1.500782550",
+    "https://www.arabnews.com/football/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run-3016369"
    ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Jean-Philippe Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Jean-Philippe Mateta",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Bryan Mbeumo",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z",
    "venueFrom": "home-ground"
   },
   {

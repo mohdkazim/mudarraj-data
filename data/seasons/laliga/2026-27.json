@@ -7548,15 +7548,59 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 3
+    "away": 3,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-levante-ud-deportivo-alaves-16"
    ],
-   "updatedAt": "2026-12-12T21:38:33.126Z"
+   "updatedAt": "2026-12-12T21:38:33.126Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Petar Ratkov",
+     "type": "goal"
+    },
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Petar Ratkov",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Petar Ratkov",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "penalty"
+    },
+    {
+     "minute": 90,
+     "extra": 12,
+     "side": "away",
+     "player": "Toni Martínez",
+     "type": "penalty"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano",
@@ -7575,15 +7619,35 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 0
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16"
    ],
-   "updatedAt": "2026-12-12T21:38:33.126Z"
+   "updatedAt": "2026-12-12T21:38:33.126Z",
+   "goals": [
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Nicolas Pepe",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Pape Gueye",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r16-es-malaga-es-barcelona",
@@ -7602,15 +7666,59 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 6
+    "away": 6,
+    "ht": [
+     0,
+     3
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238"
+    "https://www.arabnews.com/football/barca-put-six-goals-past-winless-malaga-to-extend-lead-atop-laliga-3016238",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16"
    ],
-   "updatedAt": "2026-12-12T20:37:44.245Z"
+   "updatedAt": "2026-12-12T20:37:44.245Z",
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Fermín López",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Fermín López",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "side": "away",
+     "player": "Raphinha",
+     "type": "penalty"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Gabriel Jesus",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "Gabriel Jesus",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "away",
+     "player": "Karim Adeyemi",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "laliga-2026-27-regular-r16-es-real-betis-es-racing-santander",
@@ -7626,13 +7734,37 @@
    "away": "es-racing-santander",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-betis-r-racing-club-16",
+    "https://www.laliga.com/en-GB/laliga-easports/results",
     "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+   ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "away",
+     "player": "Yassir Zabiri",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Isco",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z"
   },
   {
    "id": "laliga-2026-27-regular-r16-es-atletico-madrid-es-valencia",
@@ -7736,13 +7868,36 @@
    "away": "es-getafe",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+   ],
+   "goals": [
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "Carlos Soler",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "home",
+     "player": "Mikel Oyarzabal",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-14T01:54:30.961Z"
   },
   {
    "id": "laliga-2026-27-regular-r16-es-real-madrid-es-osasuna",

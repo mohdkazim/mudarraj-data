@@ -5717,3 +5717,15 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 3 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r15-it-napoli-it-ac-milan 1-1 FT
   - ✓ result laliga-2026-27-regular-r16-es-real-madrid-es-osasuna 5-0 FT
+
+## 2026-12-14 (2026-12-14T01:36:00Z)
+- 9 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r16-es-real-betis-es-racing-santander 1-1 FT
+  - ✓ result laliga-2026-27-regular-r16-es-real-sociedad-es-getafe 2-0 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-crystal-palace-gb-eng-manchester-united 2-1 FT
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-al-dhafra-ae-al-nasr 1-0 FT
+  - ✓ result laliga-2026-27-regular-r16-es-levante-es-alaves added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r16-es-villarreal-es-rayo-vallecano added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r16-es-malaga-es-barcelona added half-time and scorers to the confirmed result
+  - ✓ table-check epl overall reference table epl overall (20 rows)
+  - ✓ table-check laliga overall reference table laliga overall (20 rows)
