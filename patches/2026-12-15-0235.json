@@ -1,0 +1,28 @@
+{
+  "run": "2026-12-14T22:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "serie-a-2026-27-regular-r15-it-juventus-it-monza",
+      "status": "FT",
+      "score": [1, 2],
+      "ht": [1, 0],
+      "goals": [
+        { "minute": 35, "side": "home", "player": "Nick Woltemade", "type": "goal" },
+        { "minute": 77, "side": "away", "player": "Idrissa Touré", "type": "goal" },
+        { "minute": 87, "side": "away", "player": "Federico Gatti", "type": "own-goal" }
+      ],
+      "sources": [
+        "https://www.365scores.com/football/match/serie-a-17/juventus-monza-226-293-17",
+        "https://www.365scores.com/it/news/serie-a/juventus-monza-1-2-toure-e-l-autogol-di-gatti-ribaltano-spalletti/"
+      ]
+    }
+  ],
+  "unconfirmed": [
+    {
+      "match": "epl-2026-27-regular-r15-gb-eng-hull-city-gb-eng-tottenham-hotspur",
+      "claim": "2-0",
+      "sources": ["https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"]
+    }
+  ]
+}
