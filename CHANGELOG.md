@@ -5751,3 +5751,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-15 (2026-12-15T19:35:00Z)
 - 0 change(s) applied, 0 rejected, 1 waiting for a second source
+
+## 2026-12-16 (2026-12-15T20:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq 3-1 FT

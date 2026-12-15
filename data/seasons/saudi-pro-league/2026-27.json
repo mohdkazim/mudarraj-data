@@ -6031,15 +6031,18 @@
    "away": "sa-al-ettifaq",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8943-8946-649",
-    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
-   ]
+    "https://sabq.org/article/jkk6vqk",
+    "https://www.okaz.com.sa/sport/na/2280870"
+   ],
+   "updatedAt": "2026-12-15T20:36:36.604Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood",
