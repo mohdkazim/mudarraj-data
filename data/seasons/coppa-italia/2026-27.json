@@ -1538,13 +1538,39 @@
    "away": "it-palermo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "PEN",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "regular": [
+     1,
+     1
+    ],
+    "pens": [
+     3,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-   ]
+    "https://www.365scores.com/it/news/serie-a/bologna-palermo-1-1-palladino-passa-ai-rigori-3-2/"
+   ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Samuel Mbangula",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "Alessandro Gabrielloni",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-15T22:36:29.539Z"
   },
   {
    "id": "coppa-italia-2026-27-r16-it-napoli-it-fiorentina",
