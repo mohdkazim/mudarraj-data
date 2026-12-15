@@ -5960,16 +5960,62 @@
    "away": "sa-al-qadsiah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 6
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches",
-    "https://www.365scores.com/es/football/match/saudi-league-649/al-hazm-qadisiya-8947-14895-649",
-    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
-   ]
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%BA%D9%85-%D9%87%D8%A7%D8%AA%D8%B1%D9%8A%D9%83-%D9%83%D9%8A%D9%86%D9%88%D9%86%D9%8A%D8%B3-%D9%88%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D9%85--%D9%87%D8%AF%D9%81-%D9%88%D8%AD%D9%8A%D8%AF-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/bltd3958e5127c0a7cb",
+    "https://sabq.org/article/3v5ra2t"
+   ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "away",
+     "player": "Julián Quiñones",
+     "type": "goal"
+    },
+    {
+     "minute": 6,
+     "side": "away",
+     "player": "Mateo Retegui",
+     "type": "goal"
+    },
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Aboubacar Diakité",
+     "type": "goal"
+    },
+    {
+     "minute": 38,
+     "side": "away",
+     "player": "Julián Quiñones",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Julián Quiñones",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "Nacho",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "away",
+     "player": "Abdullah Al Salem",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-15T17:37:55.082Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-ahli-saudi-sa-al-ettifaq",
