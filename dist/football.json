@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-14T22:37:17.196Z",
+ "generatedAt": "2026-12-15T01:44:04.642Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 919,
-  "results": 746,
-  "pending": 1
+  "results": 748,
+  "pending": 0
  },
  "teams": [
   {
@@ -54420,9 +54420,43 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures",
-    "https://www.365scores.com/pt-br/news/magazine/arsenal-goleia-bournemouth-premier-league/"
+    "https://www.365scores.com/pt-br/news/magazine/arsenal-goleia-bournemouth-premier-league/",
+    "https://www.skysports.com/football/arsenal-vs-bournemouth/live/559584",
+    "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-league"
    ],
    "updatedAt": "2026-12-13T16:39:14.275Z",
+   "goals": [
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "K Havertz",
+     "type": "penalty"
+    },
+    {
+     "minute": 32,
+     "side": "away",
+     "player": "J Hill",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "M Odegaard",
+     "type": "penalty"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Bruno Guimaraes",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "M Odegaard",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -54946,8 +54980,11 @@
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "MKM Stadium",
@@ -54960,8 +54997,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures/2026-12-01"
+    "https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league",
+    "https://gulfnews.com/sport/football/hull-city-stun-tottenham-2-0-as-spurs-errors-gift-tigers-premier-league-victory-1.500783960"
    ],
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Antonin Kinsky",
+     "type": "own-goal"
+    },
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Oli McBurnie",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-15T01:44:04.504Z",
    "venueFrom": "home-ground"
   },
   {
@@ -54980,8 +55033,15 @@
    "away": "es-celta-vigo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "RCDE Stadium",
@@ -54994,8 +55054,23 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
+    "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"
    ],
+   "goals": [
+    {
+     "minute": 16,
+     "side": "home",
+     "player": "Javi Hernández",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Ilaix Moriba",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-15T01:44:04.504Z",
    "venueFrom": "home-ground"
   },
   {

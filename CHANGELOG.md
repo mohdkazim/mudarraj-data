@@ -5737,3 +5737,10 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-15 (2026-12-14T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r15-it-juventus-it-monza 1-2 FT
+
+## 2026-12-15 (2026-12-15T01:36:00Z)
+- 4 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r16-es-espanyol-es-celta-vigo 1-1 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-hull-city-gb-eng-tottenham-hotspur 2-0 FT
+  - ✓ result epl-2026-27-regular-r15-gb-eng-arsenal-gb-eng-bournemouth added scorers to the confirmed result
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad kick-off 2027-01-07T15:10:00Z

@@ -1,0 +1,29 @@
+{
+  "run": "2026-12-15T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-espanyol-es-celta-vigo", "status": "FT", "score": [1,1], "ht": [1,0],
+      "goals": [
+        { "minute": 16, "side": "home", "player": "Javi Hernández", "type": "goal" },
+        { "minute": 84, "side": "away", "player": "Ilaix Moriba", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-hull-city-gb-eng-tottenham-hotspur", "status": "FT", "score": [2,0],
+      "goals": [
+        { "minute": 10, "side": "home", "player": "Antonin Kinsky", "type": "own-goal" },
+        { "minute": 21, "side": "home", "player": "Oli McBurnie", "type": "penalty" }
+      ],
+      "sources": ["https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league", "https://gulfnews.com/sport/football/hull-city-stun-tottenham-2-0-as-spurs-errors-gift-tigers-premier-league-victory-1.500783960"] },
+    { "op": "result", "match": "epl-2026-27-regular-r15-gb-eng-arsenal-gb-eng-bournemouth", "status": "FT", "score": [4,1],
+      "goals": [
+        { "minute": 9, "side": "home", "player": "K Havertz", "type": "penalty" },
+        { "minute": 32, "side": "away", "player": "J Hill", "type": "goal" },
+        { "minute": 52, "side": "home", "player": "M Odegaard", "type": "penalty" },
+        { "minute": 56, "side": "home", "player": "Bruno Guimaraes", "type": "goal" },
+        { "minute": 75, "side": "home", "player": "M Odegaard", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/arsenal-vs-bournemouth/live/559584", "https://www.skysports.com/football/news/13622325/arsenal-4-1-bournemouth-martin-odegaard-scores-twice-as-gunners-go-six-points-clear-at-top-of-premier-league"] },
+    { "op": "fixture", "match": "saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad", "kickoff": "2027-01-07T15:10:00Z", "timeConfirmed": false,
+      "sources": ["https://www.365scores.com/pt/football/match/-649/al-khlood-ittihad-jeddah-8593-55800-649"] }
+  ],
+  "unconfirmed": []
+}

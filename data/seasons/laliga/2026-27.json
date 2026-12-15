@@ -7939,13 +7939,35 @@
    "away": "es-celta-vigo",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/es-US/noticias/horarios-de-la-decimosexta-jornada-de-laliga-ea-sports-2026-27"
-   ]
+    "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"
+   ],
+   "goals": [
+    {
+     "minute": 16,
+     "side": "home",
+     "player": "Javi Hernández",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Ilaix Moriba",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-15T01:44:04.504Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-sevilla-es-racing-santander",

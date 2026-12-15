@@ -5947,28 +5947,6 @@
    "updatedAt": "2026-12-13T01:46:37.569Z"
   },
   {
-   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 18
-   },
-   "kickoff": "2026-12-14T17:00:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-kholood",
-   "away": "sa-al-ittihad",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100"
-   ]
-  },
-  {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-hazem-sa-al-qadsiah",
    "stage": {
     "key": "regular",
@@ -6470,6 +6448,29 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
     "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
+   ]
+  },
+  {
+   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-07T15:10:00Z",
+   "timeConfirmed": false,
+   "home": "sa-al-kholood",
+   "away": "sa-al-ittihad",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
+    "https://www.365scores.com/pt/football/match/-649/al-khlood-ittihad-jeddah-8593-55800-649"
    ]
   },
   {
