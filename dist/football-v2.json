@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-16T01:47:07.351Z",
+ "generatedAt": "2026-12-16T17:37:06.939Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1254,
-  "pending": 0
+  "results": 1255,
+  "pending": 1
  },
  "teams": [
   {
@@ -85974,8 +85974,11 @@
    "away": "sa-al-kholood",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Maydan Tamweel Aloula",
@@ -85988,10 +85991,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-fateh-al-khlood-8942-55800-649",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+    "https://www.okaz.com.sa/sport/na/2281048",
+    "https://sabq.org/article/cxyacxw"
    ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "Lukás Haraslín",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "away",
+     "player": "Guga",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Coba da Costa",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-16T17:37:06.804Z",
    "venueFrom": "home-ground"
   },
   {

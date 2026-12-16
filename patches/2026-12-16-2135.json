@@ -1,0 +1,15 @@
+{
+  "run": "2026-12-16T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-fateh-sa-al-kholood", "status": "FT", "score": [1,2],
+      "goals": [
+        { "minute": 35, "side": "home", "player": "Lukás Haraslín", "type": "goal" },
+        { "minute": 71, "side": "away", "player": "Guga", "type": "goal" },
+        { "minute": 89, "side": "away", "player": "Coba da Costa", "type": "goal" }
+      ],
+      "sources": ["https://www.okaz.com.sa/sport/na/2281048", "https://sabq.org/article/cxyacxw"] }
+  ],
+  "unconfirmed": [
+    { "match": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom", "claim": "4-2", "sources": ["https://sabq.org/article/6pykvcd"] }
+  ]
+}
