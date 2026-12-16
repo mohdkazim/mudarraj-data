@@ -5759,3 +5759,11 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-16 (2026-12-15T22:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result coppa-italia-2026-27-r16-it-bologna-it-palermo 1-1 PEN
+
+## 2026-12-16 (2026-12-16T02:10:00Z)
+- 5 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-khorfakkan-ae-ajman added scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-kalba-ae-al-wahda added half-time and scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r11-ae-united-ae-al-jazira added scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club added scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r16-es-real-madrid-es-osasuna added half-time and scorers to the confirmed result

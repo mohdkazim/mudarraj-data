@@ -1,0 +1,45 @@
+{
+  "run": "2026-12-16T02:10:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-khorfakkan-ae-ajman", "status": "FT", "score": [4,5], "ht": [1,1],
+      "goals": [
+        { "minute": 12, "side": "home", "player": "Aylton Filipe", "type": "goal" },
+        { "minute": 33, "side": "away", "player": "Luis Fernando", "type": "own-goal" },
+        { "minute": 56, "side": "home", "player": "Ramiro Vaca Ponce", "type": "goal" },
+        { "minute": 59, "side": "away", "player": "Lourency do Nascimento", "type": "goal" },
+        { "minute": 69, "side": "home", "player": "Tarik Tissoudali", "type": "penalty" },
+        { "minute": 83, "side": "away", "player": "Lithierry da Silva", "type": "penalty" },
+        { "minute": 84, "side": "home", "player": "Tarik Tissoudali", "type": "goal" },
+        { "minute": 90, "extra": 1, "side": "away", "player": "Yassin Jabri", "type": "goal" },
+        { "minute": 90, "extra": 6, "side": "away", "player": "Mohammed Jumaa", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/ar/news-and-gallery/ajman-2", "https://sharjah24.ae/en/Articles/2026/12/13/a12"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-kalba-ae-al-wahda", "status": "FT", "score": [2,0], "ht": [2,0],
+      "goals": [
+        { "minute": 18, "side": "home", "player": "Koray Günter", "type": "goal" },
+        { "minute": 45, "side": "home", "player": "Saman Ghoddos", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/ar/news-and-gallery/kalbaa", "https://sharjah24.ae/en/Articles/2026/12/13/a11"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r11-ae-united-ae-al-jazira", "status": "FT", "score": [0,1], "ht": [0,0],
+      "goals": [
+        { "minute": 61, "side": "away", "player": "Talisca", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/ar/news-and-gallery/jazira-5"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-deportivo-la-coruna-es-athletic-club", "status": "FT", "score": [1,1], "ht": [1,0],
+      "goals": [
+        { "minute": 19, "side": "home", "player": "Bil Nsongo", "type": "goal" },
+        { "minute": 85, "side": "away", "player": "Diego Villares", "type": "own-goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r16-es-real-madrid-es-osasuna", "status": "FT", "score": [5,0], "ht": [1,0],
+      "goals": [
+        { "minute": 23, "side": "home", "player": "Kylian Mbappé", "type": "penalty" },
+        { "minute": 51, "side": "home", "player": "Bernardo Silva", "type": "goal" },
+        { "minute": 69, "side": "home", "player": "Arda Güler", "type": "goal" },
+        { "minute": 77, "side": "home", "player": "Vinícius Júnior", "type": "goal" },
+        { "minute": 87, "side": "home", "player": "Carlos Espí", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16"] }
+  ],
+  "unconfirmed": []
+}

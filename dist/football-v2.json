@@ -1,6 +1,6 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-15T22:36:29.670Z",
+ "generatedAt": "2026-12-16T01:47:07.351Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
@@ -84314,7 +84314,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 0
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -84329,9 +84333,25 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571550",
-    "https://www.emaratalyoum.com/sports/local/2MDWNDOGT5AU7AJVGGG5KUXZKY/"
+    "https://www.emaratalyoum.com/sports/local/2MDWNDOGT5AU7AJVGGG5KUXZKY/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/kalbaa",
+    "https://sharjah24.ae/en/Articles/2026/12/13/a11"
    ],
    "updatedAt": "2026-12-13T16:39:14.275Z",
+   "goals": [
+    {
+     "minute": 18,
+     "side": "home",
+     "player": "Koray Günter",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Saman Ghoddos",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -84372,9 +84392,69 @@
    "neutral": false,
    "sources": [
     "https://www.emaratalyoum.com/sports/local/OFYDRTGMXJHDZKBLMKS3XGT5XM/",
-    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571556"
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571556",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/ajman-2",
+    "https://sharjah24.ae/en/Articles/2026/12/13/a12"
    ],
    "updatedAt": "2026-12-13T16:39:14.275Z",
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Aylton Filipe",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Luis Fernando",
+     "type": "own-goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Ramiro Vaca Ponce",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "away",
+     "player": "Lourency do Nascimento",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "home",
+     "player": "Tarik Tissoudali",
+     "type": "penalty"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Lithierry da Silva",
+     "type": "penalty"
+    },
+    {
+     "minute": 84,
+     "side": "home",
+     "player": "Tarik Tissoudali",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "away",
+     "player": "Yassin Jabri",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "away",
+     "player": "Mohammed Jumaa",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -84842,9 +84922,24 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/es/football/match/laliga-11/athletic-bilbao-deportivo-la-coruna-144-148-11",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-13"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-13",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16"
    ],
    "updatedAt": "2026-12-13T18:42:57.020Z",
+   "goals": [
+    {
+     "minute": 19,
+     "side": "home",
+     "player": "Bil Nsongo",
+     "type": "goal"
+    },
+    {
+     "minute": 85,
+     "side": "away",
+     "player": "Diego Villares",
+     "type": "own-goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -84933,9 +85028,18 @@
    "neutral": false,
    "sources": [
     "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1571582",
-    "https://www.emaratalyoum.com/sports/local/2DYWHHUQ7ZEETONNBHTTCODAKA/"
+    "https://www.emaratalyoum.com/sports/local/2DYWHHUQ7ZEETONNBHTTCODAKA/",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/jazira-5"
    ],
    "updatedAt": "2026-12-13T19:39:38.522Z",
+   "goals": [
+    {
+     "minute": 61,
+     "side": "away",
+     "player": "Talisca",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -85392,7 +85496,11 @@
    "status": "FT",
    "score": {
     "home": 5,
-    "away": 0
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -85406,9 +85514,42 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/es/news/puntajes-del-real-madrid-ante-osasuna/"
+    "https://www.365scores.com/es/news/puntajes-del-real-madrid-ante-osasuna/",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16"
    ],
    "updatedAt": "2026-12-13T22:43:01.524Z",
+   "goals": [
+    {
+     "minute": 23,
+     "side": "home",
+     "player": "Kylian Mbappé",
+     "type": "penalty"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "Bernardo Silva",
+     "type": "goal"
+    },
+    {
+     "minute": 69,
+     "side": "home",
+     "player": "Arda Güler",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "home",
+     "player": "Vinícius Júnior",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "home",
+     "player": "Carlos Espí",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
