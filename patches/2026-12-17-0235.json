@@ -1,0 +1,24 @@
+{
+  "run": "2026-12-16T22:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "coppa-italia-2026-27-r16-it-napoli-it-fiorentina",
+      "status": "PEN",
+      "score": [1, 1],
+      "regular": [1, 1],
+      "noExtraTime": true,
+      "pens": [4, 5],
+      "ht": [0, 1],
+      "goals": [
+        { "minute": 24, "side": "away", "player": "Alieu Njie", "type": "goal" },
+        { "minute": 72, "side": "home", "player": "Costantino Favasuli", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.365scores.com/en-us/football/match/coppa-italia-20/fiorentina-napoli-228-234-20",
+        "https://www.skysports.com/football/napoli-vs-fiorentina/6290592901971124232"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}

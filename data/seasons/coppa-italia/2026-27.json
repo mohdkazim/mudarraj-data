@@ -1586,13 +1586,44 @@
    "away": "it-fiorentina",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "PEN",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ],
+    "regular": [
+     1,
+     1
+    ],
+    "pens": [
+     4,
+     5
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
-   ]
+    "https://www.365scores.com/en-us/football/match/coppa-italia-20/fiorentina-napoli-228-234-20",
+    "https://www.skysports.com/football/napoli-vs-fiorentina/6290592901971124232"
+   ],
+   "goals": [
+    {
+     "minute": 24,
+     "side": "away",
+     "player": "Alieu Njie",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "home",
+     "player": "Costantino Favasuli",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-16T22:37:01.955Z"
   },
   {
    "id": "coppa-italia-2026-27-r16-it-roma-it-hellas-verona",

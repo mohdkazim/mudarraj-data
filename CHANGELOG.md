@@ -5783,3 +5783,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-17 (2026-12-16T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r16-sa-al-fayha-sa-al-nassr 2-4 FT
+
+## 2026-12-17 (2026-12-16T22:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result coppa-italia-2026-27-r16-it-napoli-it-fiorentina 1-1 PEN
