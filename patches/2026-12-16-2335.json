@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-16T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r16-sa-al-shabab-sa-neom", "status": "FT", "score": [4,2],
+      "goals": [
+        { "minute": 43, "side": "away", "player": "Mohanad Abu Taha", "type": "goal" },
+        { "minute": 57, "side": "home", "player": "Roger Martínez", "type": "goal" },
+        { "minute": 66, "side": "home", "player": "Yannick Carrasco", "type": "penalty" },
+        { "minute": 73, "side": "away", "player": "Saïd Benrahma", "type": "penalty" },
+        { "minute": 83, "side": "home", "player": "Thomas Partey", "type": "goal" },
+        { "minute": 86, "side": "home", "player": "Yacine Adli", "type": "goal" }
+      ],
+      "sources": ["https://sabq.org/article/6pykvcd"] }
+  ],
+  "unconfirmed": [
+    { "match": "saudi-pro-league-2026-27-regular-r16-sa-al-fayha-sa-al-nassr", "claim": "2-4", "sources": ["https://sabq.org/article/d6w19qi"] }
+  ]
+}

@@ -6116,7 +6116,45 @@
     "https://www.365scores.com/football/team/neom-sc-55793",
     "https://sabq.org/article/6pykvcd"
    ],
-   "updatedAt": "2026-12-16T18:36:48.234Z"
+   "updatedAt": "2026-12-16T18:36:48.234Z",
+   "goals": [
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Mohanad Abu Taha",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "home",
+     "player": "Roger Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Yannick Carrasco",
+     "type": "penalty"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "Saïd Benrahma",
+     "type": "penalty"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Thomas Partey",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "home",
+     "player": "Yacine Adli",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-fayha-sa-al-nassr",
