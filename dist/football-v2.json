@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-16T19:37:17.504Z",
+ "generatedAt": "2026-12-16T20:36:53.945Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1256,
-  "pending": 1
+  "results": 1257,
+  "pending": 0
  },
  "teams": [
   {
@@ -86110,8 +86110,15 @@
    "away": "sa-al-nassr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Majma'ah Sports City",
@@ -86124,11 +86131,50 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-feiha-al-nassr-fc-riyadh-7549-20733-649",
-    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches"
+    "https://www.okaz.com.sa/sport/na/2281068",
+    "https://www.arabnews.com/saudi-pro-league/ronaldo-scores-brace-in-al-nassrs-4-2-win-against-al-fayha-3016755",
+    "https://sabq.org/article/d6w19qi"
    ],
+   "goals": [
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Mohamed Simakan",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "Samu Costa",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "home",
+     "player": "Lazaro Vinicius",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Cristiano Ronaldo",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "home",
+     "player": "Alfa Semedo",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "away",
+     "player": "Cristiano Ronaldo",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-16T20:36:53.765Z",
    "venueFrom": "home-ground"
   },
   {
