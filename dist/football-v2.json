@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-17T17:36:43.677Z",
+ "generatedAt": "2026-12-17T19:36:55.274Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1259,
+  "results": 1260,
   "pending": 0
  },
  "teams": [
@@ -86290,8 +86290,15 @@
    "away": "sa-abha",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Kingdom Arena",
@@ -86304,10 +86311,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-uk/football/match/mbs-league-649/abha-club-al-hilal-riyadh-5457-14898-649",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+    "https://sabq.org/article/ybn4uig",
+    "https://www.alriyadh.com/2219855"
    ],
+   "goals": [
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Sergej Milinkovic-Savic",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-17T19:36:55.085Z",
    "venueFrom": "home-ground"
   },
   {
