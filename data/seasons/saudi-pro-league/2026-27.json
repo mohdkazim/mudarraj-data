@@ -6241,15 +6241,21 @@
    "away": "sa-al-ittihad",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-8593-12135-649",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
-   ]
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-8593-12135-649"
+   ],
+   "updatedAt": "2026-12-17T17:36:43.504Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r16-sa-al-hilal-sa-abha",
