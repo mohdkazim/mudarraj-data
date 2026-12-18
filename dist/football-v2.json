@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-17T19:36:55.274Z",
+ "generatedAt": "2026-12-18T16:37:09.830Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1260,
+  "results": 1261,
   "pending": 0
  },
  "teams": [
@@ -86341,8 +86341,11 @@
    "away": "sa-al-diriyah",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "Prince Mohammed bin Fahd Stadium",
@@ -86355,11 +86358,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+    "https://www.365scores.com/pt/football/team/diriya-13801"
    ],
+   "updatedAt": "2026-12-18T16:37:09.651Z",
    "venueFrom": "home-ground"
   },
   {
