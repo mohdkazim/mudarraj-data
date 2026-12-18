@@ -1,0 +1,27 @@
+{
+  "run": "2026-12-18T20:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "serie-a-2026-27-regular-r16-it-frosinone-it-lazio",
+      "status": "FT",
+      "score": [2, 6],
+      "ht": [0, 2],
+      "goals": [
+        { "minute": 29, "side": "away", "player": "Fisayo Dele-Bashiru", "type": "goal" },
+        { "minute": 44, "side": "away", "player": "Gustav Isaksen", "type": "goal" },
+        { "minute": 46, "side": "away", "player": "Nicolò Rovella", "type": "goal" },
+        { "minute": 55, "side": "away", "player": "Nicolò Rovella", "type": "goal" },
+        { "minute": 63, "side": "away", "player": "Mattia Zaccagni", "type": "goal" },
+        { "minute": 64, "side": "away", "player": "Davide Frattesi", "type": "goal" },
+        { "minute": 82, "side": "home", "player": "Antonio Raimondo", "type": "penalty" },
+        { "minute": 86, "side": "home", "player": "Romano Schmid", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.365scores.com/it/news/serie-a/frosinone-lazio-2-6-rovella-doppietta-i-biancocelesti-a-8/",
+        "https://www.skysports.com/lazio-scores-fixtures"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}

@@ -7092,13 +7092,72 @@
    "away": "it-lazio",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 6,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/frosinone-lazio-2-6-rovella-doppietta-i-biancocelesti-a-8/",
+    "https://www.skysports.com/lazio-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Fisayo Dele-Bashiru",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Gustav Isaksen",
+     "type": "goal"
+    },
+    {
+     "minute": 46,
+     "side": "away",
+     "player": "Nicolò Rovella",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "away",
+     "player": "Nicolò Rovella",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Mattia Zaccagni",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Davide Frattesi",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Antonio Raimondo",
+     "type": "penalty"
+    },
+    {
+     "minute": 86,
+     "side": "home",
+     "player": "Romano Schmid",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T20:36:22.263Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-lecce-it-inter-milan",

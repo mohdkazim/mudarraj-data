@@ -5803,3 +5803,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-18 (2026-12-18T19:35:42Z)
 - 1 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly 2-0 FT
+
+## 2026-12-19 (2026-12-18T20:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r16-it-frosinone-it-lazio 2-6 FT

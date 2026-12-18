@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-18T19:37:09.444Z",
+ "generatedAt": "2026-12-18T20:36:22.443Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1262,
-  "pending": 1
+  "results": 1263,
+  "pending": 0
  },
  "teams": [
   {
@@ -86436,8 +86436,15 @@
    "away": "it-lazio",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 6,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Benito Stirpe",
@@ -86450,8 +86457,60 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=37"
+    "https://www.365scores.com/it/news/serie-a/frosinone-lazio-2-6-rovella-doppietta-i-biancocelesti-a-8/",
+    "https://www.skysports.com/lazio-scores-fixtures"
    ],
+   "goals": [
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Fisayo Dele-Bashiru",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Gustav Isaksen",
+     "type": "goal"
+    },
+    {
+     "minute": 46,
+     "side": "away",
+     "player": "Nicolò Rovella",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "away",
+     "player": "Nicolò Rovella",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Mattia Zaccagni",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Davide Frattesi",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Antonio Raimondo",
+     "type": "penalty"
+    },
+    {
+     "minute": 86,
+     "side": "home",
+     "player": "Romano Schmid",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T20:36:22.263Z",
    "venueFrom": "home-ground"
   },
   {
