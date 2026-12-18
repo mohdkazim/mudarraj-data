@@ -5807,3 +5807,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-19 (2026-12-18T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r16-it-frosinone-it-lazio 2-6 FT
+
+## 2026-12-19 (2026-12-18T22:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen 2-0 FT
+  - ✓ result serie-a-2026-27-regular-r16-it-lecce-it-inter-milan 1-5 FT

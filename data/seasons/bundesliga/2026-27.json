@@ -6385,14 +6385,36 @@
    "away": "de-werder-bremen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-werder-bremen-match-report-highlights-matchday-14-olise-diaz-40476",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker"
+   ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "Luis Díaz",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Dayot Upamecano",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T22:36:42.611Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-bayer-leverkusen-de-eintracht-frankfurt",

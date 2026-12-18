@@ -7173,13 +7173,59 @@
    "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 5,
+    "ht": [
+     0,
+     3
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/lecce-inter-1-5-barella-doppietta-i-nerazzurri-a-5-dalla-lazio/"
+   ],
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Pio Esposito",
+     "type": "goal"
+    },
+    {
+     "minute": 17,
+     "side": "away",
+     "player": "Nicolò Barella",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Nicolò Barella",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "home",
+     "player": "Willem Geubbels",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Ange-Yoan Bonny",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T22:36:42.611Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-sassuolo-it-parma",

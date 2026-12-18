@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-18T20:36:22.443Z",
+ "generatedAt": "2026-12-18T22:36:42.766Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1263,
+  "results": 1265,
   "pending": 0
  },
  "teams": [
@@ -86529,8 +86529,15 @@
    "away": "de-werder-bremen",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Allianz Arena",
@@ -86543,9 +86550,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+    "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-werder-bremen-match-report-highlights-matchday-14-olise-diaz-40476",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker"
    ],
+   "goals": [
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "Luis Díaz",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Dayot Upamecano",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T22:36:42.611Z",
    "venueFrom": "home-ground"
   },
   {
@@ -86564,8 +86586,15 @@
    "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 5,
+    "ht": [
+     0,
+     3
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Via del Mare",
@@ -86578,8 +86607,47 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=37"
+    "https://www.365scores.com/it/news/serie-a/lecce-inter-1-5-barella-doppietta-i-nerazzurri-a-5-dalla-lazio/"
    ],
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Pio Esposito",
+     "type": "goal"
+    },
+    {
+     "minute": 17,
+     "side": "away",
+     "player": "Nicolò Barella",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Nicolò Barella",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "home",
+     "player": "Willem Geubbels",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Marcus Thuram",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Ange-Yoan Bonny",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T22:36:42.611Z",
    "venueFrom": "home-ground"
   },
   {
