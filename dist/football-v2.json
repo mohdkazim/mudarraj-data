@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-18T16:37:09.830Z",
+ "generatedAt": "2026-12-18T19:37:09.444Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2032,
-  "results": 1261,
-  "pending": 0
+  "results": 1262,
+  "pending": 1
  },
  "teams": [
   {
@@ -86379,8 +86379,15 @@
    "away": "sa-al-faisaly",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Wolves Park",
@@ -86393,10 +86400,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261203&limit=100",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649",
-    "https://www.365scores.com/en-us/football/team/al-faysaly-8949/matches"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649"
    ],
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "home",
+     "player": "Younes El Bahraoui",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "Bassam Al-Hurayji",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-18T19:37:09.291Z",
    "venueFrom": "home-ground"
   },
   {

@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-18T19:35:42Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "saudi-pro-league-2026-27-regular-r16-sa-al-taawoun-sa-al-faisaly",
+      "status": "FT",
+      "score": [2, 0],
+      "ht": [1, 0],
+      "goals": [
+        { "minute": 45, "extra": 1, "side": "home", "player": "Younes El Bahraoui", "type": "goal" },
+        { "minute": 52, "side": "home", "player": "Bassam Al-Hurayji", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/en-us/football/match/saudi-league-649/al-faisaly-al-taawoun-8941-8949-649"]
+    }
+  ],
+  "unconfirmed": [
+    { "match": "serie-a-2026-27-regular-r16-it-frosinone-it-lazio", "claim": "2-6", "sources": ["https://www.skysports.com/lazio-scores-fixtures"] }
+  ]
+}
