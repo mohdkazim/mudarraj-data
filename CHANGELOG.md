@@ -5834,3 +5834,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result epl-2026-27-regular-r16-gb-eng-brentford-gb-eng-newcastle-united 1-4 FT
   - ✓ result laliga-2026-27-regular-r17-es-sevilla-es-racing-santander 4-0 FT
+
+## 2026-12-19 (2026-12-19T16:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r14-de-bayer-leverkusen-de-eintracht-frankfurt 4-1 FT
+  - ✓ result serie-a-2026-27-regular-r16-it-sassuolo-it-parma 4-1 FT

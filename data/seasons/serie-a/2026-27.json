@@ -7241,13 +7241,53 @@
    "away": "it-parma",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/sassuolo-parma-4-1-tre-gol-dall-89-ribaltano-la-partita/"
+   ],
+   "goals": [
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "Emanuele Valeri",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Sebastiano Esposito",
+     "type": "penalty"
+    },
+    {
+     "minute": 89,
+     "side": "home",
+     "player": "Kristian Thorstvedt",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Emanuele Valeri",
+     "type": "own-goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Benja Domínguez",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T16:37:07.657Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-ac-milan-it-como",

@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T15:37:13.340Z",
+ "generatedAt": "2026-12-19T16:37:07.797Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1267,
+  "results": 1269,
   "pending": 0
  },
  "teams": [
@@ -86777,8 +86777,15 @@
    "away": "it-parma",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Mapei Stadium",
@@ -86791,8 +86798,41 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=37"
+    "https://www.365scores.com/it/news/serie-a/sassuolo-parma-4-1-tre-gol-dall-89-ribaltano-la-partita/"
    ],
+   "goals": [
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "Emanuele Valeri",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "Sebastiano Esposito",
+     "type": "penalty"
+    },
+    {
+     "minute": 89,
+     "side": "home",
+     "player": "Kristian Thorstvedt",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Emanuele Valeri",
+     "type": "own-goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Benja Domínguez",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T16:37:07.657Z",
    "venueFrom": "home-ground"
   },
   {
@@ -86811,8 +86851,15 @@
    "away": "de-eintracht-frankfurt",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "BayArena",
@@ -86825,9 +86872,43 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/bayer-04-leverkusen-vs-eintracht-frankfurt/liveticker"
    ],
+   "goals": [
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Afonso Moreira",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Patrik Schick",
+     "type": "penalty"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Afonso Moreira",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "away",
+     "player": "Malik Pimpong",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Nathan Tella",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T16:37:07.657Z",
    "venueFrom": "home-ground"
   },
   {

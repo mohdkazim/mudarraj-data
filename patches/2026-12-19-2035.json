@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-19T16:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-bayer-leverkusen-de-eintracht-frankfurt",
+      "status": "FT", "score": [4,1], "ht": [1,0],
+      "goals": [
+        { "minute": 11, "side": "home", "player": "Afonso Moreira", "type": "goal" },
+        { "minute": 83, "side": "home", "player": "Patrik Schick", "type": "penalty" },
+        { "minute": 88, "side": "home", "player": "Afonso Moreira", "type": "goal" },
+        { "minute": 90, "extra": 1, "side": "away", "player": "Malik Pimpong", "type": "goal" },
+        { "minute": 90, "extra": 2, "side": "home", "player": "Nathan Tella", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/bayer-04-leverkusen-vs-eintracht-frankfurt/liveticker"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r16-it-sassuolo-it-parma",
+      "status": "FT", "score": [4,1], "ht": [0,1],
+      "goals": [
+        { "minute": 40, "side": "away", "player": "Emanuele Valeri", "type": "goal" },
+        { "minute": 68, "side": "home", "player": "Sebastiano Esposito", "type": "penalty" },
+        { "minute": 89, "side": "home", "player": "Kristian Thorstvedt", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "Emanuele Valeri", "type": "own-goal" },
+        { "minute": 90, "side": "home", "player": "Benja Domínguez", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/sassuolo-parma-4-1-tre-gol-dall-89-ribaltano-la-partita/"] }
+  ],
+  "unconfirmed": []
+}
