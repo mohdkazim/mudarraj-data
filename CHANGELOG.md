@@ -5849,3 +5849,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln 2-2 FT
   - ✓ result bundesliga-2026-27-regular-r14-de-fc-augsburg-de-sc-paderborn 3-2 FT
   - ✓ result bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv 1-1 FT
+
+## 2026-12-19 (2026-12-19T19:35:25Z)
+- 0 change(s) applied, 0 rejected, 6 waiting for a second source
