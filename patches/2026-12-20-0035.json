@@ -1,0 +1,58 @@
+{
+  "run": "2026-12-19T20:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund", "status": "FT", "score": [2,0], "ht": [1,0],
+      "goals": [
+        { "minute": 10, "side": "home", "player": "Christopher Nkunku", "type": "goal" },
+        { "minute": 81, "side": "home", "player": "Christopher Nkunku", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-borussia-dortmund-match-report-highlights-matchday-14-40498"] },
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-manchester-city-gb-eng-hull-city", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 42, "side": "home", "player": "Erling Haaland", "type": "goal" },
+        { "minute": 76, "side": "home", "player": "Erling Haaland", "type": "goal" },
+        { "minute": 86, "side": "away", "player": "Ilyas Ansah", "type": "goal" }
+      ],
+      "sources": ["https://365scores.com/es/news/a-cuanto-queda-el-city-arsenal-hull-city", "https://www.skysports.com/football-scores-fixtures/2026-12-19"] },
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-liverpool-gb-eng-tottenham-hotspur", "status": "FT", "score": [2,1],
+      "sources": ["https://365scores.com/pt-br/news/magazine/liverpool-vence-tottenham-aproxima-disputa-lideranca-premier-league"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r16-it-ac-milan-it-como", "status": "FT", "score": [1,1], "ht": [1,0],
+      "goals": [
+        { "minute": 40, "side": "home", "player": "Christian Pulisic", "type": "goal" },
+        { "minute": 62, "side": "away", "player": "Nico Paz", "type": "goal" }
+      ],
+      "sources": ["https://365scores.com/it/news/serie-a/milan-como-1-1-pulisic-sblocca-nico-paz-risponde-al-62", "https://www.skysports.com/football-scores-fixtures"] },
+    { "op": "result", "match": "saudi-super-cup-2026-27-sf-sa-al-qadsiah-sa-al-ahli-saudi", "status": "FT", "score": [0,2],
+      "goals": [
+        { "minute": 34, "side": "away", "player": "Abu Bakr Sidi Kinteh", "type": "goal" },
+        { "minute": 78, "side": "away", "player": "Ivan Toney", "type": "goal" }
+      ],
+      "sources": ["https://www.okaz.com.sa/sport/na/2281532", "https://sabq.org/article/wmuse5a"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-valencia-es-espanyol", "status": "FT", "score": [0,2],
+      "sources": ["https://www.365scores.com/en-us/football/match/laliga-11/osasuna-villarreal-133-143-11", "https://www.skysports.com/football-scores-fixtures/2026-12-19"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-fc-augsburg-de-sc-paderborn", "status": "FT", "score": [3,2], "ht": [0,1],
+      "goals": [
+        { "minute": 20, "side": "away", "player": "Steffen Tigges", "type": "goal" },
+        { "minute": 62, "side": "home", "player": "Michael Gregoritsch", "type": "goal" },
+        { "minute": 71, "side": "home", "player": "Jano ter Horst", "type": "own-goal" },
+        { "minute": 75, "side": "home", "player": "Alexis Claude-Maurice", "type": "goal" },
+        { "minute": 83, "side": "away", "player": "Marvin Pieringer", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/augsburg-paderborn-match-report-highlights-matchday-14-40489"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln", "status": "FT", "score": [2,2], "ht": [2,1],
+      "goals": [
+        { "minute": 4, "side": "home", "player": "Phillip Tietz", "type": "goal" },
+        { "minute": 11, "side": "home", "player": "Stefan Posch", "type": "goal" },
+        { "minute": 21, "side": "away", "player": "Saïd El Mala", "type": "goal" },
+        { "minute": 65, "side": "away", "player": "Sebastian Sebulonsen", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/mainz-cologne-match-report-highlights-matchday-14-el-mala-40493"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv", "status": "FT", "score": [1,1], "ht": [0,0],
+      "goals": [
+        { "minute": 49, "side": "away", "player": "Albert Grønbæk", "type": "goal" },
+        { "minute": 52, "side": "home", "player": "Onyeka", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/elversberg-hamburg-match-report-highlights-matchday-14-40491"] }
+  ],
+  "unconfirmed": []
+}

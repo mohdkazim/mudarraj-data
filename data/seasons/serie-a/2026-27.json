@@ -7303,13 +7303,36 @@
    "away": "it-como",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=37"
-   ]
+    "https://365scores.com/it/news/serie-a/milan-como-1-1-pulisic-sblocca-nico-paz-risponde-al-62",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "goals": [
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Christian Pulisic",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "Nico Paz",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-roma-it-juventus",

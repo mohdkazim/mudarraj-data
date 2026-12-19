@@ -7144,13 +7144,38 @@
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://365scores.com/es/news/a-cuanto-queda-el-city-arsenal-hull-city",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-19"
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Erling Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "home",
+     "player": "Erling Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "away",
+     "player": "Ilyas Ansah",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-liverpool-gb-eng-tottenham-hotspur",
@@ -7166,13 +7191,17 @@
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://365scores.com/pt-br/news/magazine/liverpool-vence-tottenham-aproxima-disputa-lideranca-premier-league"
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-brighton-gb-eng-ipswich-town",

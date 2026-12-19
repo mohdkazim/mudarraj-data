@@ -16,8 +16,11 @@
    "away": "sa-al-ahli-saudi",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Jaber Al-Ahmad International Stadium",
@@ -30,12 +33,24 @@
    },
    "neutral": true,
    "sources": [
-    "https://www.alyaum.com/ampArticle/6687243",
-    "https://kuwaittimes.com/article/51637/sports/football/saudi-super-cup-draw-sets-al-nassr-al-ahli-on-semifinal-collision-course-in-kuwait/",
-    "https://spa.gov.sa/N2701368",
-    "https://www.365scores.com/en-us/football/league/super-cup-6164",
-    "https://sabq.org/article/8qtzusb"
-   ]
+    "https://www.okaz.com.sa/sport/na/2281532",
+    "https://sabq.org/article/wmuse5a"
+   ],
+   "goals": [
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Abu Bakr Sidi Kinteh",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "away",
+     "player": "Ivan Toney",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z"
   },
   {
    "id": "saudi-super-cup-2026-27-sf-sa-al-nassr-sa-al-kholood",

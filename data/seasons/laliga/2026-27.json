@@ -8094,13 +8094,18 @@
    "away": "es-espanyol",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/en-us/football/match/laliga-11/osasuna-villarreal-133-143-11",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-19"
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-osasuna-es-villarreal",

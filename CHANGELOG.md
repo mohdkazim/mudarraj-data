@@ -5852,3 +5852,15 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-19 (2026-12-19T19:35:25Z)
 - 0 change(s) applied, 0 rejected, 6 waiting for a second source
+
+## 2026-12-20 (2026-12-19T20:35:00Z)
+- 9 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund 2-0 FT
+  - ✓ result epl-2026-27-regular-r16-gb-eng-manchester-city-gb-eng-hull-city 2-1 FT
+  - ✓ result epl-2026-27-regular-r16-gb-eng-liverpool-gb-eng-tottenham-hotspur 2-1 FT
+  - ✓ result serie-a-2026-27-regular-r16-it-ac-milan-it-como 1-1 FT
+  - ✓ result saudi-super-cup-2026-27-sf-sa-al-qadsiah-sa-al-ahli-saudi 0-2 FT
+  - ✓ result laliga-2026-27-regular-r17-es-valencia-es-espanyol 0-2 FT
+  - ✓ result bundesliga-2026-27-regular-r14-de-fc-augsburg-de-sc-paderborn added half-time and scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln added scorers to the confirmed result
+  - ✓ result bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv added half-time and scorers to the confirmed result

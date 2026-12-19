@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T19:37:41.407Z",
+ "generatedAt": "2026-12-19T20:39:40.521Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 933,
-  "results": 750,
-  "pending": 6
+  "results": 753,
+  "pending": 2
  },
  "teams": [
   {
@@ -55441,8 +55441,11 @@
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Etihad Stadium",
@@ -55455,8 +55458,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://365scores.com/es/news/a-cuanto-queda-el-city-arsenal-hull-city",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-19"
    ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Erling Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "home",
+     "player": "Erling Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "away",
+     "player": "Ilyas Ansah",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z",
    "venueFrom": "home-ground"
   },
   {
@@ -55475,8 +55500,11 @@
    "away": "es-espanyol",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Mestalla",
@@ -55489,8 +55517,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/en-us/football/match/laliga-11/osasuna-villarreal-133-143-11",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-19"
    ],
+   "updatedAt": "2026-12-19T20:39:36.377Z",
    "venueFrom": "home-ground"
   },
   {
@@ -55509,8 +55539,11 @@
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Anfield",
@@ -55523,8 +55556,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://365scores.com/pt-br/news/magazine/liverpool-vence-tottenham-aproxima-disputa-lideranca-premier-league"
    ],
+   "updatedAt": "2026-12-19T20:39:36.377Z",
    "venueFrom": "home-ground"
   },
   {

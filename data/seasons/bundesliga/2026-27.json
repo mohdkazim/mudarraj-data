@@ -6497,15 +6497,52 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures/2026-12-19",
-    "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25"
+    "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25",
+    "https://www.bundesliga.com/en/bundesliga/news/augsburg-paderborn-match-report-highlights-matchday-14-40489"
    ],
-   "updatedAt": "2026-12-19T18:44:58.177Z"
+   "updatedAt": "2026-12-19T18:44:58.177Z",
+   "goals": [
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Steffen Tigges",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "home",
+     "player": "Michael Gregoritsch",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "home",
+     "player": "Jano ter Horst",
+     "type": "own-goal"
+    },
+    {
+     "minute": 75,
+     "side": "home",
+     "player": "Alexis Claude-Maurice",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "Marvin Pieringer",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln",
@@ -6534,9 +6571,36 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-19"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-19",
+    "https://www.bundesliga.com/en/bundesliga/news/mainz-cologne-match-report-highlights-matchday-14-el-mala-40493"
    ],
-   "updatedAt": "2026-12-19T18:44:58.177Z"
+   "updatedAt": "2026-12-19T18:44:58.177Z",
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Phillip Tietz",
+     "type": "goal"
+    },
+    {
+     "minute": 11,
+     "side": "home",
+     "player": "Stefan Posch",
+     "type": "goal"
+    },
+    {
+     "minute": 21,
+     "side": "away",
+     "player": "Saïd El Mala",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Sebastian Sebulonsen",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv",
@@ -6555,15 +6619,34 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 1
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures/2026-12-19",
-    "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25"
+    "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25",
+    "https://www.bundesliga.com/en/bundesliga/news/elversberg-hamburg-match-report-highlights-matchday-14-40491"
    ],
-   "updatedAt": "2026-12-19T18:44:58.177Z"
+   "updatedAt": "2026-12-19T18:44:58.177Z",
+   "goals": [
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Albert Grønbæk",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "Onyeka",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-rb-leipzig-de-borussia-dortmund",
@@ -6579,14 +6662,35 @@
    "away": "de-borussia-dortmund",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-borussia-dortmund-match-report-highlights-matchday-14-40498"
+   ],
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "Christopher Nkunku",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Christopher Nkunku",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T20:39:36.377Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart",
