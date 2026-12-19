@@ -5843,3 +5843,9 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-19 (2026-12-19T17:35:24Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result laliga-2026-27-regular-r17-es-sevilla-es-racing-santander added half-time and scorers to the confirmed result
+
+## 2026-12-19 (2026-12-19T18:35:47Z)
+- 3 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln 2-2 FT
+  - ✓ result bundesliga-2026-27-regular-r14-de-fc-augsburg-de-sc-paderborn 3-2 FT
+  - ✓ result bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv 1-1 FT

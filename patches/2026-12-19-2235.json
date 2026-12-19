@@ -1,0 +1,17 @@
+{
+  "run": "2026-12-19T18:35:47Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-mainz-05-de-fc-koln", "status": "FT", "score": [2, 2], "ht": [2, 1],
+      "sources": ["https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25", "https://www.skysports.com/football-scores-fixtures/2026-12-19"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-fc-augsburg-de-sc-paderborn", "status": "FT", "score": [3, 2],
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-19", "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-sv-elversberg-de-hamburger-sv", "status": "FT", "score": [1, 1],
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-19", "https://www.365scores.com/pt-br/football/match/bundesliga-25/fc-koln-mainz-05-350-352-25"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r16-gb-eng-bournemouth-gb-eng-coventry-city", "claim": "1-1", "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-19"] },
+    { "match": "epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham", "claim": "3-0", "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-19"] },
+    { "match": "epl-2026-27-regular-r16-gb-eng-manchester-city-gb-eng-hull-city", "claim": "2-1", "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-19"] },
+    { "match": "laliga-2026-27-regular-r17-es-valencia-es-espanyol", "claim": "0-2", "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-19"] }
+  ]
+}
