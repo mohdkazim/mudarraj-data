@@ -1,10 +1,10 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-18T22:36:42.766Z",
+ "generatedAt": "2026-12-19T01:45:34.836Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
-  "matches": 919,
+  "matches": 933,
   "results": 748,
   "pending": 0
  },
@@ -56575,6 +56575,448 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-01T20:00:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-leeds-united",
+   "away": "gb-eng-everton",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Elland Road",
+     "ar": "ملعب إيلاند رود"
+    },
+    "city": {
+     "en": "Leeds",
+     "ar": "ليدز"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-bournemouth-gb-eng-aston-villa",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T17:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-bournemouth",
+   "away": "gb-eng-aston-villa",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Vitality Stadium",
+     "ar": "ملعب فيتاليتي"
+    },
+    "city": {
+     "en": "Bournemouth",
+     "ar": "بورنموث"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-chelsea-gb-eng-newcastle-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-03T14:00:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-chelsea",
+   "away": "gb-eng-newcastle-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stamford Bridge",
+     "ar": "ملعب ستامفورد بريدج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-manchester-city-gb-eng-tottenham-hotspur",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-03T16:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-manchester-city",
+   "away": "gb-eng-tottenham-hotspur",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Etihad Stadium",
+     "ar": "ملعب الاتحاد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-arsenal-gb-eng-brentford",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-arsenal",
+   "away": "gb-eng-brentford",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Emirates Stadium",
+     "ar": "ملعب الإمارات"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-brighton-gb-eng-bournemouth",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-brighton",
+   "away": "gb-eng-bournemouth",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "American Express Stadium",
+     "ar": "ملعب أمريكان إكسبريس"
+    },
+    "city": {
+     "en": "Brighton",
+     "ar": "برايتون"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-everton-gb-eng-aston-villa",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-everton",
+   "away": "gb-eng-aston-villa",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Hill Dickinson Stadium",
+     "ar": "ملعب هيل ديكنسون"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-nottingham-forest-gb-eng-hull-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-nottingham-forest",
+   "away": "gb-eng-hull-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "City Ground",
+     "ar": "ملعب سيتي غراوند"
+    },
+    "city": {
+     "en": "Nottingham",
+     "ar": "نوتينغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-sunderland-gb-eng-liverpool",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-05T20:15:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-sunderland",
+   "away": "gb-eng-liverpool",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadium of Light",
+     "ar": "ملعب النور"
+    },
+    "city": {
+     "en": "Sunderland",
+     "ar": "سندرلاند"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-crystal-palace-gb-eng-chelsea",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-06T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-crystal-palace",
+   "away": "gb-eng-chelsea",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Selhurst Park",
+     "ar": "ملعب سيلهرست بارك"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-fulham-gb-eng-tottenham-hotspur",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-06T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-fulham",
+   "away": "gb-eng-tottenham-hotspur",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Craven Cottage",
+     "ar": "ملعب كرافن كوتيج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-ipswich-town-gb-eng-coventry-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-06T19:30:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-ipswich-town",
+   "away": "gb-eng-coventry-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Portman Road",
+     "ar": "ملعب بورتمان رود"
+    },
+    "city": {
+     "en": "Ipswich",
+     "ar": "إيبسويتش"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-leeds-united-gb-eng-manchester-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-06T20:15:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-leeds-united",
+   "away": "gb-eng-manchester-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Elland Road",
+     "ar": "ملعب إيلاند رود"
+    },
+    "city": {
+     "en": "Leeds",
+     "ar": "ليدز"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gA-nt-sa-nt-ps",
@@ -56607,6 +57049,40 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r20-gb-eng-manchester-united-gb-eng-newcastle-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-07T20:00:00Z",
+   "timeConfirmed": false,
+   "home": "gb-eng-manchester-united",
+   "away": "gb-eng-newcastle-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Old Trafford",
+     "ar": "ملعب أولد ترافورد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "asian-cup",

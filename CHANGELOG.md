@@ -5812,3 +5812,20 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r14-de-bayern-munich-de-werder-bremen 2-0 FT
   - ✓ result serie-a-2026-27-regular-r16-it-lecce-it-inter-milan 1-5 FT
+
+## 2026-12-19 (2026-12-19T01:45:34Z)
+- 14 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-bournemouth-gb-eng-aston-villa added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-chelsea-gb-eng-newcastle-united added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-manchester-city-gb-eng-tottenham-hotspur added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-arsenal-gb-eng-brentford added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-brighton-gb-eng-bournemouth added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-everton-gb-eng-aston-villa added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-nottingham-forest-gb-eng-hull-city added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-sunderland-gb-eng-liverpool added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-crystal-palace-gb-eng-chelsea added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-fulham-gb-eng-tottenham-hotspur added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-ipswich-town-gb-eng-coventry-city added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-leeds-united-gb-eng-manchester-city added
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-manchester-united-gb-eng-newcastle-united added
