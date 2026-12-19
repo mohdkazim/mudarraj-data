@@ -1,6 +1,6 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T16:37:07.797Z",
+ "generatedAt": "2026-12-19T17:43:00.416Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
@@ -86741,7 +86741,11 @@
    "status": "FT",
    "score": {
     "home": 4,
-    "away": 0
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -86756,9 +86760,37 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/team/sevilla-135",
-    "https://www.skysports.com/football/sevilla-vs-racing-santander/table/563092"
+    "https://www.skysports.com/football/sevilla-vs-racing-santander/table/563092",
+    "https://www.365scores.com/pt/football/match/laliga-11/racing-santander-sevilla-135-137-11"
    ],
    "updatedAt": "2026-12-19T15:37:13.214Z",
+   "goals": [
+    {
+     "minute": 14,
+     "side": "home",
+     "player": "Robbie Ure",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "home",
+     "player": "Ruben Vargas",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Giorgi Kochorashvili",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 3,
+     "side": "home",
+     "player": "Marc Scuri",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {

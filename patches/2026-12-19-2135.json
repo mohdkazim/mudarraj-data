@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-19T17:35:24Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "laliga-2026-27-regular-r17-es-sevilla-es-racing-santander",
+      "status": "FT",
+      "score": [4, 0],
+      "ht": [2, 0],
+      "goals": [
+        { "minute": 14, "side": "home", "player": "Robbie Ure", "type": "goal" },
+        { "minute": 34, "side": "home", "player": "Ruben Vargas", "type": "goal" },
+        { "minute": 83, "side": "home", "player": "Giorgi Kochorashvili", "type": "goal" },
+        { "minute": 90, "extra": 3, "side": "home", "player": "Marc Scuri", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/pt/football/match/laliga-11/racing-santander-sevilla-135-137-11"]
+    }
+  ],
+  "unconfirmed": []
+}
