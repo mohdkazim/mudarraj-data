@@ -5867,3 +5867,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-20 (2026-12-19T21:35:00Z)
 - 0 change(s) applied, 0 rejected, 3 waiting for a second source
+
+## 2026-12-20 (2026-12-19T22:35:00Z)
+- 2 change(s) applied, 0 rejected, 3 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r16-it-roma-it-juventus 0-3 FT
+  - ✓ result laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad 3-0 FT

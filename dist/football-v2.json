@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T21:37:55.909Z",
+ "generatedAt": "2026-12-19T22:43:39.682Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1278,
+  "results": 1280,
   "pending": 3
  },
  "teams": [
@@ -87556,8 +87556,11 @@
    "away": "it-juventus",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Stadio Olimpico",
@@ -87570,8 +87573,29 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=37"
+    "https://www.365scores.com/it/news/serie-a/roma-juventus-0-3-cronaca-kolo-muani-woltemade-conceicao/"
    ],
+   "goals": [
+    {
+     "minute": 18,
+     "side": "away",
+     "player": "Randal Kolo Muani",
+     "type": "goal"
+    },
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Nick Woltemade",
+     "type": "penalty"
+    },
+    {
+     "minute": 79,
+     "side": "away",
+     "player": "Francisco Conceição",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T22:43:39.516Z",
    "venueFrom": "home-ground"
   },
   {
@@ -87590,8 +87614,15 @@
    "away": "es-real-sociedad",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Spotify Camp Nou",
@@ -87604,8 +87635,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/football/match/laliga-11/fc-barcelona-real-sociedad-132-154-11"
    ],
+   "updatedAt": "2026-12-19T22:43:39.516Z",
    "venueFrom": "home-ground"
   },
   {

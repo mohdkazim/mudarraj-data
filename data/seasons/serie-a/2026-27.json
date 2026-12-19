@@ -7348,13 +7348,37 @@
    "away": "it-juventus",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/roma-juventus-0-3-cronaca-kolo-muani-woltemade-conceicao/"
+   ],
+   "goals": [
+    {
+     "minute": 18,
+     "side": "away",
+     "player": "Randal Kolo Muani",
+     "type": "goal"
+    },
+    {
+     "minute": 42,
+     "side": "away",
+     "player": "Nick Woltemade",
+     "type": "penalty"
+    },
+    {
+     "minute": 79,
+     "side": "away",
+     "player": "Francisco Conceição",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T22:43:39.516Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-fiorentina-it-bologna",

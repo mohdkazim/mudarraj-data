@@ -8143,13 +8143,21 @@
    "away": "es-real-sociedad",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/football/match/laliga-11/fc-barcelona-real-sociedad-132-154-11"
+   ],
+   "updatedAt": "2026-12-19T22:43:39.516Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-rayo-vallecano-es-malaga",

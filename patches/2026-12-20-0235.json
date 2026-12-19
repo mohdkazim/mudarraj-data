@@ -1,0 +1,15 @@
+{
+  "run": "2026-12-19T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r16-it-roma-it-juventus", "status": "FT", "score": [0,3],
+      "goals": [
+        { "minute": 18, "side": "away", "player": "Randal Kolo Muani", "type": "goal" },
+        { "minute": 42, "side": "away", "player": "Nick Woltemade", "type": "penalty" },
+        { "minute": 79, "side": "away", "player": "Francisco Conceição", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/roma-juventus-0-3-cronaca-kolo-muani-woltemade-conceicao/"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad", "status": "FT", "score": [3,0], "ht": [2,0],
+      "sources": ["https://www.365scores.com/football/match/laliga-11/fc-barcelona-real-sociedad-132-154-11"] }
+  ],
+  "unconfirmed": []
+}

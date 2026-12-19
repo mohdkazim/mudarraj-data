@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T21:37:55.909Z",
+ "generatedAt": "2026-12-19T22:43:39.682Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 933,
-  "results": 753,
+  "results": 754,
   "pending": 3
  },
  "teams": [
@@ -55611,8 +55611,15 @@
    "away": "es-real-sociedad",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Spotify Camp Nou",
@@ -55625,8 +55632,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/football/match/laliga-11/fc-barcelona-real-sociedad-132-154-11"
    ],
+   "updatedAt": "2026-12-19T22:43:39.516Z",
    "venueFrom": "home-ground"
   },
   {
