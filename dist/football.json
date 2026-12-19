@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T01:45:34.836Z",
+ "generatedAt": "2026-12-19T15:37:13.340Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 933,
-  "results": 748,
+  "results": 750,
   "pending": 0
  },
  "teams": [
@@ -55230,8 +55230,11 @@
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Gtech Community Stadium",
@@ -55244,8 +55247,43 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
+    "https://www.skysports.com/football/brentford-vs-newcastle-united/4746119379290857232",
+    "https://www.arabnews.com/football/newcastle-run-riot-after-brentfords-kelleher-sees-red-3017083"
    ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Dango Ouattara",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Harvey Barnes",
+     "type": "goal"
+    },
+    {
+     "minute": 47,
+     "side": "away",
+     "player": "Joelinton",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Harvey Barnes",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "away",
+     "player": "Matías Fernández-Pardo",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T15:37:13.214Z",
    "venueFrom": "home-ground"
   },
   {
@@ -55264,8 +55302,11 @@
    "away": "es-racing-santander",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Ramón Sánchez-Pizjuán",
@@ -55278,8 +55319,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/en-us/football/team/sevilla-135",
+    "https://www.skysports.com/football/sevilla-vs-racing-santander/table/563092"
    ],
+   "updatedAt": "2026-12-19T15:37:13.214Z",
    "venueFrom": "home-ground"
   },
   {

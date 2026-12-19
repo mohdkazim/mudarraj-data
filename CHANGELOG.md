@@ -5829,3 +5829,8 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture epl-2026-27-regular-r20-gb-eng-ipswich-town-gb-eng-coventry-city added
   - ✓ fixture epl-2026-27-regular-r20-gb-eng-leeds-united-gb-eng-manchester-city added
   - ✓ fixture epl-2026-27-regular-r20-gb-eng-manchester-united-gb-eng-newcastle-united added
+
+## 2026-12-19 (2026-12-19T15:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r16-gb-eng-brentford-gb-eng-newcastle-united 1-4 FT
+  - ✓ result laliga-2026-27-regular-r17-es-sevilla-es-racing-santander 4-0 FT

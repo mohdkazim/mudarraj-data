@@ -1,0 +1,34 @@
+{
+  "run": "2026-12-19T15:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "epl-2026-27-regular-r16-gb-eng-brentford-gb-eng-newcastle-united",
+      "status": "FT",
+      "score": [1, 4],
+      "goals": [
+        { "minute": 4, "side": "home", "player": "Dango Ouattara", "type": "goal" },
+        { "minute": 34, "side": "away", "player": "Harvey Barnes", "type": "goal" },
+        { "minute": 47, "side": "away", "player": "Joelinton", "type": "goal" },
+        { "minute": 51, "side": "away", "player": "Harvey Barnes", "type": "goal" },
+        { "minute": 57, "side": "away", "player": "Matías Fernández-Pardo", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
+        "https://www.skysports.com/football/brentford-vs-newcastle-united/4746119379290857232",
+        "https://www.arabnews.com/football/newcastle-run-riot-after-brentfords-kelleher-sees-red-3017083"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "laliga-2026-27-regular-r17-es-sevilla-es-racing-santander",
+      "status": "FT",
+      "score": [4, 0],
+      "sources": [
+        "https://www.365scores.com/en-us/football/team/sevilla-135",
+        "https://www.skysports.com/football/sevilla-vs-racing-santander/table/563092"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}

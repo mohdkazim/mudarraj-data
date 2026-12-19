@@ -8035,13 +8035,18 @@
    "away": "es-racing-santander",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/en-us/football/team/sevilla-135",
+    "https://www.skysports.com/football/sevilla-vs-racing-santander/table/563092"
+   ],
+   "updatedAt": "2026-12-19T15:37:13.214Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-valencia-es-espanyol",

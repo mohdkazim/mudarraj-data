@@ -7040,13 +7040,51 @@
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 4
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
+    "https://www.skysports.com/football/brentford-vs-newcastle-united/4746119379290857232",
+    "https://www.arabnews.com/football/newcastle-run-riot-after-brentfords-kelleher-sees-red-3017083"
+   ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Dango Ouattara",
+     "type": "goal"
+    },
+    {
+     "minute": 34,
+     "side": "away",
+     "player": "Harvey Barnes",
+     "type": "goal"
+    },
+    {
+     "minute": 47,
+     "side": "away",
+     "player": "Joelinton",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Harvey Barnes",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "away",
+     "player": "Matías Fernández-Pardo",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-19T15:37:13.214Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-bournemouth-gb-eng-coventry-city",
