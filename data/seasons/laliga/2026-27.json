@@ -8121,13 +8121,18 @@
    "away": "es-villarreal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/villarreal-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-20T01:44:00.849Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad",

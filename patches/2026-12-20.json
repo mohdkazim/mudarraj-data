@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-20T01:50:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-bournemouth-gb-eng-coventry-city", "status": "FT", "score": [1,1], "ht": [1,0],
+      "goals": [
+        { "minute": 45, "extra": 1, "side": "home", "player": "Antonio Silva", "type": "goal" },
+        { "minute": 89, "side": "away", "player": "Tatsuhiro Sakamoto", "type": "goal" }
+      ],
+      "sources": ["https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D8%B6%D8%AF-%D9%83%D9%88%D9%81%D9%8A%D9%86%D8%AA%D8%B1%D9%8A-%D8%B3%D9%8A%D8%AA%D9%8A/l5fC1bGWewZV9XvFHfH_9",
+                  "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595"] },
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham", "status": "FT", "score": [3,0],
+      "sources": ["https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%81%D8%B1%D9%8A%D9%82/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF/48gk2hpqtsl6p9sx9kjhaydq4",
+                  "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-osasuna-es-villarreal", "status": "FT", "score": [1,3],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results", "https://www.skysports.com/villarreal-scores-fixtures"] }
+  ],
+  "unconfirmed": []
+}

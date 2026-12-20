@@ -7100,13 +7100,37 @@
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D8%B6%D8%AF-%D9%83%D9%88%D9%81%D9%8A%D9%86%D8%AA%D8%B1%D9%8A-%D8%B3%D9%8A%D8%AA%D9%8A/l5fC1bGWewZV9XvFHfH_9",
+    "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595"
+   ],
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "home",
+     "player": "Antonio Silva",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Tatsuhiro Sakamoto",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T01:44:00.849Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham",
@@ -7122,13 +7146,18 @@
    "away": "gb-eng-fulham",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%81%D8%B1%D9%8A%D9%82/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF/48gk2hpqtsl6p9sx9kjhaydq4",
+    "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league"
+   ],
+   "updatedAt": "2026-12-20T01:44:00.849Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-manchester-city-gb-eng-hull-city",

@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-19T22:43:39.682Z",
+ "generatedAt": "2026-12-20T01:44:01.001Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1280,
-  "pending": 3
+  "results": 1283,
+  "pending": 0
  },
  "teams": [
   {
@@ -87153,8 +87153,15 @@
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Vitality Stadium",
@@ -87167,8 +87174,25 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D8%B6%D8%AF-%D9%83%D9%88%D9%81%D9%8A%D9%86%D8%AA%D8%B1%D9%8A-%D8%B3%D9%8A%D8%AA%D9%8A/l5fC1bGWewZV9XvFHfH_9",
+    "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595"
    ],
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "home",
+     "player": "Antonio Silva",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Tatsuhiro Sakamoto",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T01:44:00.849Z",
    "venueFrom": "home-ground"
   },
   {
@@ -87187,8 +87211,11 @@
    "away": "gb-eng-fulham",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Elland Road",
@@ -87201,8 +87228,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%81%D8%B1%D9%8A%D9%82/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF/48gk2hpqtsl6p9sx9kjhaydq4",
+    "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league"
    ],
+   "updatedAt": "2026-12-20T01:44:00.849Z",
    "venueFrom": "home-ground"
   },
   {
@@ -87522,8 +87551,11 @@
    "away": "es-villarreal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "El Sadar",
@@ -87536,8 +87568,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/villarreal-scores-fixtures"
    ],
+   "updatedAt": "2026-12-20T01:44:00.849Z",
    "venueFrom": "home-ground"
   },
   {
