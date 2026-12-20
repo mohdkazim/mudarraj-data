@@ -6706,14 +6706,43 @@
    "away": "de-vfb-stuttgart",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/sport-club-freiburg-vfb-stuttgart-match-report-highlights-matchday-14-40509",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker"
+   ],
+   "goals": [
+    {
+     "minute": 15,
+     "side": "home",
+     "player": "Yuito Suzuki",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "away",
+     "player": "Maximilian Mittelstädt",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "home",
+     "player": "Gotō",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T18:43:04.540Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-union-berlin-de-tsg-hoffenheim",

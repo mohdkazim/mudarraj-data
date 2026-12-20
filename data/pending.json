@@ -24,11 +24,19 @@
   "seen": "2026-12-20T17:35:00Z"
  },
  {
-  "match": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart",
-  "claim": "2-1",
+  "match": "epl-2026-27-regular-r16-gb-eng-arsenal-gb-eng-manchester-united",
+  "claim": "3-2",
   "sources": [
-   "https://www.skysports.com/football-scores-fixtures/2026-12-20"
+   "https://www.skysports.com/football-scores-fixtures"
   ],
-  "seen": "2026-12-20T17:35:00Z"
+  "seen": "2026-12-20T18:35:00Z"
+ },
+ {
+  "match": "laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid",
+  "claim": "0-2",
+  "sources": [
+   "https://www.skysports.com/football-scores-fixtures"
+  ],
+  "seen": "2026-12-20T18:35:00Z"
  }
 ]
