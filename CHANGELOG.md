@@ -5898,3 +5898,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-20 (2026-12-20T18:35:00Z)
 - 1 change(s) applied, 0 rejected, 5 waiting for a second source
   - ✓ result bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart 2-1 FT
+
+## 2026-12-20 (2026-12-20T19:35:00Z)
+- 1 change(s) applied, 0 rejected, 6 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r16-it-genoa-it-udinese 0-2 FT

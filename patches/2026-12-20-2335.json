@@ -1,0 +1,14 @@
+{
+  "run": "2026-12-20T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r16-it-genoa-it-udinese", "status": "FT", "score": [0,2], "ht": [0,0],
+      "goals": [
+        { "minute": 68, "side": "away", "player": "Oier Zarraga", "type": "goal" },
+        { "minute": 77, "side": "away", "player": "Idrissa Gueye", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/genoa-udinese-0-2-zarraga-e-gueye-firmano-il-colpo-al-ferraris/"] }
+  ],
+  "unconfirmed": [
+    { "match": "saudi-super-cup-2026-27-sf-sa-al-nassr-sa-al-kholood", "claim": "2-0", "sources": ["https://sabq.org/article/m47u52p"] }
+  ]
+}

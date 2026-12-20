@@ -7509,13 +7509,35 @@
    "away": "it-udinese",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/genoa-udinese-0-2-zarraga-e-gueye-firmano-il-colpo-al-ferraris/"
+   ],
+   "goals": [
+    {
+     "minute": 68,
+     "side": "away",
+     "player": "Oier Zarraga",
+     "type": "goal"
+    },
+    {
+     "minute": 77,
+     "side": "away",
+     "player": "Idrissa Gueye",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T19:42:56.884Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-atalanta-it-napoli",
