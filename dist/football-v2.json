@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-20T16:37:18.718Z",
+ "generatedAt": "2026-12-20T17:38:07.376Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1286,
-  "pending": 2
+  "results": 1287,
+  "pending": 4
  },
  "teams": [
   {
@@ -87873,8 +87873,11 @@
    "away": "it-cagliari",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Stadio Olimpico Grande Torino",
@@ -87887,8 +87890,17 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
+    "https://www.365scores.com/it/news/serie-a/torino-cagliari-1-0-mandragora-dal-dischetto-decide-la-sfida/"
    ],
+   "goals": [
+    {
+     "minute": 31,
+     "side": "home",
+     "player": "Rolando Mandragora",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-20T17:38:07.221Z",
    "venueFrom": "home-ground"
   },
   {

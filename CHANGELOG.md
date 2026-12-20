@@ -5890,3 +5890,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-20 (2026-12-20T16:35:00Z)
 - 1 change(s) applied, 0 rejected, 2 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r16-it-venezia-it-monza 1-2 FT
+
+## 2026-12-20 (2026-12-20T17:35:00Z)
+- 1 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r16-it-torino-it-cagliari 1-0 FT

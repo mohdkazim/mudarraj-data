@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-20T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "serie-a-2026-27-regular-r16-it-torino-it-cagliari", "status": "FT", "score": [1,0],
+      "goals": [
+        { "minute": 31, "side": "home", "player": "Rolando Mandragora", "type": "penalty" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/torino-cagliari-1-0-mandragora-dal-dischetto-decide-la-sfida/"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r16-gb-eng-sunderland-gb-eng-crystal-palace", "claim": "2-2",
+      "sources": ["https://www.skysports.com/football/news/13623825/sunderland-2-2-crystal-palace-kevin-danso-scores-last-gasp-equaliser-as-eagles-fail-to-hold-on-to-another-lead"] },
+    { "match": "bundesliga-2026-27-regular-r14-de-sc-freiburg-de-vfb-stuttgart", "claim": "2-1",
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-20"] }
+  ]
+}

@@ -7424,13 +7424,25 @@
    "away": "it-cagliari",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/torino-cagliari-1-0-mandragora-dal-dischetto-decide-la-sfida/"
+   ],
+   "goals": [
+    {
+     "minute": 31,
+     "side": "home",
+     "player": "Rolando Mandragora",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-20T17:38:07.221Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-venezia-it-monza",
