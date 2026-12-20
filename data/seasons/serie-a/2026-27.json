@@ -7446,13 +7446,42 @@
    "away": "it-monza",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/venezia-monza-1-2-akinsanmiro-e-varela-ribaltano-adams/",
+    "https://www.365scores.com/football/match/serie-a-17/monza-venezia-293-308-17"
+   ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Akor Adams",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "away",
+     "player": "Ebenezer Akinsanmiro",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Gustavo Varela",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T16:37:18.492Z"
   },
   {
    "id": "serie-a-2026-27-regular-r16-it-genoa-it-udinese",

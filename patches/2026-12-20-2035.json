@@ -1,0 +1,25 @@
+{
+  "run": "2026-12-20T16:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "serie-a-2026-27-regular-r16-it-venezia-it-monza",
+      "status": "FT",
+      "score": [1, 2],
+      "ht": [1, 1],
+      "goals": [
+        { "minute": 21, "side": "home", "player": "Akor Adams", "type": "goal" },
+        { "minute": 28, "side": "away", "player": "Ebenezer Akinsanmiro", "type": "goal" },
+        { "minute": 63, "side": "away", "player": "Gustavo Varela", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.365scores.com/it/news/serie-a/venezia-monza-1-2-akinsanmiro-e-varela-ribaltano-adams/",
+        "https://www.365scores.com/football/match/serie-a-17/monza-venezia-293-308-17"
+      ]
+    }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r16-gb-eng-nottingham-forest-gb-eng-everton", "claim": "2-1", "sources": ["https://www.skysports.com/football/news/13623824/nottingham-forest-2-1-everton-dan-ndoye-and-liam-delap-goals-see-forest-leapfrog-toffees-despite-late-scares"] },
+    { "match": "epl-2026-27-regular-r16-gb-eng-brighton-gb-eng-ipswich-town", "claim": "4-0", "sources": ["https://skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597"] }
+  ]
+}

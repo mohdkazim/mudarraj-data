@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-20T15:37:29.268Z",
+ "generatedAt": "2026-12-20T16:37:18.718Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1285,
-  "pending": 0
+  "results": 1286,
+  "pending": 2
  },
  "teams": [
   {
@@ -87907,8 +87907,15 @@
    "away": "it-monza",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Pier Luigi Penzo",
@@ -87921,8 +87928,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
+    "https://www.365scores.com/it/news/serie-a/venezia-monza-1-2-akinsanmiro-e-varela-ribaltano-adams/",
+    "https://www.365scores.com/football/match/serie-a-17/monza-venezia-293-308-17"
    ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "Akor Adams",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "away",
+     "player": "Ebenezer Akinsanmiro",
+     "type": "goal"
+    },
+    {
+     "minute": 63,
+     "side": "away",
+     "player": "Gustavo Varela",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T16:37:18.492Z",
    "venueFrom": "home-ground"
   },
   {
