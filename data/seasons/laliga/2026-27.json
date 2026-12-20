@@ -8178,13 +8178,18 @@
    "away": "es-malaga",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.365scores.com/football/league/laliga-11",
+    "https://www.skysports.com/rayo-vallecano"
+   ],
+   "updatedAt": "2026-12-20T15:37:29.101Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid",

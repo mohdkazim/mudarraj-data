@@ -5882,3 +5882,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-20 (2026-12-20T13:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result serie-a-2026-27-regular-r16-it-fiorentina-it-bologna 1-3 FT
+
+## 2026-12-20 (2026-12-20T15:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result laliga-2026-27-regular-r17-es-rayo-vallecano-es-malaga 3-2 FT

@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-20T13:37:10.200Z",
+ "generatedAt": "2026-12-20T15:37:29.268Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 933,
-  "results": 757,
+  "results": 758,
   "pending": 0
  },
  "teams": [
@@ -55687,8 +55687,11 @@
    "away": "es-malaga",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Estadio de Vallecas",
@@ -55701,8 +55704,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/football/league/laliga-11",
+    "https://www.skysports.com/rayo-vallecano"
    ],
+   "updatedAt": "2026-12-20T15:37:29.101Z",
    "venueFrom": "home-ground"
   },
   {
