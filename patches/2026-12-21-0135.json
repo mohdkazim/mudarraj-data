@@ -1,0 +1,40 @@
+{
+  "run": "2026-12-20T21:35:00Z",
+  "changes": [
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-union-berlin-de-tsg-hoffenheim", "status": "FT", "score": [1,5], "ht": [0,3],
+      "goals": [
+        { "minute": 7, "side": "away", "player": "Adam Daghim", "type": "goal" },
+        { "minute": 14, "side": "away", "player": "Adam Hložek", "type": "goal" },
+        { "minute": 43, "side": "away", "player": "Adam Daghim", "type": "goal" },
+        { "minute": 64, "side": "away", "player": "Vladimír Coufal", "type": "goal" },
+        { "minute": 79, "side": "home", "player": "Leopold Querfeld", "type": "goal" },
+        { "minute": 90, "side": "away", "player": "Valentin Lässig", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/union-berlin-hoffenheim-match-report-highlights-matchday-14-40513"] },
+    { "op": "result", "match": "bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach", "status": "FT", "score": [2,1], "ht": [1,0],
+      "goals": [
+        { "minute": 30, "side": "home", "player": "Hee Chan Hwang", "type": "goal" },
+        { "minute": 50, "side": "away", "player": "Tim Kleindienst", "type": "goal" },
+        { "minute": 90, "extra": 4, "side": "home", "player": "Mertcan Ayhan", "type": "goal" }
+      ],
+      "sources": ["https://www.bundesliga.com/en/bundesliga/news/schalke-borussia-monchengladbach-match-report-highlights-matchday-14-40515"] },
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-brighton-gb-eng-ipswich-town", "status": "FT", "score": [4,0],
+      "goals": [
+        { "minute": 36, "side": "home", "player": "D Gómez", "type": "goal" },
+        { "minute": 59, "side": "home", "player": "D Gómez", "type": "goal" },
+        { "minute": 68, "side": "home", "player": "P Groß", "type": "goal" },
+        { "minute": 82, "side": "home", "player": "Y Minteh", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597"] },
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-arsenal-gb-eng-manchester-united", "status": "FT", "score": [3,2], "ht": [2,1],
+      "goals": [
+        { "minute": 7, "side": "home", "player": "C Tzolis", "type": "goal" },
+        { "minute": 32, "side": "home", "player": "P Hincapié", "type": "goal" },
+        { "minute": 45, "extra": 4, "side": "away", "player": "Bruno Fernandes", "type": "penalty" },
+        { "minute": 49, "side": "home", "player": "K Havertz", "type": "goal" },
+        { "minute": 53, "side": "away", "player": "Bruno Fernandes", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594"] }
+  ],
+  "unconfirmed": []
+}

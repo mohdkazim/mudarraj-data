@@ -7255,9 +7255,36 @@
    "neutral": false,
    "sources": [
     "https://skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597",
-    "https://www.365scores.com/en-uk/football/match/premier-league-7/arsenal-manchester-united-104-105-7"
+    "https://www.365scores.com/en-uk/football/match/premier-league-7/arsenal-manchester-united-104-105-7",
+    "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597"
    ],
-   "updatedAt": "2026-12-20T20:38:51.475Z"
+   "updatedAt": "2026-12-20T20:38:51.475Z",
+   "goals": [
+    {
+     "minute": 36,
+     "side": "home",
+     "player": "D Gómez",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "D Gómez",
+     "type": "goal"
+    },
+    {
+     "minute": 68,
+     "side": "home",
+     "player": "P Groß",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "home",
+     "player": "Y Minteh",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-nottingham-forest-gb-eng-everton",
@@ -7376,9 +7403,43 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-uk/football/match/premier-league-7/arsenal-manchester-united-104-105-7",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594"
    ],
-   "updatedAt": "2026-12-20T20:38:51.475Z"
+   "updatedAt": "2026-12-20T20:38:51.475Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "C Tzolis",
+     "type": "goal"
+    },
+    {
+     "minute": 32,
+     "side": "home",
+     "player": "P Hincapié",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "side": "away",
+     "player": "Bruno Fernandes",
+     "type": "penalty"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "K Havertz",
+     "type": "goal"
+    },
+    {
+     "minute": 53,
+     "side": "away",
+     "player": "Bruno Fernandes",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-chelsea-gb-eng-aston-villa",

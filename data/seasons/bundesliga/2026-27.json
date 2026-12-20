@@ -6758,14 +6758,59 @@
    "away": "de-tsg-hoffenheim",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 5,
+    "ht": [
+     0,
+     3
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/union-berlin-hoffenheim-match-report-highlights-matchday-14-40513"
+   ],
+   "goals": [
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "Adam Daghim",
+     "type": "goal"
+    },
+    {
+     "minute": 14,
+     "side": "away",
+     "player": "Adam Hložek",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Adam Daghim",
+     "type": "goal"
+    },
+    {
+     "minute": 64,
+     "side": "away",
+     "player": "Vladimír Coufal",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "home",
+     "player": "Leopold Querfeld",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Valentin Lässig",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T21:41:53.394Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach",
@@ -6781,14 +6826,42 @@
    "away": "de-borussia-monchengladbach",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=37",
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14"
-   ]
+    "https://www.bundesliga.com/en/bundesliga/news/schalke-borussia-monchengladbach-match-report-highlights-matchday-14-40515"
+   ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Hee Chan Hwang",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "Tim Kleindienst",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "home",
+     "player": "Mertcan Ayhan",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T21:41:53.394Z"
   },
   {
    "id": "bundesliga-2026-27-regular-r15-de-borussia-dortmund-de-mainz-05",

@@ -5912,3 +5912,10 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid 0-2 FT
   - ✓ result laliga-2026-27-regular-r17-es-alaves-es-elche 2-0 FT
   - ✓ result laliga-2026-27-regular-r17-es-getafe-es-levante 1-0 FT
+
+## 2026-12-21 (2026-12-20T21:35:00Z)
+- 4 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result bundesliga-2026-27-regular-r14-de-union-berlin-de-tsg-hoffenheim 1-5 FT
+  - ✓ result bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach 2-1 FT
+  - ✓ result epl-2026-27-regular-r16-gb-eng-brighton-gb-eng-ipswich-town added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r16-gb-eng-arsenal-gb-eng-manchester-united added scorers to the confirmed result
