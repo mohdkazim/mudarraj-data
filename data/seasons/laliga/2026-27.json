@@ -8205,13 +8205,18 @@
    "away": "es-atletico-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-alaves-es-elche",
@@ -8227,13 +8232,17 @@
    "away": "es-elche",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-getafe-es-levante",
@@ -8249,13 +8258,17 @@
    "away": "es-levante",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
-   ]
+    "https://www.laliga.com/en-GB/laliga-easports/results"
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid",

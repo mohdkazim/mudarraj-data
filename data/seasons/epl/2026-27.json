@@ -7246,13 +7246,18 @@
    "away": "gb-eng-ipswich-town",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597",
+    "https://www.365scores.com/en-uk/football/match/premier-league-7/arsenal-manchester-united-104-105-7"
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-nottingham-forest-gb-eng-everton",
@@ -7268,13 +7273,22 @@
    "away": "gb-eng-everton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/football/news/13623824/nottingham-forest-2-1-everton-dan-ndoye-and-liam-delap-goals-see-forest-leapfrog-toffees-despite-late-scares",
+    "https://www.365scores.com/en-us/football/match/premier-league-7/crystal-palace-sunderland-10-117-7"
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-sunderland-gb-eng-crystal-palace",
@@ -7290,13 +7304,50 @@
    "away": "gb-eng-crystal-palace",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     0,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.365scores.com/en-us/football/match/premier-league-7/crystal-palace-sunderland-10-117-7",
+    "https://www.skysports.com/football/news/13623825/sunderland-2-2-crystal-palace-kevin-danso-scores-last-gasp-equaliser-as-eagles-fail-to-hold-on-to-another-lead"
+   ],
+   "goals": [
+    {
+     "minute": 18,
+     "side": "away",
+     "player": "Darío Osorio",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 3,
+     "side": "away",
+     "player": "Darío Osorio",
+     "type": "goal"
+    },
+    {
+     "minute": 54,
+     "side": "home",
+     "player": "Nordi Mukiele",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Kevin Danso",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-arsenal-gb-eng-manchester-united",
@@ -7312,13 +7363,22 @@
    "away": "gb-eng-manchester-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 2,
+    "ht": [
+     2,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.365scores.com/en-uk/football/match/premier-league-7/arsenal-manchester-united-104-105-7",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "updatedAt": "2026-12-20T20:38:51.475Z"
   },
   {
    "id": "epl-2026-27-regular-r16-gb-eng-chelsea-gb-eng-aston-villa",
