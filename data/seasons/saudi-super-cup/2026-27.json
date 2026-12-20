@@ -66,8 +66,11 @@
    "away": "sa-al-kholood",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Jaber Al-Ahmad International Stadium",
@@ -80,12 +83,24 @@
    },
    "neutral": true,
    "sources": [
-    "https://www.alyaum.com/ampArticle/6687243",
-    "https://kuwaittimes.com/article/51637/sports/football/saudi-super-cup-draw-sets-al-nassr-al-ahli-on-semifinal-collision-course-in-kuwait/",
-    "https://spa.gov.sa/N2701368",
-    "https://www.365scores.com/en-us/football/league/super-cup-6164",
-    "https://sabq.org/article/8qtzusb"
-   ]
+    "https://sabq.org/article/m47u52p",
+    "https://www.okaz.com.sa/sport/na/2281746"
+   ],
+   "goals": [
+    {
+     "minute": 35,
+     "side": "home",
+     "player": "João Félix",
+     "type": "goal"
+    },
+    {
+     "minute": 38,
+     "side": "home",
+     "player": "Sadio Mané",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-20T22:42:03.691Z"
   },
   {
    "id": "saudi-super-cup-2026-27-final-tbd-tbd",

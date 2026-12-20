@@ -5919,3 +5919,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result bundesliga-2026-27-regular-r14-de-schalke-04-de-borussia-monchengladbach 2-1 FT
   - ✓ result epl-2026-27-regular-r16-gb-eng-brighton-gb-eng-ipswich-town added scorers to the confirmed result
   - ✓ result epl-2026-27-regular-r16-gb-eng-arsenal-gb-eng-manchester-united added scorers to the confirmed result
+
+## 2026-12-21 (2026-12-20T22:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-super-cup-2026-27-sf-sa-al-nassr-sa-al-kholood 2-0 FT
