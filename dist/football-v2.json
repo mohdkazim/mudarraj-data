@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-20T01:44:01.001Z",
+ "generatedAt": "2026-12-20T13:37:10.200Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1283,
+  "results": 1284,
   "pending": 0
  },
  "teams": [
@@ -87690,8 +87690,15 @@
    "away": "it-bologna",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Stadio Artemio Franchi",
@@ -87704,8 +87711,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
+    "https://www.365scores.com/football/match/serie-a-17/bologna-fiorentina-228-245-17"
    ],
+   "updatedAt": "2026-12-20T13:37:10.049Z",
    "venueFrom": "home-ground"
   },
   {

@@ -5878,3 +5878,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r16-gb-eng-bournemouth-gb-eng-coventry-city 1-1 FT
   - ✓ result epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham 3-0 FT
   - ✓ result laliga-2026-27-regular-r17-es-osasuna-es-villarreal 1-3 FT
+
+## 2026-12-20 (2026-12-20T13:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r16-it-fiorentina-it-bologna 1-3 FT
