@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-20T22:42:03.821Z",
+ "generatedAt": "2026-12-21T01:44:56.813Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 933,
-  "results": 765,
+  "results": 766,
   "pending": 0
  },
  "teams": [
@@ -55449,9 +55449,31 @@
    "neutral": false,
    "sources": [
     "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%81%D8%B1%D9%8A%D9%82/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF/48gk2hpqtsl6p9sx9kjhaydq4",
-    "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league"
+    "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league",
+    "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599"
    ],
    "updatedAt": "2026-12-20T01:44:00.849Z",
+   "goals": [
+    {
+     "minute": 78,
+     "side": "home",
+     "player": "Dominic Calvert-Lewin",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "home",
+     "player": "D James",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Dominic Calvert-Lewin",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -55585,9 +55607,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://365scores.com/pt-br/news/magazine/liverpool-vence-tottenham-aproxima-disputa-lideranca-premier-league"
+    "https://365scores.com/pt-br/news/magazine/liverpool-vence-tottenham-aproxima-disputa-lideranca-premier-league",
+    "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
    ],
    "updatedAt": "2026-12-19T20:39:36.377Z",
+   "goals": [
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "Cody Gakpo",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "away",
+     "player": "James Maddison",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Cody Gakpo",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -55666,9 +55709,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/football/match/laliga-11/fc-barcelona-real-sociedad-132-154-11"
+    "https://www.365scores.com/football/match/laliga-11/fc-barcelona-real-sociedad-132-154-11",
+    "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17"
    ],
    "updatedAt": "2026-12-19T22:43:39.516Z",
+   "goals": [
+    {
+     "minute": 1,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "João Cancelo",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -55814,9 +55878,30 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football/news/13623824/nottingham-forest-2-1-everton-dan-ndoye-and-liam-delap-goals-see-forest-leapfrog-toffees-despite-late-scares",
-    "https://www.365scores.com/en-us/football/match/premier-league-7/crystal-palace-sunderland-10-117-7"
+    "https://www.365scores.com/en-us/football/match/premier-league-7/crystal-palace-sunderland-10-117-7",
+    "https://www.skysports.com/football/nottingham-forest-vs-everton/report/559602"
    ],
    "updatedAt": "2026-12-20T20:38:51.475Z",
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Dan Ndoye",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Liam Delap",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "away",
+     "player": "Harrison Armstrong",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -56098,8 +56183,11 @@
    "away": "es-real-madrid",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Abanca-Riazor",
@@ -56112,8 +56200,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.365scores.com/es/news/puntajes-madrid-vs-deportivo-laliga/",
+    "https://www.365scores.com/es/news/posiciones-real-madrid-laliga-fecha-17/"
    ],
+   "updatedAt": "2026-12-21T01:44:56.680Z",
    "venueFrom": "home-ground"
   },
   {

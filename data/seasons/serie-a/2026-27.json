@@ -7553,13 +7553,47 @@
    "away": "it-napoli",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     2
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261220&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/atalanta-napoli-2-2-krstovic-risponde-a-mctominay-e-hojlund/"
+   ],
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Rasmus Höjlund",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Franck Kessié",
+     "type": "penalty"
+    },
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "Scott McTominay",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Nikola Krstovic",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-21T01:44:56.680Z"
   },
   {
    "id": "serie-a-2026-27-regular-r17-it-cagliari-it-genoa",

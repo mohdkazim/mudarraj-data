@@ -1,0 +1,306 @@
+{
+ "run": "2026-12-21T02:15:00Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "serie-a-2026-27-regular-r16-it-atalanta-it-napoli",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "ht": [
+    1,
+    2
+   ],
+   "goals": [
+    {
+     "minute": 15,
+     "side": "away",
+     "player": "Rasmus Höjlund",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "home",
+     "player": "Franck Kessié",
+     "type": "penalty"
+    },
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "Scott McTominay",
+     "type": "goal"
+    },
+    {
+     "minute": 65,
+     "side": "home",
+     "player": "Nikola Krstovic",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.365scores.com/it/news/serie-a/atalanta-napoli-2-2-krstovic-risponde-a-mctominay-e-hojlund/"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid",
+   "status": "FT",
+   "score": [
+    0,
+    3
+   ],
+   "sources": [
+    "https://www.365scores.com/es/news/puntajes-madrid-vs-deportivo-laliga/",
+    "https://www.365scores.com/es/news/posiciones-real-madrid-laliga-fecha-17/"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r16-gb-eng-liverpool-gb-eng-tottenham-hotspur",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 37,
+     "side": "home",
+     "player": "Cody Gakpo",
+     "type": "goal"
+    },
+    {
+     "minute": 55,
+     "side": "away",
+     "player": "James Maddison",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "home",
+     "player": "Cody Gakpo",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r16-gb-eng-nottingham-forest-gb-eng-everton",
+   "status": "FT",
+   "score": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Dan Ndoye",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "Liam Delap",
+     "type": "goal"
+    },
+    {
+     "minute": 75,
+     "side": "away",
+     "player": "Harrison Armstrong",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/nottingham-forest-vs-everton/report/559602"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham",
+   "status": "FT",
+   "score": [
+    3,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 78,
+     "side": "home",
+     "player": "Dominic Calvert-Lewin",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "home",
+     "player": "D James",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "home",
+     "player": "Dominic Calvert-Lewin",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599"
+   ]
+  },
+  {
+   "op": "result",
+   "match": "laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad",
+   "status": "FT",
+   "score": [
+    3,
+    0
+   ],
+   "ht": [
+    2,
+    0
+   ],
+   "goals": [
+    {
+     "minute": 1,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Raphinha",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "home",
+     "player": "João Cancelo",
+     "type": "goal"
+    }
+   ],
+   "sources": [
+    "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17"
+   ]
+  },
+  {
+   "op": "table-check",
+   "competition": "epl",
+   "season": "2026-27",
+   "table": "overall",
+   "asOf": "2026-12-20T17:42:00Z",
+   "rows": [
+    {
+     "team": "gb-eng-arsenal",
+     "played": 16,
+     "points": 37
+    },
+    {
+     "team": "gb-eng-manchester-city",
+     "played": 16,
+     "points": 31
+    },
+    {
+     "team": "gb-eng-brighton",
+     "played": 16,
+     "points": 30
+    },
+    {
+     "team": "gb-eng-liverpool",
+     "played": 16,
+     "points": 29
+    },
+    {
+     "team": "gb-eng-leeds-united",
+     "played": 16,
+     "points": 27
+    },
+    {
+     "team": "gb-eng-brentford",
+     "played": 16,
+     "points": 25
+    },
+    {
+     "team": "gb-eng-newcastle-united",
+     "played": 16,
+     "points": 25
+    },
+    {
+     "team": "gb-eng-hull-city",
+     "played": 16,
+     "points": 24
+    },
+    {
+     "team": "gb-eng-chelsea",
+     "played": 15,
+     "points": 23
+    },
+    {
+     "team": "gb-eng-bournemouth",
+     "played": 16,
+     "points": 23
+    },
+    {
+     "team": "gb-eng-aston-villa",
+     "played": 15,
+     "points": 22
+    },
+    {
+     "team": "gb-eng-tottenham-hotspur",
+     "played": 16,
+     "points": 20
+    },
+    {
+     "team": "gb-eng-nottingham-forest",
+     "played": 16,
+     "points": 18
+    },
+    {
+     "team": "gb-eng-everton",
+     "played": 16,
+     "points": 18
+    },
+    {
+     "team": "gb-eng-coventry-city",
+     "played": 16,
+     "points": 16
+    },
+    {
+     "team": "gb-eng-sunderland",
+     "played": 16,
+     "points": 14
+    },
+    {
+     "team": "gb-eng-fulham",
+     "played": 16,
+     "points": 13
+    },
+    {
+     "team": "gb-eng-crystal-palace",
+     "played": 16,
+     "points": 12
+    },
+    {
+     "team": "gb-eng-ipswich-town",
+     "played": 16,
+     "points": 12
+    },
+    {
+     "team": "gb-eng-manchester-united",
+     "played": 16,
+     "points": 11
+    }
+   ],
+   "sources": [
+    "https://www.skysports.com/premier-league-table"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}
