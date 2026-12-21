@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-21T19:37:49.536Z",
+ "generatedAt": "2026-12-21T20:37:22.895Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1302,
+  "results": 1303,
   "pending": 0
  },
  "teams": [
@@ -88759,8 +88759,15 @@
    "away": "sa-al-shabab",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 4,
+    "ht": [
+     2,
+     3
+    ]
+   },
    "venue": {
     "name": {
      "en": "King Abdullah Sports City Stadium",
@@ -88773,11 +88780,61 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261219&lang=en&region=us",
-    "https://www.spl.com.sa/news/spl-reschedules-three-rounds-to-support-national-team-s-gulf-cup-preps",
-    "https://www.spl.com.sa/en/news/spl-reschedules-three-fixtures-mw9",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27"
+    "https://sabq.org/article/7wwr9c6",
+    "https://www.okaz.com.sa/sport/na/2281909"
    ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "away",
+     "player": "Josh Brownhill",
+     "type": "goal"
+    },
+    {
+     "minute": 13,
+     "side": "home",
+     "player": "Steven Bergwijn",
+     "type": "goal"
+    },
+    {
+     "minute": 29,
+     "side": "away",
+     "player": "Yannick Carrasco",
+     "type": "penalty"
+    },
+    {
+     "minute": 32,
+     "side": "home",
+     "player": "Youssef En-Nesyri",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Roger Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 88,
+     "side": "home",
+     "player": "Saleh Al-Shehri",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Yannick Carrasco",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 4,
+     "side": "home",
+     "player": "George Ilenikhena",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-21T20:37:22.671Z",
    "venueFrom": "home-ground"
   },
   {

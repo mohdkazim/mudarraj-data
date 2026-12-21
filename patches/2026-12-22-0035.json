@@ -1,0 +1,27 @@
+{
+  "run": "2026-12-21T20:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "saudi-pro-league-2026-27-regular-r09-sa-al-ittihad-sa-al-shabab",
+      "status": "FT",
+      "score": [4, 4],
+      "ht": [2, 3],
+      "goals": [
+        { "minute": 4, "side": "away", "player": "Josh Brownhill", "type": "goal" },
+        { "minute": 13, "side": "home", "player": "Steven Bergwijn", "type": "goal" },
+        { "minute": 29, "side": "away", "player": "Yannick Carrasco", "type": "penalty" },
+        { "minute": 32, "side": "home", "player": "Youssef En-Nesyri", "type": "goal" },
+        { "minute": 44, "side": "away", "player": "Roger Martínez", "type": "goal" },
+        { "minute": 88, "side": "home", "player": "Saleh Al-Shehri", "type": "goal" },
+        { "minute": 90, "side": "away", "player": "Yannick Carrasco", "type": "goal" },
+        { "minute": 90, "extra": 4, "side": "home", "player": "George Ilenikhena", "type": "goal" }
+      ],
+      "sources": [
+        "https://sabq.org/article/7wwr9c6",
+        "https://www.okaz.com.sa/sport/na/2281909"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}
