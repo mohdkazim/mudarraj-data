@@ -5941,3 +5941,6 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-22 (2026-12-21T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r09-sa-al-ittihad-sa-al-shabab 4-4 FT
+
+## 2026-12-22 (2026-12-21T22:42:33Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
