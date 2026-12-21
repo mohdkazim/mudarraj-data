@@ -6406,16 +6406,49 @@
    "away": "sa-al-hilal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4,
+    "ht": [
+     0,
+     3
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261219&lang=en&region=us",
-    "https://www.spl.com.sa/news/spl-reschedules-three-rounds-to-support-national-team-s-gulf-cup-preps",
-    "https://www.spl.com.sa/en/news/spl-reschedules-three-fixtures-mw9",
-    "https://www.spl.com.sa/en/news/rsl-schedule-2026-27"
-   ]
+    "https://sabq.org/article/4a2e2j2",
+    "https://www.arabnews.com/sport/al-hilal-extend-spl-lead-after-dominant-derby-win-against-al-riyadh-3017311"
+   ],
+   "goals": [
+    {
+     "minute": 26,
+     "side": "away",
+     "player": "Mohammed Kanno",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Gabriel Martinelli",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "away",
+     "player": "Ollie Watkins",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "away",
+     "player": "Theo Hernandez",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-21T19:37:49.398Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r17-sa-al-ettifaq-sa-al-fayha",

@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-21T19:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "saudi-pro-league-2026-27-regular-r09-sa-al-riyadh-sa-al-hilal",
+      "status": "FT",
+      "score": [0, 4],
+      "ht": [0, 3],
+      "goals": [
+        { "minute": 26, "side": "away", "player": "Mohammed Kanno", "type": "goal" },
+        { "minute": 43, "side": "away", "player": "Gabriel Martinelli", "type": "goal" },
+        { "minute": 45, "extra": 1, "side": "away", "player": "Ollie Watkins", "type": "goal" },
+        { "minute": 60, "side": "away", "player": "Theo Hernandez", "type": "goal" }
+      ],
+      "sources": [
+        "https://sabq.org/article/4a2e2j2",
+        "https://www.arabnews.com/sport/al-hilal-extend-spl-lead-after-dominant-derby-win-against-al-riyadh-3017311"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}

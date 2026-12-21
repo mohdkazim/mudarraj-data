@@ -5933,3 +5933,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r16-gb-eng-leeds-united-gb-eng-fulham added scorers to the confirmed result
   - ✓ result laliga-2026-27-regular-r17-es-barcelona-es-real-sociedad added scorers to the confirmed result
   - ✓ table-check epl overall reference table epl overall (20 rows)
+
+## 2026-12-21 (2026-12-21T19:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r09-sa-al-riyadh-sa-al-hilal 0-4 FT
