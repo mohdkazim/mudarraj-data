@@ -5944,3 +5944,17 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-22 (2026-12-21T22:42:33Z)
 - 0 change(s) applied, 0 rejected, 1 waiting for a second source
+
+## 2026-12-22 (2026-12-22T01:55:00Z)
+- 11 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r16-gb-eng-chelsea-gb-eng-aston-villa 0-2 FT
+  - ✓ result laliga-2026-27-regular-r17-es-athletic-club-es-real-betis 2-1 FT
+  - ✓ result laliga-2026-27-regular-r17-es-valencia-es-espanyol added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r17-es-osasuna-es-villarreal added half-time and scorers to the confirmed result
+  - ✓ result serie-a-2026-27-regular-r16-it-fiorentina-it-bologna added scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r17-es-rayo-vallecano-es-malaga added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r17-es-alaves-es-elche added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r17-es-getafe-es-levante added half-time and scorers to the confirmed result
+  - ✓ result laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid added half-time and scorers to the confirmed result
+  - ✓ fixture saudi-super-cup-2026-27-final-tbd-tbd kick-off 2026-12-23T17:00:00Z

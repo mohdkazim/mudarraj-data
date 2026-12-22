@@ -1,0 +1,77 @@
+{
+  "run": "2026-12-22T01:55:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r16-gb-eng-chelsea-gb-eng-aston-villa", "status": "FT", "score": [0, 2],
+      "goals": [
+        { "minute": 9, "side": "away", "player": "Alysson", "type": "goal" },
+        { "minute": 37, "side": "away", "player": "Alysson", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
+                  "https://gulfnews.com/sport/football/alysson-double-sinks-chelsea-as-10-man-aston-villa-pull-off-stamford-bridge-escape-1.500792049"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-athletic-club-es-real-betis", "status": "FT", "score": [2, 1], "ht": [0, 1],
+      "goals": [
+        { "minute": 10, "side": "away", "player": "Nelson Deossa", "type": "goal" },
+        { "minute": 49, "side": "home", "player": "Robert Navarro", "type": "goal" },
+        { "minute": 66, "side": "home", "player": "Nico Williams", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/laliga-easports/results", "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-valencia-es-espanyol", "status": "FT", "score": [0, 2], "ht": [0, 2],
+      "goals": [
+        { "minute": 9, "side": "away", "player": "Roberto Fernández", "type": "goal" },
+        { "minute": 45, "extra": 1, "side": "away", "player": "Copete", "type": "own-goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-rcd-espanyol-de-barcelona-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-osasuna-es-villarreal", "status": "FT", "score": [1, 3], "ht": [1, 3],
+      "goals": [
+        { "minute": 5, "side": "home", "player": "Aimar Oroz", "type": "goal" },
+        { "minute": 8, "side": "away", "player": "Carlos Romero", "type": "goal" },
+        { "minute": 31, "side": "away", "player": "Georges Mikautadze", "type": "goal" },
+        { "minute": 35, "side": "away", "player": "Georges Mikautadze", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17"] },
+    { "op": "result", "match": "serie-a-2026-27-regular-r16-it-fiorentina-it-bologna", "status": "FT", "score": [1, 3], "ht": [1, 0],
+      "goals": [
+        { "minute": 12, "side": "home", "player": "Mateo Pellegrino", "type": "goal" },
+        { "minute": 51, "side": "away", "player": "Matteo Darmian", "type": "goal" },
+        { "minute": 66, "side": "away", "player": "Roberto Piccoli", "type": "penalty" },
+        { "minute": 87, "side": "away", "player": "Jens Odgaard", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/it/news/serie-a/fiorentina-bologna-1-3-oulai-espulso-odgaard-chiude-i-conti/", "https://www.365scores.com/it/football/match/serie-a-17/fiorentina-bologna-228-245-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-rayo-vallecano-es-malaga", "status": "FT", "score": [3, 2], "ht": [1, 1],
+      "goals": [
+        { "minute": 3, "side": "away", "player": "Adrián Niño", "type": "goal" },
+        { "minute": 23, "side": "home", "player": "Alfonso Herrero", "type": "own-goal" },
+        { "minute": 50, "side": "home", "player": "Adrià Pedrosa", "type": "goal" },
+        { "minute": 52, "side": "home", "player": "Jorge de Frutos", "type": "goal" },
+        { "minute": 82, "side": "away", "player": "Adrián Niño", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-celta-vigo-es-atletico-madrid", "status": "FT", "score": [0, 2], "ht": [0, 1],
+      "goals": [
+        { "minute": 45, "extra": 2, "side": "away", "player": "Marcos Llorente", "type": "goal" },
+        { "minute": 84, "side": "away", "player": "Dávid Hancko", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-alaves-es-elche", "status": "FT", "score": [2, 0], "ht": [0, 0],
+      "goals": [
+        { "minute": 59, "side": "home", "player": "Toni Martínez", "type": "goal" },
+        { "minute": 71, "side": "home", "player": "Lucas Boyé", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-getafe-es-levante", "status": "FT", "score": [1, 0], "ht": [0, 0],
+      "goals": [
+        { "minute": 90, "extra": 1, "side": "home", "player": "Enes Ünal", "type": "penalty" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17"] },
+    { "op": "result", "match": "laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid", "status": "FT", "score": [0, 3], "ht": [0, 1],
+      "goals": [
+        { "minute": 20, "side": "away", "player": "Kylian Mbappé", "type": "penalty" },
+        { "minute": 65, "side": "away", "player": "Kylian Mbappé", "type": "goal" },
+        { "minute": 78, "side": "away", "player": "Jude Bellingham", "type": "goal" }
+      ],
+      "sources": ["https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17"] },
+    { "op": "fixture", "match": "saudi-super-cup-2026-27-final-tbd-tbd", "home": "sa-al-ahli-saudi", "away": "sa-al-nassr",
+      "sources": ["https://www.365scores.com/en-uk/football/league/super-cup-6164/brackets"] }
+  ],
+  "unconfirmed": []
+}

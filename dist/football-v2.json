@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-21T22:42:33.830Z",
+ "generatedAt": "2026-12-22T01:44:29.470Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2046,
-  "results": 1303,
-  "pending": 1
+  "results": 1305,
+  "pending": 0
  },
  "teams": [
   {
@@ -87334,7 +87334,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     2
+    ]
    },
    "venue": {
     "name": {
@@ -87349,9 +87353,25 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/laliga-11/osasuna-villarreal-133-143-11",
-    "https://www.skysports.com/football-scores-fixtures/2026-12-19"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-19",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-valencia-cf-rcd-espanyol-de-barcelona-17"
    ],
    "updatedAt": "2026-12-19T20:39:36.377Z",
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Roberto Fernández",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "away",
+     "player": "Copete",
+     "type": "own-goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -87597,7 +87617,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 3
+    "away": 3,
+    "ht": [
+     1,
+     3
+    ]
    },
    "venue": {
     "name": {
@@ -87612,9 +87636,36 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.skysports.com/villarreal-scores-fixtures"
+    "https://www.skysports.com/villarreal-scores-fixtures",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17"
    ],
    "updatedAt": "2026-12-20T01:44:00.849Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "home",
+     "player": "Aimar Oroz",
+     "type": "goal"
+    },
+    {
+     "minute": 8,
+     "side": "away",
+     "player": "Carlos Romero",
+     "type": "goal"
+    },
+    {
+     "minute": 31,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "goal"
+    },
+    {
+     "minute": 35,
+     "side": "away",
+     "player": "Georges Mikautadze",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -87775,9 +87826,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/football/match/serie-a-17/bologna-fiorentina-228-245-17"
+    "https://www.365scores.com/football/match/serie-a-17/bologna-fiorentina-228-245-17",
+    "https://www.365scores.com/it/news/serie-a/fiorentina-bologna-1-3-oulai-espulso-odgaard-chiude-i-conti/",
+    "https://www.365scores.com/it/football/match/serie-a-17/fiorentina-bologna-228-245-17"
    ],
    "updatedAt": "2026-12-20T13:37:10.049Z",
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "Mateo Pellegrino",
+     "type": "goal"
+    },
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Matteo Darmian",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "away",
+     "player": "Roberto Piccoli",
+     "type": "penalty"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "Jens Odgaard",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -87799,7 +87878,11 @@
    "status": "FT",
    "score": {
     "home": 3,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -87814,9 +87897,42 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/football/league/laliga-11",
-    "https://www.skysports.com/rayo-vallecano"
+    "https://www.skysports.com/rayo-vallecano",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17"
    ],
    "updatedAt": "2026-12-20T15:37:29.101Z",
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Adrián Niño",
+     "type": "goal"
+    },
+    {
+     "minute": 23,
+     "side": "home",
+     "player": "Alfonso Herrero",
+     "type": "own-goal"
+    },
+    {
+     "minute": 50,
+     "side": "home",
+     "player": "Adrià Pedrosa",
+     "type": "goal"
+    },
+    {
+     "minute": 52,
+     "side": "home",
+     "player": "Jorge de Frutos",
+     "type": "goal"
+    },
+    {
+     "minute": 82,
+     "side": "away",
+     "player": "Adrián Niño",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -88212,7 +88328,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 2
+    "away": 2,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -88227,9 +88347,25 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
-    "https://www.skysports.com/football-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-rc-celta-atletico-de-madrid-17"
    ],
    "updatedAt": "2026-12-20T20:38:51.475Z",
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 2,
+     "side": "away",
+     "player": "Marcos Llorente",
+     "type": "goal"
+    },
+    {
+     "minute": 84,
+     "side": "away",
+     "player": "Dávid Hancko",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -88516,7 +88652,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -88530,9 +88670,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-elche-cf-17"
    ],
    "updatedAt": "2026-12-20T20:38:51.475Z",
+   "goals": [
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Toni Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "home",
+     "player": "Lucas Boyé",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -88554,7 +88709,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 0
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -88568,9 +88727,19 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.laliga.com/en-GB/laliga-easports/results"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17"
    ],
    "updatedAt": "2026-12-20T20:38:51.475Z",
+   "goals": [
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "home",
+     "player": "Enes Ünal",
+     "type": "penalty"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -88723,7 +88892,11 @@
    "status": "FT",
    "score": {
     "home": 0,
-    "away": 3
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -88738,9 +88911,30 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/es/news/puntajes-madrid-vs-deportivo-laliga/",
-    "https://www.365scores.com/es/news/posiciones-real-madrid-laliga-fecha-17/"
+    "https://www.365scores.com/es/news/posiciones-real-madrid-laliga-fecha-17/",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17"
    ],
    "updatedAt": "2026-12-21T01:44:56.680Z",
+   "goals": [
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "Kylian Mbappé",
+     "type": "penalty"
+    },
+    {
+     "minute": 65,
+     "side": "away",
+     "player": "Kylian Mbappé",
+     "type": "goal"
+    },
+    {
+     "minute": 78,
+     "side": "away",
+     "player": "Jude Bellingham",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -88923,8 +89117,11 @@
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Stamford Bridge",
@@ -88937,8 +89134,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
+    "https://gulfnews.com/sport/football/alysson-double-sinks-chelsea-as-10-man-aston-villa-pull-off-stamford-bridge-escape-1.500792049"
    ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-22T01:44:29.264Z",
    "venueFrom": "home-ground"
   },
   {
@@ -88957,8 +89170,15 @@
    "away": "es-real-betis",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "San Mamés",
@@ -88971,8 +89191,30 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/la-liga-scores-fixtures"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
    ],
+   "goals": [
+    {
+     "minute": 10,
+     "side": "away",
+     "player": "Nelson Deossa",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Robert Navarro",
+     "type": "goal"
+    },
+    {
+     "minute": 66,
+     "side": "home",
+     "player": "Nico Williams",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-22T01:44:29.264Z",
    "venueFrom": "home-ground"
   },
   {
@@ -88987,16 +89229,10 @@
    },
    "kickoff": "2026-12-23T17:00:00Z",
    "timeConfirmed": false,
-   "home": null,
-   "away": null,
-   "homePlaceholder": {
-    "en": "Winner Semi-finals 1",
-    "ar": "الفائز في نصف النهائي 1"
-   },
-   "awayPlaceholder": {
-    "en": "Winner Semi-finals 2",
-    "ar": "الفائز في نصف النهائي 2"
-   },
+   "home": "sa-al-ahli-saudi",
+   "away": "sa-al-nassr",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
    "status": "NS",
    "score": null,
    "venue": {
@@ -89014,7 +89250,8 @@
     "https://kuwaittimes.com/article/51637/sports/football/saudi-super-cup-draw-sets-al-nassr-al-ahli-on-semifinal-collision-course-in-kuwait/",
     "https://spa.gov.sa/N2701368",
     "https://www.alyaum.com/ampArticle/6687243",
-    "https://www.alyaum.com/ampArticle/6686926"
+    "https://www.alyaum.com/ampArticle/6686926",
+    "https://www.365scores.com/en-uk/football/league/super-cup-6164/brackets"
    ]
   },
   {

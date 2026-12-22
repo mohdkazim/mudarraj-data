@@ -112,16 +112,10 @@
    },
    "kickoff": "2026-12-23T17:00:00Z",
    "timeConfirmed": false,
-   "home": null,
-   "away": null,
-   "homePlaceholder": {
-    "en": "Winner Semi-finals 1",
-    "ar": "الفائز في نصف النهائي 1"
-   },
-   "awayPlaceholder": {
-    "en": "Winner Semi-finals 2",
-    "ar": "الفائز في نصف النهائي 2"
-   },
+   "home": "sa-al-ahli-saudi",
+   "away": "sa-al-nassr",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
    "status": "NS",
    "score": null,
    "venue": {
@@ -139,7 +133,8 @@
     "https://kuwaittimes.com/article/51637/sports/football/saudi-super-cup-draw-sets-al-nassr-al-ahli-on-semifinal-collision-course-in-kuwait/",
     "https://spa.gov.sa/N2701368",
     "https://www.alyaum.com/ampArticle/6687243",
-    "https://www.alyaum.com/ampArticle/6686926"
+    "https://www.alyaum.com/ampArticle/6686926",
+    "https://www.365scores.com/en-uk/football/league/super-cup-6164/brackets"
    ]
   }
  ]

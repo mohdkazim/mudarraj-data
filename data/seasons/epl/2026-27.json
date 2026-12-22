@@ -7519,13 +7519,32 @@
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
+    "https://gulfnews.com/sport/football/alysson-double-sinks-chelsea-as-10-man-aston-villa-pull-off-stamford-bridge-escape-1.500792049"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "Alysson",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-22T01:44:29.264Z"
   },
   {
    "id": "epl-2026-27-regular-r17-gb-eng-aston-villa-gb-eng-leeds-united",
