@@ -5986,3 +5986,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture bundesliga-2026-27-regular-r15-de-werder-bremen-de-union-berlin kick-off 2027-01-10T14:30:00Z
   - ✓ fixture bundesliga-2026-27-regular-r15-de-hamburger-sv-de-bayer-leverkusen kick-off 2027-01-10T16:30:00Z
   - ✓ fixture laliga-2026-27-regular-r18-es-villarreal-es-sevilla added
+
+## 2026-12-23 (2026-12-23T19:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-super-cup-2026-27-final-tbd-tbd 1-3 FT

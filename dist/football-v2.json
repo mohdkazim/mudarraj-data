@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-23T01:45:35.669Z",
+ "generatedAt": "2026-12-23T19:36:40.177Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2047,
-  "results": 1305,
+  "results": 1306,
   "pending": 0
  },
  "teams": [
@@ -89233,8 +89233,15 @@
    "away": "sa-al-nassr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Jaber Al-Ahmad International Stadium",
@@ -89247,13 +89254,37 @@
    },
    "neutral": true,
    "sources": [
-    "https://spa.gov.sa/N2701368",
-    "https://www.alyaum.com/ampArticle/6687243",
-    "https://www.alyaum.com/ampArticle/6686926",
-    "https://www.365scores.com/en-uk/football/league/super-cup-6164/brackets",
-    "https://www.okaz.com.sa/sport/na/2282154",
-    "https://sabq.org/article/pb4q645"
-   ]
+    "https://www.arabnews.com/sport/ronaldo-on-target-as-al-nassr-crowned-saudi-super-cup-champions-3017567",
+    "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451",
+    "https://www.365scores.com/en-uk/football/match/super-cup-6164/al-ahli-jeddah-al-nassr-fc-riyadh-7549-8946-6164"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Rakan Al-Ghamdi",
+     "type": "goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Ivan Toney",
+     "type": "penalty"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Cristiano Ronaldo",
+     "type": "penalty"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "Sadio Mané",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-23T19:36:39.991Z"
   },
   {
    "competition": "epl",
