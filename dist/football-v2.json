@@ -1,10 +1,10 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-22T01:44:29.470Z",
+ "generatedAt": "2026-12-23T01:45:35.669Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
-  "matches": 2046,
+  "matches": 2047,
   "results": 1305,
   "pending": 0
  },
@@ -89227,8 +89227,8 @@
     "group": null,
     "round": null
    },
-   "kickoff": "2026-12-23T17:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2026-12-23T16:00:00Z",
+   "timeConfirmed": true,
    "home": "sa-al-ahli-saudi",
    "away": "sa-al-nassr",
    "homePlaceholder": null,
@@ -89247,11 +89247,12 @@
    },
    "neutral": true,
    "sources": [
-    "https://kuwaittimes.com/article/51637/sports/football/saudi-super-cup-draw-sets-al-nassr-al-ahli-on-semifinal-collision-course-in-kuwait/",
     "https://spa.gov.sa/N2701368",
     "https://www.alyaum.com/ampArticle/6687243",
     "https://www.alyaum.com/ampArticle/6686926",
-    "https://www.365scores.com/en-uk/football/league/super-cup-6164/brackets"
+    "https://www.365scores.com/en-uk/football/league/super-cup-6164/brackets",
+    "https://www.okaz.com.sa/sport/na/2282154",
+    "https://sabq.org/article/pb4q645"
    ]
   },
   {
@@ -90160,7 +90161,7 @@
     "round": 19
    },
    "kickoff": "2027-01-01T20:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-leeds-united",
    "away": "gb-eng-everton",
    "homePlaceholder": null,
@@ -90179,7 +90180,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90400,7 +90402,7 @@
     "round": 19
    },
    "kickoff": "2027-01-02T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-bournemouth",
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
@@ -90419,7 +90421,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90527,6 +90530,40 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-villarreal-es-sevilla",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-villarreal",
+   "away": "es-sevilla",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio de la Cerámica",
+     "ar": "ملعب لا سيراميكا"
+    },
+    "city": {
+     "en": "Villarreal",
+     "ar": "فياريال"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-villarreal-cf-sevilla-fc-18"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r19-gb-eng-chelsea-gb-eng-newcastle-united",
@@ -90537,7 +90574,7 @@
     "round": 19
    },
    "kickoff": "2027-01-03T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-chelsea",
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
@@ -90556,7 +90593,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90639,7 +90677,7 @@
     "round": 19
    },
    "kickoff": "2027-01-03T16:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-manchester-city",
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
@@ -90658,7 +90696,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90809,7 +90848,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-arsenal",
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
@@ -90828,7 +90867,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90843,7 +90883,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-brighton",
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
@@ -90862,7 +90902,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90877,7 +90918,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-everton",
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
@@ -90896,7 +90937,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90911,7 +90953,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-nottingham-forest",
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
@@ -90930,7 +90972,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -90979,7 +91022,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T20:15:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-sunderland",
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
@@ -90998,7 +91041,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -91149,7 +91193,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-crystal-palace",
    "away": "gb-eng-chelsea",
    "homePlaceholder": null,
@@ -91168,7 +91212,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -91183,7 +91228,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-fulham",
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
@@ -91202,7 +91247,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -91217,7 +91263,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-ipswich-town",
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
@@ -91236,7 +91282,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -91285,7 +91332,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T20:15:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-leeds-united",
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
@@ -91304,7 +91351,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -91527,7 +91575,7 @@
     "round": 20
    },
    "kickoff": "2027-01-07T20:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-manchester-united",
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
@@ -91546,7 +91594,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -91758,6 +91807,41 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r15-de-borussia-dortmund-de-mainz-05",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2027-01-08T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-borussia-dortmund",
+   "away": "de-mainz-05",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Signal Iduna Park",
+     "ar": "سيغنال إيدونا بارك"
+    },
+    "city": {
+     "en": "Dortmund",
+     "ar": "دورتموند"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gC-nt-sy-nt-kg",
@@ -91897,74 +91981,6 @@
   {
    "competition": "bundesliga",
    "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r15-de-borussia-dortmund-de-mainz-05",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-borussia-dortmund",
-   "away": "de-mainz-05",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Signal Iduna Park",
-     "ar": "سيغنال إيدونا بارك"
-    },
-    "city": {
-     "en": "Dortmund",
-     "ar": "دورتموند"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r15-de-borussia-monchengladbach-de-bayern-munich",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-borussia-monchengladbach",
-   "away": "de-bayern-munich",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Borussia-Park",
-     "ar": "بوروسيا بارك"
-    },
-    "city": {
-     "en": "Mönchengladbach",
-     "ar": "مونشنغلادباخ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
    "id": "bundesliga-2026-27-regular-r15-de-eintracht-frankfurt-de-schalke-04",
    "stage": {
     "key": "regular",
@@ -91973,7 +91989,7 @@
     "round": 15
    },
    "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-eintracht-frankfurt",
    "away": "de-schalke-04",
    "homePlaceholder": null,
@@ -91992,7 +92008,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
    ],
    "venueFrom": "home-ground"
   },
@@ -92007,7 +92024,7 @@
     "round": 15
    },
    "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-fc-koln",
    "away": "de-sc-freiburg",
    "homePlaceholder": null,
@@ -92026,41 +92043,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r15-de-hamburger-sv-de-bayer-leverkusen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-hamburger-sv",
-   "away": "de-bayer-leverkusen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Volksparkstadion",
-     "ar": "فولكسبارك شتاديون"
-    },
-    "city": {
-     "en": "Hamburg",
-     "ar": "هامبورغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
    ],
    "venueFrom": "home-ground"
   },
@@ -92075,7 +92059,7 @@
     "round": 15
    },
    "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sc-paderborn",
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
@@ -92085,7 +92069,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
    ]
   },
   {
@@ -92099,7 +92084,7 @@
     "round": 15
    },
    "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-tsg-hoffenheim",
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
@@ -92118,7 +92103,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
    ],
    "venueFrom": "home-ground"
   },
@@ -92133,7 +92119,7 @@
     "round": 15
    },
    "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-vfb-stuttgart",
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
@@ -92152,41 +92138,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r15-de-werder-bremen-de-union-berlin",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 15
-   },
-   "kickoff": "2027-01-09T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-werder-bremen",
-   "away": "de-union-berlin",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Weserstadion",
-     "ar": "ويسير-ستاديون"
-    },
-    "city": {
-     "en": "Bremen",
-     "ar": "بريمن"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15/vfb-stuttgart-vs-fc-augsburg/liveticker"
    ],
    "venueFrom": "home-ground"
   },
@@ -92292,6 +92246,41 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r15-de-borussia-monchengladbach-de-bayern-munich",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2027-01-09T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-borussia-monchengladbach",
+   "away": "de-bayern-munich",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Borussia-Park",
+     "ar": "بوروسيا بارك"
+    },
+    "city": {
+     "en": "Mönchengladbach",
+     "ar": "مونشنغلادباخ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "saudi-pro-league",
@@ -92497,6 +92486,76 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r15-de-werder-bremen-de-union-berlin",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2027-01-10T14:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-werder-bremen",
+   "away": "de-union-berlin",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Weserstadion",
+     "ar": "ويسير-ستاديون"
+    },
+    "city": {
+     "en": "Bremen",
+     "ar": "بريمن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r15-de-hamburger-sv-de-bayer-leverkusen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 15
+   },
+   "kickoff": "2027-01-10T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-hamburger-sv",
+   "away": "de-bayer-leverkusen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Volksparkstadion",
+     "ar": "فولكسبارك شتاديون"
+    },
+    "city": {
+     "en": "Hamburg",
+     "ar": "هامبورغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "serie-a",

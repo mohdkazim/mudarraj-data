@@ -1,0 +1,255 @@
+{
+ "run": "2026-12-23T02:10:00Z",
+ "changes": [
+  {
+   "op": "fixture",
+   "match": "saudi-super-cup-2026-27-final-tbd-tbd",
+   "kickoff": "2026-12-23T16:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.okaz.com.sa/sport/na/2282154",
+    "https://sabq.org/article/pb4q645"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r19-gb-eng-bournemouth-gb-eng-aston-villa",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r19-gb-eng-chelsea-gb-eng-newcastle-united",
+   "kickoff": "2027-01-03T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r19-gb-eng-manchester-city-gb-eng-tottenham-hotspur",
+   "kickoff": "2027-01-03T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-arsenal-gb-eng-brentford",
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-brighton-gb-eng-bournemouth",
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-everton-gb-eng-aston-villa",
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-nottingham-forest-gb-eng-hull-city",
+   "kickoff": "2027-01-05T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-sunderland-gb-eng-liverpool",
+   "kickoff": "2027-01-05T20:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-crystal-palace-gb-eng-chelsea",
+   "kickoff": "2027-01-06T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-fulham-gb-eng-tottenham-hotspur",
+   "kickoff": "2027-01-06T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-ipswich-town-gb-eng-coventry-city",
+   "kickoff": "2027-01-06T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-leeds-united-gb-eng-manchester-city",
+   "kickoff": "2027-01-06T20:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "epl-2026-27-regular-r20-gb-eng-manchester-united-gb-eng-newcastle-united",
+   "kickoff": "2027-01-07T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-borussia-dortmund-de-mainz-05",
+   "kickoff": "2027-01-08T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-sc-paderborn-de-rb-leipzig",
+   "kickoff": "2027-01-09T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-fc-koln-de-sc-freiburg",
+   "kickoff": "2027-01-09T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-eintracht-frankfurt-de-schalke-04",
+   "kickoff": "2027-01-09T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-tsg-hoffenheim-de-sv-elversberg",
+   "kickoff": "2027-01-09T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-vfb-stuttgart-de-fc-augsburg",
+   "kickoff": "2027-01-09T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15/vfb-stuttgart-vs-fc-augsburg/liveticker"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-borussia-monchengladbach-de-bayern-munich",
+   "kickoff": "2027-01-09T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-werder-bremen-de-union-berlin",
+   "kickoff": "2027-01-10T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r15-de-hamburger-sv-de-bayer-leverkusen",
+   "kickoff": "2027-01-10T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-villarreal",
+   "away": "es-sevilla",
+   "kickoff": "2027-01-03T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-villarreal-cf-sevilla-fc-18"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

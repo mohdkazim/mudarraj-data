@@ -1,10 +1,10 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-22T01:44:29.470Z",
+ "generatedAt": "2026-12-23T01:45:35.669Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
-  "matches": 933,
+  "matches": 934,
   "results": 768,
   "pending": 0
  },
@@ -57179,7 +57179,7 @@
     "round": 19
    },
    "kickoff": "2027-01-01T20:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-leeds-united",
    "away": "gb-eng-everton",
    "homePlaceholder": null,
@@ -57198,7 +57198,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57213,7 +57214,7 @@
     "round": 19
    },
    "kickoff": "2027-01-02T17:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-bournemouth",
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
@@ -57232,7 +57233,42 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-villarreal-es-sevilla",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-villarreal",
+   "away": "es-sevilla",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio de la Cerámica",
+     "ar": "ملعب لا سيراميكا"
+    },
+    "city": {
+     "en": "Villarreal",
+     "ar": "فياريال"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-villarreal-cf-sevilla-fc-18"
    ],
    "venueFrom": "home-ground"
   },
@@ -57247,7 +57283,7 @@
     "round": 19
    },
    "kickoff": "2027-01-03T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-chelsea",
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
@@ -57266,7 +57302,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57281,7 +57318,7 @@
     "round": 19
    },
    "kickoff": "2027-01-03T16:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-manchester-city",
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
@@ -57300,7 +57337,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57315,7 +57353,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-arsenal",
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
@@ -57334,7 +57372,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57349,7 +57388,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-brighton",
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
@@ -57368,7 +57407,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57383,7 +57423,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-everton",
    "away": "gb-eng-aston-villa",
    "homePlaceholder": null,
@@ -57402,7 +57442,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57417,7 +57458,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-nottingham-forest",
    "away": "gb-eng-hull-city",
    "homePlaceholder": null,
@@ -57436,7 +57477,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57451,7 +57493,7 @@
     "round": 20
    },
    "kickoff": "2027-01-05T20:15:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-sunderland",
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
@@ -57470,7 +57512,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57485,7 +57528,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-crystal-palace",
    "away": "gb-eng-chelsea",
    "homePlaceholder": null,
@@ -57504,7 +57547,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57519,7 +57563,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-fulham",
    "away": "gb-eng-tottenham-hotspur",
    "homePlaceholder": null,
@@ -57538,7 +57582,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57553,7 +57598,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T19:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-ipswich-town",
    "away": "gb-eng-coventry-city",
    "homePlaceholder": null,
@@ -57572,7 +57617,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57587,7 +57633,7 @@
     "round": 20
    },
    "kickoff": "2027-01-06T20:15:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-leeds-united",
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
@@ -57606,7 +57652,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },
@@ -57655,7 +57702,7 @@
     "round": 20
    },
    "kickoff": "2027-01-07T20:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "gb-eng-manchester-united",
    "away": "gb-eng-newcastle-united",
    "homePlaceholder": null,
@@ -57674,7 +57721,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
+    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
    ],
    "venueFrom": "home-ground"
   },

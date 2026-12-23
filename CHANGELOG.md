@@ -5958,3 +5958,31 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result laliga-2026-27-regular-r17-es-getafe-es-levante added half-time and scorers to the confirmed result
   - ✓ result laliga-2026-27-regular-r17-es-deportivo-la-coruna-es-real-madrid added half-time and scorers to the confirmed result
   - ✓ fixture saudi-super-cup-2026-27-final-tbd-tbd kick-off 2026-12-23T17:00:00Z
+
+## 2026-12-23 (2026-12-23T02:10:00Z)
+- 25 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ fixture saudi-super-cup-2026-27-final-tbd-tbd kick-off 2026-12-23T16:00:00Z
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton kick-off 2027-01-01T20:00:00Z
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-bournemouth-gb-eng-aston-villa kick-off 2027-01-02T17:30:00Z
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-chelsea-gb-eng-newcastle-united kick-off 2027-01-03T14:00:00Z
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-manchester-city-gb-eng-tottenham-hotspur kick-off 2027-01-03T16:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-arsenal-gb-eng-brentford kick-off 2027-01-05T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-brighton-gb-eng-bournemouth kick-off 2027-01-05T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-everton-gb-eng-aston-villa kick-off 2027-01-05T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-nottingham-forest-gb-eng-hull-city kick-off 2027-01-05T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-sunderland-gb-eng-liverpool kick-off 2027-01-05T20:15:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-crystal-palace-gb-eng-chelsea kick-off 2027-01-06T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-fulham-gb-eng-tottenham-hotspur kick-off 2027-01-06T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-ipswich-town-gb-eng-coventry-city kick-off 2027-01-06T19:30:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-leeds-united-gb-eng-manchester-city kick-off 2027-01-06T20:15:00Z
+  - ✓ fixture epl-2026-27-regular-r20-gb-eng-manchester-united-gb-eng-newcastle-united kick-off 2027-01-07T20:00:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-borussia-dortmund-de-mainz-05 kick-off 2027-01-08T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-sc-paderborn-de-rb-leipzig kick-off 2027-01-09T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-fc-koln-de-sc-freiburg kick-off 2027-01-09T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-eintracht-frankfurt-de-schalke-04 kick-off 2027-01-09T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-tsg-hoffenheim-de-sv-elversberg kick-off 2027-01-09T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-vfb-stuttgart-de-fc-augsburg kick-off 2027-01-09T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-borussia-monchengladbach-de-bayern-munich kick-off 2027-01-09T17:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-werder-bremen-de-union-berlin kick-off 2027-01-10T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r15-de-hamburger-sv-de-bayer-leverkusen kick-off 2027-01-10T16:30:00Z
+  - ✓ fixture laliga-2026-27-regular-r18-es-villarreal-es-sevilla added
