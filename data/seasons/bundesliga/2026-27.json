@@ -7072,17 +7072,17 @@
    ]
   },
   {
-   "id": "bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen",
+   "id": "bundesliga-2026-27-regular-r16-de-rb-leipzig-de-vfb-stuttgart",
    "stage": {
     "key": "regular",
     "type": "league",
     "group": null,
     "round": 16
    },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-bayern-munich",
-   "away": "de-bayer-leverkusen",
+   "kickoff": "2027-01-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-rb-leipzig",
+   "away": "de-vfb-stuttgart",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -7090,7 +7090,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
    ]
   },
   {
@@ -7101,8 +7102,8 @@
     "group": null,
     "round": 16
    },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
    "home": "de-fc-augsburg",
    "away": "de-borussia-monchengladbach",
    "homePlaceholder": null,
@@ -7112,7 +7113,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
    ]
   },
   {
@@ -7123,8 +7125,8 @@
     "group": null,
     "round": 16
    },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
    "home": "de-fc-koln",
    "away": "de-borussia-dortmund",
    "homePlaceholder": null,
@@ -7134,7 +7136,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
    ]
   },
   {
@@ -7145,8 +7148,8 @@
     "group": null,
     "round": 16
    },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
    "home": "de-mainz-05",
    "away": "de-tsg-hoffenheim",
    "homePlaceholder": null,
@@ -7156,73 +7159,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r16-de-rb-leipzig-de-vfb-stuttgart",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-rb-leipzig",
-   "away": "de-vfb-stuttgart",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-sc-freiburg",
-   "away": "de-hamburger-sv",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-schalke-04",
-   "away": "de-werder-bremen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
    ]
   },
   {
@@ -7233,8 +7171,8 @@
     "group": null,
     "round": 16
    },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-13T17:30:00Z",
+   "timeConfirmed": true,
    "home": "de-sv-elversberg",
    "away": "de-eintracht-frankfurt",
    "homePlaceholder": null,
@@ -7244,7 +7182,55 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-bayern-munich",
+   "away": "de-bayer-leverkusen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16/fc-bayern-muenchen-vs-bayer-04-leverkusen/lineup"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-sc-freiburg",
+   "away": "de-hamburger-sv",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
    ]
   },
   {
@@ -7255,8 +7241,8 @@
     "group": null,
     "round": 16
    },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
    "home": "de-union-berlin",
    "away": "de-sc-paderborn",
    "homePlaceholder": null,
@@ -7266,7 +7252,31 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-14T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-schalke-04",
+   "away": "de-werder-bremen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
    ]
   },
   {

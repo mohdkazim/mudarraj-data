@@ -1,0 +1,87 @@
+{
+ "run": "2026-12-24T01:36:00Z",
+ "changes": [
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-rb-leipzig-de-vfb-stuttgart",
+   "kickoff": "2027-01-12T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-fc-koln-de-borussia-dortmund",
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-mainz-05-de-tsg-hoffenheim",
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-fc-augsburg-de-borussia-monchengladbach",
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-sv-elversberg-de-eintracht-frankfurt",
+   "kickoff": "2027-01-13T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-union-berlin-de-sc-paderborn",
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv",
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen",
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16/fc-bayern-muenchen-vs-bayer-04-leverkusen/lineup"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen",
+   "kickoff": "2027-01-14T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  }
+ ]
+}

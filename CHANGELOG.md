@@ -5990,3 +5990,15 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-23 (2026-12-23T19:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result saudi-super-cup-2026-27-final-tbd-tbd 1-3 FT
+
+## 2026-12-24 (2026-12-24T01:36:00Z)
+- 9 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-rb-leipzig-de-vfb-stuttgart kick-off 2027-01-12T17:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-fc-koln-de-borussia-dortmund kick-off 2027-01-12T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-mainz-05-de-tsg-hoffenheim kick-off 2027-01-12T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-fc-augsburg-de-borussia-monchengladbach kick-off 2027-01-12T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-sv-elversberg-de-eintracht-frankfurt kick-off 2027-01-13T17:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-union-berlin-de-sc-paderborn kick-off 2027-01-13T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv kick-off 2027-01-13T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen kick-off 2027-01-13T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen kick-off 2027-01-14T19:30:00Z

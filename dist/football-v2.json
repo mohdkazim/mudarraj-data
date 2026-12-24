@@ -1,6 +1,6 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-23T19:36:40.177Z",
+ "generatedAt": "2026-12-24T01:39:48.112Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
@@ -93267,6 +93267,136 @@
    ]
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-rb-leipzig-de-vfb-stuttgart",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-12T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-rb-leipzig",
+   "away": "de-vfb-stuttgart",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Red Bull Arena",
+     "ar": "ريد بول أرينا"
+    },
+    "city": {
+     "en": "Leipzig",
+     "ar": "لايبزيغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-fc-augsburg-de-borussia-monchengladbach",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-fc-augsburg",
+   "away": "de-borussia-monchengladbach",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ]
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-fc-koln-de-borussia-dortmund",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-fc-koln",
+   "away": "de-borussia-dortmund",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "RheinEnergieStadion",
+     "ar": "راين إنرجي شتاديون"
+    },
+    "city": {
+     "en": "Cologne",
+     "ar": "كولونيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-mainz-05-de-tsg-hoffenheim",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-12T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-mainz-05",
+   "away": "de-tsg-hoffenheim",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "MEWA Arena",
+     "ar": "ميوا أرينا"
+    },
+    "city": {
+     "en": "Mainz",
+     "ar": "ماينتس"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "coppa-italia",
    "season": "2026-27",
    "id": "coppa-italia-2026-27-r16-it-roma-it-hellas-verona",
@@ -93325,302 +93455,6 @@
    ]
   },
   {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-bayern-munich",
-   "away": "de-bayer-leverkusen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Allianz Arena",
-     "ar": "أليانز أرينا"
-    },
-    "city": {
-     "en": "Munich",
-     "ar": "ميونخ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-fc-augsburg-de-borussia-monchengladbach",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-fc-augsburg",
-   "away": "de-borussia-monchengladbach",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ]
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-fc-koln-de-borussia-dortmund",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-fc-koln",
-   "away": "de-borussia-dortmund",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "RheinEnergieStadion",
-     "ar": "راين إنرجي شتاديون"
-    },
-    "city": {
-     "en": "Cologne",
-     "ar": "كولونيا"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-mainz-05-de-tsg-hoffenheim",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-mainz-05",
-   "away": "de-tsg-hoffenheim",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "MEWA Arena",
-     "ar": "ميوا أرينا"
-    },
-    "city": {
-     "en": "Mainz",
-     "ar": "ماينتس"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-rb-leipzig-de-vfb-stuttgart",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-rb-leipzig",
-   "away": "de-vfb-stuttgart",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Red Bull Arena",
-     "ar": "ريد بول أرينا"
-    },
-    "city": {
-     "en": "Leipzig",
-     "ar": "لايبزيغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-sc-freiburg",
-   "away": "de-hamburger-sv",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Europa-Park Stadion",
-     "ar": "ملعب يوروبا بارك"
-    },
-    "city": {
-     "en": "Freiburg im Breisgau",
-     "ar": "فرايبورغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-schalke-04",
-   "away": "de-werder-bremen",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Veltins-Arena",
-     "ar": "فيلتينس أرينا"
-    },
-    "city": {
-     "en": "Gelsenkirchen",
-     "ar": "غيلسنكيرشن"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-sv-elversberg-de-eintracht-frankfurt",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-sv-elversberg",
-   "away": "de-eintracht-frankfurt",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Ursapharm-Arena",
-     "ar": "أورسافارم أرينا"
-    },
-    "city": {
-     "en": "Spiesen-Elversberg",
-     "ar": "سبيسن-إلفرسبيرغ"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r16-de-union-berlin-de-sc-paderborn",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 16
-   },
-   "kickoff": "2027-01-13T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-union-berlin",
-   "away": "de-sc-paderborn",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadion An der Alten Försterei",
-     "ar": "شتاديون آن دير آلته فورشتراي"
-    },
-    "city": {
-     "en": "Berlin",
-     "ar": "برلين"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gB-nt-jo-nt-bh",
@@ -93653,6 +93487,147 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-sv-elversberg-de-eintracht-frankfurt",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-13T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-sv-elversberg",
+   "away": "de-eintracht-frankfurt",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Ursapharm-Arena",
+     "ar": "أورسافارم أرينا"
+    },
+    "city": {
+     "en": "Spiesen-Elversberg",
+     "ar": "سبيسن-إلفرسبيرغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-bayern-munich",
+   "away": "de-bayer-leverkusen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Allianz Arena",
+     "ar": "أليانز أرينا"
+    },
+    "city": {
+     "en": "Munich",
+     "ar": "ميونخ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16/fc-bayern-muenchen-vs-bayer-04-leverkusen/lineup"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-sc-freiburg",
+   "away": "de-hamburger-sv",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Europa-Park Stadion",
+     "ar": "ملعب يوروبا بارك"
+    },
+    "city": {
+     "en": "Freiburg im Breisgau",
+     "ar": "فرايبورغ"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-union-berlin-de-sc-paderborn",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-13T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-union-berlin",
+   "away": "de-sc-paderborn",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadion An der Alten Försterei",
+     "ar": "شتاديون آن دير آلته فورشتراي"
+    },
+    "city": {
+     "en": "Berlin",
+     "ar": "برلين"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "coppa-italia",
@@ -93779,6 +93754,41 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 16
+   },
+   "kickoff": "2027-01-14T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-schalke-04",
+   "away": "de-werder-bremen",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Veltins-Arena",
+     "ar": "فيلتينس أرينا"
+    },
+    "city": {
+     "en": "Gelsenkirchen",
+     "ar": "غيلسنكيرشن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270113&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/16"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "asian-cup",
