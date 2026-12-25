@@ -6058,3 +6058,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-25 (2026-12-25T16:36:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r12-ae-al-jazira-ae-al-dhafra 2-0 FT
+
+## 2026-12-25 (2026-12-25T18:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-shabab-al-ahli-ae-al-wahda 1-2 FT

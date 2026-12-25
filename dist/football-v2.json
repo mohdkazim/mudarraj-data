@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-25T16:37:22.620Z",
+ "generatedAt": "2026-12-25T18:37:01.864Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2066,
-  "results": 1312,
+  "results": 1313,
   "pending": 0
  },
  "teams": [
@@ -89394,8 +89394,15 @@
    "away": "ae-al-wahda",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Rashid Stadium",
@@ -89408,8 +89415,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+    "https://www.emaratalyoum.com/sports/local/NLLD2UPECJHBXLJG4CY3DHITKQ/",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574332"
    ],
+   "updatedAt": "2026-12-25T18:37:01.712Z",
    "venueFrom": "home-ground"
   },
   {
