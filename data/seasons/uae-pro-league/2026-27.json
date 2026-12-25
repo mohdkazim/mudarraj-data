@@ -3830,14 +3830,36 @@
    "away": "ae-al-dhafra",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.uaeproleague.ae/ar/fixtures/22e17fb1-7604-11f1-b32b-0289588efdb9",
-    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
-   ]
+    "https://www.emaratalyoum.com/sports/local/SPP4HVTNFZF5LKNEO5KPBUTFSY/",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574308"
+   ],
+   "goals": [
+    {
+     "minute": 24,
+     "side": "home",
+     "player": "Vinicius Mello",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "home",
+     "player": "Vinicius Mello",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-25T16:37:12.003Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r12-ae-shabab-al-ahli-ae-al-wahda",

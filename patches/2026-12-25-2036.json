@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-25T16:36:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r12-ae-al-jazira-ae-al-dhafra", "status": "FT", "score": [2,0], "ht": [2,0],
+      "goals": [
+        { "minute": 24, "side": "home", "player": "Vinicius Mello", "type": "goal" },
+        { "minute": 44, "side": "home", "player": "Vinicius Mello", "type": "goal" }
+      ],
+      "sources": ["https://www.emaratalyoum.com/sports/local/SPP4HVTNFZF5LKNEO5KPBUTFSY/", "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574308"] }
+  ],
+  "unconfirmed": []
+}
