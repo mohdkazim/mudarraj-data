@@ -1,0 +1,645 @@
+{
+ "run": "2026-12-25T01:36:00Z",
+ "changes": [
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-ajman",
+   "away": "ae-al-wasl",
+   "kickoff": "2026-12-23T15:35:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-kalba",
+   "away": "ae-bani-yas",
+   "kickoff": "2026-12-23T12:50:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-hatta",
+   "away": "ae-united",
+   "kickoff": "2026-12-23T12:50:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17faf-7604-11f1-b32b-0289588efdb9",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-al-nasr",
+   "away": "ae-khorfakkan",
+   "kickoff": "2026-12-24T12:50:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-sharjah",
+   "away": "ae-al-ain",
+   "kickoff": "2026-12-24T15:35:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-al-jazira",
+   "away": "ae-al-dhafra",
+   "kickoff": "2026-12-25T12:50:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fb1-7604-11f1-b32b-0289588efdb9",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 12
+   },
+   "home": "ae-shabab-al-ahli",
+   "away": "ae-al-wahda",
+   "kickoff": "2026-12-25T15:35:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ]
+  },
+  {
+   "op": "result",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "home": "ae-ajman",
+   "away": "ae-al-wasl",
+   "date": "2026-12-23",
+   "status": "FT",
+   "score": [
+    2,
+    2
+   ],
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.uaeproleague.ae/ar/fixtures/6a7a7134-761b-11f1-b32b-0289588efdb9",
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83"
+   ]
+  },
+  {
+   "op": "result",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "home": "ae-kalba",
+   "away": "ae-bani-yas",
+   "date": "2026-12-23",
+   "status": "FT",
+   "score": [
+    1,
+    1
+   ],
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.uaeproleague.ae/ar/fixtures/6a7a713d-761b-11f1-b32b-0289588efdb9",
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A8%D8%B7%D8%B9%D9%85-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%84%D9%83%D9%84%D8%A8%D8%A7%D8%A1-%D9%88%D8%A8%D9%86%D9%8A-%D9%8A%D8%A7%D8%B3"
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  {
+   "op": "result",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "home": "ae-hatta",
+   "away": "ae-united",
+   "date": "2026-12-23",
+   "status": "FT",
+   "score": [
+    1,
+    0
+   ],
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83"
+   ]
+  },
+  {
+   "op": "result",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "home": "ae-al-nasr",
+   "away": "ae-khorfakkan",
+   "date": "2026-12-24",
+   "status": "FT",
+   "score": [
+    3,
+    1
+   ],
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fab-7604-11f1-b32b-0289588efdb9",
+    "https://www.alkhaleej.ae/2026-12-24/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D9%87%D8%B2%D9%85-%D8%AE%D9%88%D8%B1%D9%81%D9%83%D8%A7%D9%86-%D9%88%D9%8A%D8%A8%D8%AA%D8%B9%D8%AF-%D8%B9%D9%86-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7%D8%B1"
+   ],
+   "ht": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "David Petrovic",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Tarik Tissoudali",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "home",
+     "player": "Ajdin Hrustic",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "home",
+     "player": "Ramon Mierez",
+     "type": "penalty"
+    }
+   ]
+  },
+  {
+   "op": "result",
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "home": "ae-sharjah",
+   "away": "ae-al-ain",
+   "date": "2026-12-24",
+   "status": "FT",
+   "score": [
+    1,
+    2
+   ],
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fb4-7604-11f1-b32b-0289588efdb9",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574156",
+    "https://www.alkhaleej.ae/2026-12-24/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9-2-1-%D9%88%D9%8A%D8%B5%D8%B9%D8%AF-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Rami Rabia",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Georgios Giakoumakis",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    }
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr",
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan",
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra",
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman",
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba",
+   "kickoff": "2026-12-30T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta",
+   "kickoff": "2026-12-30T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas",
+   "kickoff": "2026-12-30T15:30:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-rayo-vallecano",
+   "away": "es-atletico-madrid",
+   "kickoff": "2027-01-02T13:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-levante",
+   "away": "es-valencia",
+   "kickoff": "2027-01-02T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-real-sociedad",
+   "away": "es-osasuna",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-espanyol",
+   "away": "es-barcelona",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-real-madrid",
+   "away": "es-getafe",
+   "kickoff": "2027-01-03T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-malaga",
+   "away": "es-elche",
+   "kickoff": "2027-01-03T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-racing-santander",
+   "away": "es-athletic-club",
+   "kickoff": "2027-01-03T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-celta-vigo",
+   "away": "es-deportivo-la-coruna",
+   "kickoff": "2027-01-03T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 18
+   },
+   "home": "es-real-betis",
+   "away": "es-alaves",
+   "kickoff": "2027-01-04T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 19
+   },
+   "home": "es-elche",
+   "away": "es-getafe",
+   "kickoff": "2027-01-08T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 19
+   },
+   "home": "es-valencia",
+   "away": "es-malaga",
+   "kickoff": "2027-01-10T15:15:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "competition": "laliga",
+   "season": "2026-27",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "round": 19
+   },
+   "home": "es-sevilla",
+   "away": "es-celta-vigo",
+   "kickoff": "2027-01-11T20:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-ittihad-sa-al-taawoun",
+   "kickoff": "2026-12-31T17:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649",
+    "https://www.365scores.com/es/football/match/saudi-league-649/al-taawoun-ittihad-jeddah-8593-8941-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-neom-sa-al-ahli-saudi",
+   "kickoff": "2027-01-01T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-diriyah-sa-al-shabab",
+   "kickoff": "2027-01-02T14:55:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej",
+   "kickoff": "2027-01-02T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad",
+   "kickoff": "2027-01-07T15:10:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun",
+   "kickoff": "2027-01-08T14:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah",
+   "kickoff": "2027-01-08T17:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal",
+   "kickoff": "2027-01-01T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-fateh-sa-al-nassr",
+   "kickoff": "2027-01-07T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "saudi-pro-league-2026-27-regular-r18-sa-al-qadsiah-sa-al-shabab",
+   "kickoff": "2027-01-09T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

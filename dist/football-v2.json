@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-24T01:39:48.112Z",
+ "generatedAt": "2026-12-25T01:50:27.618Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
-  "matches": 2047,
-  "results": 1306,
+  "matches": 2066,
+  "results": 1311,
   "pending": 0
  },
  "teams": [
@@ -57563,42 +57563,6 @@
    "venueFrom": "home-ground"
   },
   {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-10-29T14:10:00Z",
-   "timeConfirmed": true,
-   "home": "ae-al-ain",
-   "away": "ae-ajman",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Hazza bin Zayed Stadium",
-     "ar": "استاد هزاع بن زايد"
-    },
-    "city": {
-     "en": "Al Ain",
-     "ar": "العين"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f69-7604-11f1-b32b-0289588efdb9",
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=7&s=2026-2027",
-    "https://www.365scores.com/en-uk/football/match/uae-pro-league-549/ajman-club-al-ain-8353-8652-549#id=4866922"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
    "competition": "saudi-pro-league",
    "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r12-sa-al-khaleej-sa-al-hazem",
@@ -57887,76 +57851,6 @@
    "venueFrom": "home-ground"
   },
   {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-10-30T12:55:00Z",
-   "timeConfirmed": true,
-   "home": "ae-al-wasl",
-   "away": "ae-al-dhafra",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Zabeel Stadium",
-     "ar": "استاد زعبيل"
-    },
-    "city": {
-     "en": "Dubai",
-     "ar": "دبي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f72-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC"
-   ]
-  },
-  {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-10-30T12:55:00Z",
-   "timeConfirmed": true,
-   "home": "ae-united",
-   "away": "ae-khorfakkan",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al Maktoum Stadium",
-     "ar": "استاد آل مكتوم"
-    },
-    "city": {
-     "en": "Dubai",
-     "ar": "دبي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f6a-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC"
-   ]
-  },
-  {
    "competition": "saudi-pro-league",
    "season": "2026-27",
    "id": "saudi-pro-league-2026-27-regular-r12-sa-abha-sa-al-ittihad",
@@ -58051,41 +57945,6 @@
    ],
    "updatedAt": "2026-10-31T08:10:07.198Z",
    "venueFrom": "home-ground"
-  },
-  {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-10-30T15:35:00Z",
-   "timeConfirmed": true,
-   "home": "ae-shabab-al-ahli",
-   "away": "ae-kalba",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Rashid Stadium",
-     "ar": "استاد راشد"
-    },
-    "city": {
-     "en": "Dubai",
-     "ar": "دبي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f70-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC"
-   ]
   },
   {
    "competition": "saudi-pro-league",
@@ -59527,41 +59386,6 @@
    "venueFrom": "home-ground"
   },
   {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-11-01T12:55:00Z",
-   "timeConfirmed": true,
-   "home": "ae-al-wahda",
-   "away": "ae-hatta",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Al Nahyan Stadium",
-     "ar": "استاد آل نهيان"
-    },
-    "city": {
-     "en": "Abu Dhabi",
-     "ar": "أبوظبي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f6c-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC"
-   ]
-  },
-  {
    "competition": "laliga",
    "season": "2026-27",
    "id": "laliga-2026-27-regular-r11-es-getafe-es-sevilla",
@@ -59814,76 +59638,6 @@
    ],
    "updatedAt": "2026-11-01T21:37:17.024Z",
    "venueFrom": "home-ground"
-  },
-  {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-11-01T15:35:00Z",
-   "timeConfirmed": true,
-   "home": "ae-al-jazira",
-   "away": "ae-bani-yas",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Mohammed bin Zayed Stadium",
-     "ar": "استاد محمد بن زايد"
-    },
-    "city": {
-     "en": "Abu Dhabi",
-     "ar": "أبوظبي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f6e-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC"
-   ]
-  },
-  {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-11-01T15:35:00Z",
-   "timeConfirmed": true,
-   "home": "ae-sharjah",
-   "away": "ae-al-nasr",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "PST",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Sharjah Stadium",
-     "ar": "استاد الشارقة"
-    },
-    "city": {
-     "en": "Sharjah",
-     "ar": "الشارقة"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f74-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC"
-   ]
   },
   {
    "competition": "bundesliga",
@@ -89218,6 +88972,158 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-hatta-ae-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-23T12:50:00Z",
+   "timeConfirmed": true,
+   "home": "ae-hatta",
+   "away": "ae-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "ht": [
+     0,
+     0
+    ]
+   },
+   "venue": {
+    "name": {
+     "en": "Hamdan bin Rashid Al Maktoum Stadium",
+     "ar": "استاد حمدان بن راشد آل مكتوم"
+    },
+    "city": {
+     "en": "Hatta",
+     "ar": "حتا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83",
+    "https://www.365scores.com/football/match/uae-pro-league-549/dubai-united-hatta-club-11135-77221-549#id=4866887"
+   ],
+   "updatedAt": "2026-12-25T01:49:33.281Z",
+   "goals": [
+    {
+     "minute": 90,
+     "extra": 6,
+     "side": "home",
+     "player": "Ayman Rchoq",
+     "type": "penalty"
+    }
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-kalba-ae-bani-yas",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-23T12:50:00Z",
+   "timeConfirmed": true,
+   "home": "ae-kalba",
+   "away": "ae-bani-yas",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
+   "venue": {
+    "name": {
+     "en": "Kalba Stadium",
+     "ar": "استاد كلباء"
+    },
+    "city": {
+     "en": "Kalba",
+     "ar": "كلباء"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.uaeproleague.ae/ar/fixtures/6a7a713d-761b-11f1-b32b-0289588efdb9",
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A8%D8%B7%D8%B9%D9%85-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%84%D9%83%D9%84%D8%A8%D8%A7%D8%A1-%D9%88%D8%A8%D9%86%D9%8A-%D9%8A%D8%A7%D8%B3",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/baniyas-kalba-8345-8355-549"
+   ],
+   "updatedAt": "2026-12-25T01:49:33.281Z",
+   "goals": [
+    {
+     "minute": 3,
+     "side": "away",
+     "player": "Nemanja Djekovic",
+     "type": "goal"
+    },
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Neto",
+     "type": "goal"
+    }
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-ajman-ae-al-wasl",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-23T15:35:00Z",
+   "timeConfirmed": true,
+   "home": "ae-ajman",
+   "away": "ae-al-wasl",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "venue": {
+    "name": {
+     "en": "Rashid bin Saeed Stadium",
+     "ar": "استاد راشد بن سعيد"
+    },
+    "city": {
+     "en": "Ajman",
+     "ar": "عجمان"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar",
+    "https://www.uaeproleague.ae/ar/fixtures/6a7a7134-761b-11f1-b32b-0289588efdb9",
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83"
+   ],
+   "updatedAt": "2026-12-25T01:49:33.281Z",
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "saudi-super-cup",
    "season": "2026-27",
    "id": "saudi-super-cup-2026-27-final-tbd-tbd",
@@ -89285,6 +89191,204 @@
     }
    ],
    "updatedAt": "2026-12-23T19:36:39.991Z"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-al-nasr-ae-khorfakkan",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-24T12:50:00Z",
+   "timeConfirmed": true,
+   "home": "ae-al-nasr",
+   "away": "ae-khorfakkan",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
+   "venue": {
+    "name": {
+     "en": "Al Maktoum Stadium",
+     "ar": "استاد آل مكتوم"
+    },
+    "city": {
+     "en": "Dubai",
+     "ar": "دبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fab-7604-11f1-b32b-0289588efdb9",
+    "https://www.alkhaleej.ae/2026-12-24/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D9%87%D8%B2%D9%85-%D8%AE%D9%88%D8%B1%D9%81%D9%83%D8%A7%D9%86-%D9%88%D9%8A%D8%A8%D8%AA%D8%B9%D8%AF-%D8%B9%D9%86-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7%D8%B1"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "home",
+     "player": "David Petrovic",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "Tarik Tissoudali",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "home",
+     "player": "Ajdin Hrustic",
+     "type": "goal"
+    },
+    {
+     "minute": 74,
+     "side": "home",
+     "player": "Ramon Mierez",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-25T01:49:33.281Z",
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-sharjah-ae-al-ain",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-24T15:35:00Z",
+   "timeConfirmed": true,
+   "home": "ae-sharjah",
+   "away": "ae-al-ain",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "venue": {
+    "name": {
+     "en": "Sharjah Stadium",
+     "ar": "استاد الشارقة"
+    },
+    "city": {
+     "en": "Sharjah",
+     "ar": "الشارقة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fb4-7604-11f1-b32b-0289588efdb9",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574156",
+    "https://www.alkhaleej.ae/2026-12-24/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9-2-1-%D9%88%D9%8A%D8%B5%D8%B9%D8%AF-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A"
+   ],
+   "goals": [
+    {
+     "minute": 9,
+     "side": "away",
+     "player": "Rami Rabia",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "away",
+     "player": "Georgios Giakoumakis",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-25T01:49:33.281Z",
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-al-jazira-ae-al-dhafra",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-25T12:50:00Z",
+   "timeConfirmed": true,
+   "home": "ae-al-jazira",
+   "away": "ae-al-dhafra",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Mohammed bin Zayed Stadium",
+     "ar": "استاد محمد بن زايد"
+    },
+    "city": {
+     "en": "Abu Dhabi",
+     "ar": "أبوظبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fb1-7604-11f1-b32b-0289588efdb9",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r12-ae-shabab-al-ahli-ae-al-wahda",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 12
+   },
+   "kickoff": "2026-12-25T15:35:00Z",
+   "timeConfirmed": true,
+   "home": "ae-shabab-al-ahli",
+   "away": "ae-al-wahda",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Rashid Stadium",
+     "ar": "استاد راشد"
+    },
+    "city": {
+     "en": "Dubai",
+     "ar": "دبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-12-1"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "epl",
@@ -89627,6 +89731,155 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-al-ain",
+   "away": "ae-ajman",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Hazza bin Zayed Stadium",
+     "ar": "استاد هزاع بن زايد"
+    },
+    "city": {
+     "en": "Al Ain",
+     "ar": "العين"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f69-7604-11f1-b32b-0289588efdb9",
+    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=7&s=2026-2027",
+    "https://www.365scores.com/en-uk/football/match/uae-pro-league-549/ajman-club-al-ain-8353-8652-549#id=4866922",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-al-wasl",
+   "away": "ae-al-dhafra",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Zabeel Stadium",
+     "ar": "استاد زعبيل"
+    },
+    "city": {
+     "en": "Dubai",
+     "ar": "دبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f72-7604-11f1-b32b-0289588efdb9",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
+    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-sharjah",
+   "away": "ae-al-nasr",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Sharjah Stadium",
+     "ar": "استاد الشارقة"
+    },
+    "city": {
+     "en": "Sharjah",
+     "ar": "الشارقة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f74-7604-11f1-b32b-0289588efdb9",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
+    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-29T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-united",
+   "away": "ae-khorfakkan",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al Maktoum Stadium",
+     "ar": "استاد آل مكتوم"
+    },
+    "city": {
+     "en": "Dubai",
+     "ar": "دبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f6a-7604-11f1-b32b-0289588efdb9",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
+    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r18-gb-eng-hull-city-gb-eng-leeds-united",
@@ -89727,6 +89980,117 @@
     "https://www.skysports.com/premier-league-scores-fixtures"
    ],
    "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-30T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-al-jazira",
+   "away": "ae-bani-yas",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Mohammed bin Zayed Stadium",
+     "ar": "استاد محمد بن زايد"
+    },
+    "city": {
+     "en": "Abu Dhabi",
+     "ar": "أبوظبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f6e-7604-11f1-b32b-0289588efdb9",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
+    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-30T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-al-wahda",
+   "away": "ae-hatta",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al Nahyan Stadium",
+     "ar": "استاد آل نهيان"
+    },
+    "city": {
+     "en": "Abu Dhabi",
+     "ar": "أبوظبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f6c-7604-11f1-b32b-0289588efdb9",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
+    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-12-30T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-shabab-al-ahli",
+   "away": "ae-kalba",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Rashid Stadium",
+     "ar": "استاد راشد"
+    },
+    "city": {
+     "en": "Dubai",
+     "ar": "دبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://uaeproleague.ae/en/fixtures/22e17f70-7604-11f1-b32b-0289588efdb9",
+    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
+    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
+    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
+    "https://www.albayan.ae/sports/uae-stadiums/1562418"
+   ]
   },
   {
    "competition": "epl",
@@ -90048,8 +90412,8 @@
     "group": null,
     "round": 17
    },
-   "kickoff": "2026-12-31T17:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2026-12-31T17:00:00Z",
+   "timeConfirmed": true,
    "home": "sa-al-ittihad",
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
@@ -90069,7 +90433,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/es/football/match/saudi-league-649/al-taawoun-ittihad-jeddah-8593-8941-649"
+    "https://www.365scores.com/es/football/match/saudi-league-649/al-taawoun-ittihad-jeddah-8593-8941-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -90119,7 +90484,7 @@
     "round": 17
    },
    "kickoff": "2027-01-01T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-neom",
    "away": "sa-al-ahli-saudi",
    "homePlaceholder": null,
@@ -90139,7 +90504,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -90153,7 +90519,7 @@
     "group": null,
     "round": 17
    },
-   "kickoff": "2027-01-01T17:30:00Z",
+   "kickoff": "2027-01-01T16:30:00Z",
    "timeConfirmed": true,
    "home": "sa-al-nassr",
    "away": "sa-al-hilal",
@@ -90177,7 +90543,8 @@
     "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
     "https://www.365scores.com/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -90247,6 +90614,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-rayo-vallecano-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-rayo-vallecano",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio de Vallecas",
+     "ar": "ملعب فاليكاس"
+    },
+    "city": {
+     "en": "Madrid",
+     "ar": "مدريد"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },
@@ -90364,7 +90766,7 @@
     "round": 17
    },
    "kickoff": "2027-01-02T14:55:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-diriyah",
    "away": "sa-al-shabab",
    "homePlaceholder": null,
@@ -90384,7 +90786,79 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-levante-es-valencia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-levante",
+   "away": "es-valencia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Ciutat de València",
+     "ar": "ملعب سيوتات دي فالنسيا"
+    },
+    "city": {
+     "en": "Valencia",
+     "ar": "فالنسيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-02T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-qadsiah",
+   "away": "sa-al-khaleej",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Prince Mohammed bin Fahd Stadium",
+     "ar": "استاد الأمير محمد بن فهد"
+    },
+    "city": {
+     "en": "Dammam",
+     "ar": "الدمام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -90458,37 +90932,37 @@
    "venueFrom": "home-ground"
   },
   {
-   "competition": "saudi-pro-league",
+   "competition": "laliga",
    "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej",
+   "id": "laliga-2026-27-regular-r18-es-real-sociedad-es-osasuna",
    "stage": {
     "key": "regular",
     "type": "league",
     "group": null,
-    "round": 17
+    "round": 18
    },
    "kickoff": "2027-01-02T17:30:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-qadsiah",
-   "away": "sa-al-khaleej",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-osasuna",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
    "score": null,
    "venue": {
     "name": {
-     "en": "Prince Mohammed bin Fahd Stadium",
-     "ar": "استاد الأمير محمد بن فهد"
+     "en": "Reale Arena",
+     "ar": "ملعب ريالي أرينا"
     },
     "city": {
-     "en": "Dammam",
-     "ar": "الدمام"
+     "en": "San Sebastián",
+     "ar": "سان سيباستيان"
     }
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },
@@ -90523,6 +90997,41 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-espanyol-es-barcelona",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-espanyol",
+   "away": "es-barcelona",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "RCDE Stadium",
+     "ar": "ملعب آر سي دي إي"
+    },
+    "city": {
+     "en": "Cornellà de Llobregat",
+     "ar": "كورنيا دي يوبريغات"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },
@@ -90698,6 +91207,41 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-real-madrid-es-getafe",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-madrid",
+   "away": "es-getafe",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Santiago Bernabéu",
+     "ar": "ملعب سانتياغو برنابيو"
+    },
+    "city": {
+     "en": "Madrid",
+     "ar": "مدريد"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r19-gb-eng-manchester-city-gb-eng-tottenham-hotspur",
@@ -90767,6 +91311,76 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-malaga-es-elche",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-malaga",
+   "away": "es-elche",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "La Rosaleda",
+     "ar": "ملعب لا روساليدا"
+    },
+    "city": {
+     "en": "Málaga",
+     "ar": "ملقة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-racing-santander-es-athletic-club",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-racing-santander",
+   "away": "es-athletic-club",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "El Sardinero",
+     "ar": "ملعب إل ساردينيرو"
+    },
+    "city": {
+     "en": "Santander",
+     "ar": "سانتاندير"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "serie-a",
    "season": "2026-27",
    "id": "serie-a-2026-27-regular-r17-it-bologna-it-juventus",
@@ -90797,6 +91411,76 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-celta-vigo-es-deportivo-la-coruna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-celta-vigo",
+   "away": "es-deportivo-la-coruna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Abanca-Balaídos",
+     "ar": "ملعب أبانكا بالايدوس"
+    },
+    "city": {
+     "en": "Vigo",
+     "ar": "فيغو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r18-es-real-betis-es-alaves",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-04T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-betis",
+   "away": "es-alaves",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Estadio La Cartuja",
+     "ar": "ملعب لا كارتوخا"
+    },
+    "city": {
+     "en": "Seville",
+     "ar": "إشبيلية"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },
@@ -91433,7 +92117,7 @@
     "round": 18
    },
    "kickoff": "2027-01-07T15:10:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-kholood",
    "away": "sa-al-ittihad",
    "homePlaceholder": null,
@@ -91453,7 +92137,45 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/pt/football/match/-649/al-khlood-ittihad-jeddah-8593-55800-649"
+    "https://www.365scores.com/pt/football/match/-649/al-khlood-ittihad-jeddah-8593-55800-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-fateh-sa-al-nassr",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-07T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-fateh",
+   "away": "sa-al-nassr",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Maydan Tamweel Aloula",
+     "ar": "ميدان تمويل الأولى"
+    },
+    "city": {
+     "en": "Al Ahsa",
+     "ar": "الأحساء"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
+    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
+    "https://www.365scores.com/football/team/al-fateh-8942/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -91490,42 +92212,6 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-fateh-sa-al-nassr",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 18
-   },
-   "kickoff": "2027-01-07T17:30:00Z",
-   "timeConfirmed": true,
-   "home": "sa-al-fateh",
-   "away": "sa-al-nassr",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Maydan Tamweel Aloula",
-     "ar": "ميدان تمويل الأولى"
-    },
-    "city": {
-     "en": "Al Ahsa",
-     "ar": "الأحساء"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/football/team/al-fateh-8942/matches"
-   ],
-   "venueFrom": "home-ground"
   },
   {
    "competition": "serie-a",
@@ -91744,7 +92430,7 @@
     "round": 18
    },
    "kickoff": "2027-01-08T14:45:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-khaleej",
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
@@ -91764,7 +92450,44 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-08T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-ahli-saudi",
+   "away": "sa-al-diriyah",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "King Abdullah Sports City Stadium",
+     "ar": "استاد مدينة الملك عبدالله الرياضية"
+    },
+    "city": {
+     "en": "Jeddah",
+     "ar": "جدة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ],
    "venueFrom": "home-ground"
   },
@@ -91803,41 +92526,6 @@
    ]
   },
   {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 18
-   },
-   "kickoff": "2027-01-08T17:30:00Z",
-   "timeConfirmed": false,
-   "home": "sa-al-ahli-saudi",
-   "away": "sa-al-diriyah",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "King Abdullah Sports City Stadium",
-     "ar": "استاد مدينة الملك عبدالله الرياضية"
-    },
-    "city": {
-     "en": "Jeddah",
-     "ar": "جدة"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
    "competition": "bundesliga",
    "season": "2026-27",
    "id": "bundesliga-2026-27-regular-r15-de-borussia-dortmund-de-mainz-05",
@@ -91869,6 +92557,40 @@
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r19-es-elche-es-getafe",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-08T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-elche",
+   "away": "es-getafe",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Martínez Valero",
+     "ar": "ملعب مارتينيز فاليرو"
+    },
+    "city": {
+     "en": "Elche",
+     "ar": "إلتشي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },
@@ -92211,6 +92933,42 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "saudi-pro-league",
+   "season": "2026-27",
+   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-qadsiah-sa-al-shabab",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-09T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "sa-al-qadsiah",
+   "away": "sa-al-shabab",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Prince Mohammed bin Fahd Stadium",
+     "ar": "استاد الأمير محمد بن فهد"
+    },
+    "city": {
+     "en": "Dammam",
+     "ar": "الدمام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "serie-a",
    "season": "2026-27",
    "id": "serie-a-2026-27-regular-r19-it-roma-it-ac-milan",
@@ -92310,41 +93068,6 @@
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "saudi-pro-league",
-   "season": "2026-27",
-   "id": "saudi-pro-league-2026-27-regular-r18-sa-al-qadsiah-sa-al-shabab",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 18
-   },
-   "kickoff": "2027-01-09T17:30:00Z",
-   "timeConfirmed": true,
-   "home": "sa-al-qadsiah",
-   "away": "sa-al-shabab",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Prince Mohammed bin Fahd Stadium",
-     "ar": "استاد الأمير محمد بن فهد"
-    },
-    "city": {
-     "en": "Dammam",
-     "ar": "الدمام"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
    ],
    "venueFrom": "home-ground"
   },
@@ -92550,6 +93273,40 @@
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270109&limit=37",
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r19-es-valencia-es-malaga",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-10T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-valencia",
+   "away": "es-malaga",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Mestalla",
+     "ar": "ملعب ميستايا"
+    },
+    "city": {
+     "en": "Valencia",
+     "ar": "فالنسيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },
@@ -93009,6 +93766,40 @@
    "neutral": false,
    "sources": [
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270111&limit=37"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "laliga",
+   "season": "2026-27",
+   "id": "laliga-2026-27-regular-r19-es-sevilla-es-celta-vigo",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-11T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-sevilla",
+   "away": "es-celta-vigo",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Ramón Sánchez-Pizjuán",
+     "ar": "ملعب رامون سانشيز بيزخوان"
+    },
+    "city": {
+     "en": "Seville",
+     "ar": "إشبيلية"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
    ],
    "venueFrom": "home-ground"
   },

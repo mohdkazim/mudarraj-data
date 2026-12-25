@@ -8536,6 +8536,98 @@
    "updatedAt": "2026-12-22T01:44:29.264Z"
   },
   {
+   "id": "laliga-2026-27-regular-r18-es-rayo-vallecano-es-atletico-madrid",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T13:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-rayo-vallecano",
+   "away": "es-atletico-madrid",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-levante-es-valencia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-levante",
+   "away": "es-valencia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-real-sociedad-es-osasuna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-sociedad",
+   "away": "es-osasuna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-espanyol-es-barcelona",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-02T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-espanyol",
+   "away": "es-barcelona",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
    "id": "laliga-2026-27-regular-r18-es-villarreal-es-sevilla",
    "stage": {
     "key": "regular",
@@ -8555,6 +8647,187 @@
    "neutral": false,
    "sources": [
     "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-villarreal-cf-sevilla-fc-18"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-real-madrid-es-getafe",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-madrid",
+   "away": "es-getafe",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-malaga-es-elche",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-malaga",
+   "away": "es-elche",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-racing-santander-es-athletic-club",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "es-racing-santander",
+   "away": "es-athletic-club",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-celta-vigo-es-deportivo-la-coruna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-03T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-celta-vigo",
+   "away": "es-deportivo-la-coruna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r18-es-real-betis-es-alaves",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 18
+   },
+   "kickoff": "2027-01-04T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-real-betis",
+   "away": "es-alaves",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/en-GB/laliga-easports/results",
+    "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r19-es-elche-es-getafe",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-08T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-elche",
+   "away": "es-getafe",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r19-es-valencia-es-malaga",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-10T15:15:00Z",
+   "timeConfirmed": true,
+   "home": "es-valencia",
+   "away": "es-malaga",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r19-es-sevilla-es-celta-vigo",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-11T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-sevilla",
+   "away": "es-celta-vigo",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
    ]
   }
  ]

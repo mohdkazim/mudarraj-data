@@ -6563,8 +6563,8 @@
     "group": null,
     "round": 17
    },
-   "kickoff": "2026-12-31T17:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2026-12-31T17:00:00Z",
+   "timeConfirmed": true,
    "home": "sa-al-ittihad",
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
@@ -6575,7 +6575,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/es/football/match/saudi-league-649/al-taawoun-ittihad-jeddah-8593-8941-649"
+    "https://www.365scores.com/es/football/match/saudi-league-649/al-taawoun-ittihad-jeddah-8593-8941-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6610,7 +6611,7 @@
     "round": 17
    },
    "kickoff": "2027-01-01T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-neom",
    "away": "sa-al-ahli-saudi",
    "homePlaceholder": null,
@@ -6621,7 +6622,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649"
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6632,7 +6634,7 @@
     "group": null,
     "round": 17
    },
-   "kickoff": "2027-01-01T17:30:00Z",
+   "kickoff": "2027-01-01T16:30:00Z",
    "timeConfirmed": true,
    "home": "sa-al-nassr",
    "away": "sa-al-hilal",
@@ -6647,7 +6649,8 @@
     "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
     "https://www.365scores.com/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649"
+    "https://www.365scores.com/en-uk/football/match/saudi-league-649/al-hilal-riyadh-al-nassr-fc-riyadh-5457-7549-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6682,7 +6685,7 @@
     "round": 17
    },
    "kickoff": "2027-01-02T14:55:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-diriyah",
    "away": "sa-al-shabab",
    "homePlaceholder": null,
@@ -6693,7 +6696,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6704,8 +6708,8 @@
     "group": null,
     "round": 17
    },
-   "kickoff": "2027-01-02T17:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-02T16:30:00Z",
+   "timeConfirmed": true,
    "home": "sa-al-qadsiah",
    "away": "sa-al-khaleej",
    "homePlaceholder": null,
@@ -6716,7 +6720,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6751,7 +6756,7 @@
     "round": 18
    },
    "kickoff": "2027-01-07T15:10:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-kholood",
    "away": "sa-al-ittihad",
    "homePlaceholder": null,
@@ -6762,7 +6767,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/pt/football/match/-649/al-khlood-ittihad-jeddah-8593-55800-649"
+    "https://www.365scores.com/pt/football/match/-649/al-khlood-ittihad-jeddah-8593-55800-649",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6773,7 +6779,7 @@
     "group": null,
     "round": 18
    },
-   "kickoff": "2027-01-07T17:30:00Z",
+   "kickoff": "2027-01-07T16:30:00Z",
    "timeConfirmed": true,
    "home": "sa-al-fateh",
    "away": "sa-al-nassr",
@@ -6786,7 +6792,8 @@
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
     "https://www.365scores.com/en-us/football/team/al-nassr-fc-riyadh-7549/matches",
-    "https://www.365scores.com/football/team/al-fateh-8942/matches"
+    "https://www.365scores.com/football/team/al-fateh-8942/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6821,7 +6828,7 @@
     "round": 18
    },
    "kickoff": "2027-01-08T14:45:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "sa-al-khaleej",
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
@@ -6832,7 +6839,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches"
+    "https://www.365scores.com/en-us/football/team/al-khaleej-club-12138/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6843,8 +6851,8 @@
     "group": null,
     "round": 18
    },
-   "kickoff": "2027-01-08T17:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-08T17:00:00Z",
+   "timeConfirmed": true,
    "home": "sa-al-ahli-saudi",
    "away": "sa-al-diriyah",
    "homePlaceholder": null,
@@ -6855,7 +6863,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-us/football/team/diriyah-13801"
+    "https://www.365scores.com/en-us/football/team/diriyah-13801",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {
@@ -6912,7 +6921,7 @@
     "group": null,
     "round": 18
    },
-   "kickoff": "2027-01-09T17:30:00Z",
+   "kickoff": "2027-01-09T16:30:00Z",
    "timeConfirmed": true,
    "home": "sa-al-qadsiah",
    "away": "sa-al-shabab",
@@ -6924,7 +6933,8 @@
    "neutral": false,
    "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261214&limit=100",
-    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches"
+    "https://www.365scores.com/en-uk/football/team/qadisiya-8947/matches",
+    "https://www.365scores.com/football/league/saudi-league-649"
    ]
   },
   {

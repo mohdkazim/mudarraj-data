@@ -6002,3 +6002,52 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture bundesliga-2026-27-regular-r16-de-sc-freiburg-de-hamburger-sv kick-off 2027-01-13T19:30:00Z
   - ✓ fixture bundesliga-2026-27-regular-r16-de-bayern-munich-de-bayer-leverkusen kick-off 2027-01-13T19:30:00Z
   - ✓ fixture bundesliga-2026-27-regular-r16-de-schalke-04-de-werder-bremen kick-off 2027-01-14T19:30:00Z
+
+## 2026-12-25 (2026-12-25T01:36:00Z)
+- 41 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-ajman-ae-al-wasl added
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-kalba-ae-bani-yas added
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-hatta-ae-united added
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-al-nasr-ae-khorfakkan added
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-sharjah-ae-al-ain added
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-al-jazira-ae-al-dhafra added
+  - ✓ fixture uae-pro-league-2026-27-regular-r12-ae-shabab-al-ahli-ae-al-wahda added
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-ajman-ae-al-wasl 2-2 FT
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-kalba-ae-bani-yas 1-1 FT
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-hatta-ae-united 1-0 FT
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-al-nasr-ae-khorfakkan 3-1 FT
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-sharjah-ae-al-ain 1-2 FT
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr kick-off 2026-12-29T15:30:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan kick-off 2026-12-29T15:30:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra kick-off 2026-12-29T15:30:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman kick-off 2026-12-29T15:30:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba kick-off 2026-12-30T15:30:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta kick-off 2026-12-30T15:30:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas kick-off 2026-12-30T15:30:00Z
+  - ✓ fixture laliga-2026-27-regular-r18-es-rayo-vallecano-es-atletico-madrid added
+  - ✓ fixture laliga-2026-27-regular-r18-es-levante-es-valencia added
+  - ✓ fixture laliga-2026-27-regular-r18-es-real-sociedad-es-osasuna added
+  - ✓ fixture laliga-2026-27-regular-r18-es-espanyol-es-barcelona added
+  - ✓ fixture laliga-2026-27-regular-r18-es-real-madrid-es-getafe added
+  - ✓ fixture laliga-2026-27-regular-r18-es-malaga-es-elche added
+  - ✓ fixture laliga-2026-27-regular-r18-es-racing-santander-es-athletic-club added
+  - ✓ fixture laliga-2026-27-regular-r18-es-celta-vigo-es-deportivo-la-coruna added
+  - ✓ fixture laliga-2026-27-regular-r18-es-real-betis-es-alaves added
+  - ✓ fixture laliga-2026-27-regular-r19-es-elche-es-getafe added
+  - ✓ fixture laliga-2026-27-regular-r19-es-valencia-es-malaga added
+  - ✓ fixture laliga-2026-27-regular-r19-es-sevilla-es-celta-vigo added
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-ittihad-sa-al-taawoun kick-off 2026-12-31T17:00:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-neom-sa-al-ahli-saudi kick-off 2027-01-01T14:00:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-diriyah-sa-al-shabab kick-off 2027-01-02T14:55:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-qadsiah-sa-al-khaleej kick-off 2027-01-02T16:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-kholood-sa-al-ittihad kick-off 2027-01-07T15:10:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-khaleej-sa-al-taawoun kick-off 2027-01-08T14:45:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-ahli-saudi-sa-al-diriyah kick-off 2027-01-08T17:00:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal kick-off 2027-01-01T16:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-fateh-sa-al-nassr kick-off 2027-01-07T16:30:00Z
+  - ✓ fixture saudi-pro-league-2026-27-regular-r18-sa-al-qadsiah-sa-al-shabab kick-off 2027-01-09T16:30:00Z
+
+## 2026-12-25 (2026-12-25T02:30:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-hatta-ae-united added half-time and scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-kalba-ae-bani-yas added scorers to the confirmed result
