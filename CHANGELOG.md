@@ -6051,3 +6051,6 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r12-ae-hatta-ae-united added half-time and scorers to the confirmed result
   - ✓ result uae-pro-league-2026-27-regular-r12-ae-kalba-ae-bani-yas added scorers to the confirmed result
+
+## 2026-12-25 (2026-12-25T15:35:00Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
