@@ -6107,3 +6107,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r17-gb-eng-fulham-gb-eng-brighton 0-4 FT
   - ✓ result epl-2026-27-regular-r17-gb-eng-ipswich-town-gb-eng-brentford 0-0 FT
   - ✓ result epl-2026-27-regular-r17-gb-eng-tottenham-hotspur-gb-eng-bournemouth 1-0 FT
+
+## 2026-12-26 (2026-12-26T19:35:00Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
