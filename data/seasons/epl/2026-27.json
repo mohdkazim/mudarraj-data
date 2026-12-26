@@ -7762,13 +7762,18 @@
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.arabnews.com/football/liverpool-rage-as-hull-rescue-controversial-draw-3017871"
+   ],
+   "updatedAt": "2026-12-26T20:36:25.205Z"
   },
   {
    "id": "epl-2026-27-regular-r17-gb-eng-newcastle-united-gb-eng-manchester-city",

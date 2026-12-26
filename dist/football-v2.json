@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-26T19:36:48.204Z",
+ "generatedAt": "2026-12-26T20:36:25.363Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2092,
-  "results": 1318,
-  "pending": 1
+  "results": 1319,
+  "pending": 0
  },
  "teams": [
   {
@@ -89753,8 +89753,11 @@
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "MKM Stadium",
@@ -89767,8 +89770,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.arabnews.com/football/liverpool-rage-as-hull-rescue-controversial-draw-3017871"
    ],
+   "updatedAt": "2026-12-26T20:36:25.205Z",
    "venueFrom": "home-ground"
   },
   {
