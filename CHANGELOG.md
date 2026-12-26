@@ -6093,3 +6093,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ fixture epl-2026-27-regular-r22-gb-eng-sunderland-gb-eng-coventry-city added
   - ✓ fixture epl-2026-27-regular-r22-gb-eng-manchester-united-gb-eng-liverpool added
   - ✓ fixture epl-2026-27-regular-r22-gb-eng-leeds-united-gb-eng-chelsea added
+
+## 2026-12-26 (2026-12-26T14:35:00Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
