@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-26T15:36:27.158Z",
+ "generatedAt": "2026-12-26T17:37:54.806Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 979,
-  "results": 776,
+  "results": 780,
   "pending": 0
  },
  "teams": [
@@ -56747,8 +56747,11 @@
    "away": "gb-eng-sunderland",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Hill Dickinson Stadium",
@@ -56761,8 +56764,25 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862",
+    "https://www.skysports.com/football/everton-vs-sunderland/5870779451477524232"
    ],
+   "goals": [
+    {
+     "minute": 41,
+     "side": "away",
+     "player": "N Angulo",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "N Sadiki",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-26T17:37:54.643Z",
    "venueFrom": "home-ground"
   },
   {
@@ -56781,8 +56801,11 @@
    "away": "gb-eng-brighton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Craven Cottage",
@@ -56795,8 +56818,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862",
+    "https://skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608"
    ],
+   "goals": [
+    {
+     "minute": 6,
+     "side": "away",
+     "player": "Jack Hinshelwood",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "Jack Hinshelwood",
+     "type": "goal"
+    },
+    {
+     "minute": 57,
+     "side": "away",
+     "player": "Charalampos Kostoulas",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "away",
+     "player": "Yasin Ayari",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-26T17:37:54.643Z",
    "venueFrom": "home-ground"
   },
   {
@@ -56815,8 +56867,11 @@
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Portman Road",
@@ -56829,8 +56884,11 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-26T17:37:54.643Z",
    "venueFrom": "home-ground"
   },
   {
@@ -56849,8 +56907,11 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Tottenham Hotspur Stadium",
@@ -56863,8 +56924,19 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862",
+    "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/8805693597095643232"
    ],
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "James Maddison",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-26T17:37:54.643Z",
    "venueFrom": "home-ground"
   },
   {

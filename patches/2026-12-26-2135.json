@@ -1,0 +1,28 @@
+{
+  "run": "2026-12-26T17:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-everton-gb-eng-sunderland", "status": "FT", "score": [0,2],
+      "goals": [
+        { "minute": 41, "side": "away", "player": "N Angulo", "type": "goal" },
+        { "minute": 70, "side": "away", "player": "N Sadiki", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-26", "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862", "https://www.skysports.com/football/everton-vs-sunderland/5870779451477524232"] },
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-fulham-gb-eng-brighton", "status": "FT", "score": [0,4],
+      "goals": [
+        { "minute": 6, "side": "away", "player": "Jack Hinshelwood", "type": "goal" },
+        { "minute": 50, "side": "away", "player": "Jack Hinshelwood", "type": "goal" },
+        { "minute": 57, "side": "away", "player": "Charalampos Kostoulas", "type": "goal" },
+        { "minute": 90, "side": "away", "player": "Yasin Ayari", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-26", "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862", "https://skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608"] },
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-ipswich-town-gb-eng-brentford", "status": "FT", "score": [0,0],
+      "goals": [],
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-26", "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862"] },
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-tottenham-hotspur-gb-eng-bournemouth", "status": "FT", "score": [1,0],
+      "goals": [
+        { "minute": 12, "side": "home", "player": "James Maddison", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football-scores-fixtures/2026-12-26", "https://www.arabnews.com/football/brighton-thrashes-fulham-to-boost-champions-league-qualification-hopes-3017862", "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/8805693597095643232"] }
+  ],
+  "unconfirmed": []
+}
