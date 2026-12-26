@@ -6096,3 +6096,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-26 (2026-12-26T14:35:00Z)
 - 0 change(s) applied, 0 rejected, 1 waiting for a second source
+
+## 2026-12-26 (2026-12-26T15:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r17-gb-eng-aston-villa-gb-eng-leeds-united 2-0 FT

@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-26T15:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-aston-villa-gb-eng-leeds-united", "status": "FT", "score": [2,0],
+      "goals": [
+        { "minute": 16, "side": "home", "player": "Nicolas Jackson", "type": "goal" },
+        { "minute": 28, "side": "home", "player": "Ilia Gruev", "type": "own-goal" }
+      ],
+      "sources": ["https://www.skysports.com/football-scores-fixtures", "https://www.arabnews.com/football/comical-own-goal-helps-aston-villa-beat-leeds-in-premier-league-3017855", "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604"] }
+  ],
+  "unconfirmed": []
+}

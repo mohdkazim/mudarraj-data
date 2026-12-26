@@ -7560,13 +7560,33 @@
    "away": "gb-eng-leeds-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/football-scores-fixtures",
+    "https://www.arabnews.com/football/comical-own-goal-helps-aston-villa-beat-leeds-in-premier-league-3017855",
+    "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604"
+   ],
+   "goals": [
+    {
+     "minute": 16,
+     "side": "home",
+     "player": "Nicolas Jackson",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "Ilia Gruev",
+     "type": "own-goal"
+    }
+   ],
+   "updatedAt": "2026-12-26T15:36:27.001Z"
   },
   {
    "id": "epl-2026-27-regular-r17-gb-eng-everton-gb-eng-sunderland",
