@@ -3700,16 +3700,49 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": null,
    "neutral": false,
    "sources": [
     "https://www.uaeproleague.ae/ar",
     "https://www.uaeproleague.ae/ar/fixtures/6a7a7134-761b-11f1-b32b-0289588efdb9",
-    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83"
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/ajman-3",
+    "https://www.365scores.com/football/match/uae-pro-league-549/ajman-club-al-wasl-8346-8652-549"
    ],
-   "updatedAt": "2026-12-25T01:49:33.281Z"
+   "updatedAt": "2026-12-25T01:49:33.281Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Anas Mittache",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Nicolás Giménez",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Cameron Puertas",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Yuri Matias",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r12-ae-al-nasr-ae-khorfakkan",
@@ -3888,9 +3921,30 @@
    "neutral": false,
    "sources": [
     "https://www.emaratalyoum.com/sports/local/NLLD2UPECJHBXLJG4CY3DHITKQ/",
-    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574332"
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574332",
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fb2-7604-11f1-b32b-0289588efdb9"
    ],
-   "updatedAt": "2026-12-25T18:37:01.712Z"
+   "updatedAt": "2026-12-25T18:37:01.712Z",
+   "goals": [
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Facundo Daniel",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "Christian Benteke",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Kauan Santos",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman",

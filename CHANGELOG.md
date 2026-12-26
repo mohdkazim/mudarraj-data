@@ -6062,3 +6062,34 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-25 (2026-12-25T18:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r12-ae-shabab-al-ahli-ae-al-wahda 1-2 FT
+
+## 2026-12-26 (2026-12-26T01:36:00Z)
+- 28 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-ajman-ae-al-wasl added half-time and scorers to the confirmed result
+  - ✓ result uae-pro-league-2026-27-regular-r12-ae-shabab-al-ahli-ae-al-wahda added scorers to the confirmed result
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-brighton-gb-eng-manchester-united added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-arsenal-gb-eng-ipswich-town added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-brentford-gb-eng-crystal-palace added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-liverpool-gb-eng-coventry-city added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-nottingham-forest-gb-eng-fulham added
+  - ✓ fixture epl-2026-27-regular-r19-gb-eng-sunderland-gb-eng-hull-city added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-coventry-city-gb-eng-everton added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-chelsea-gb-eng-sunderland added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-hull-city-gb-eng-arsenal added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-liverpool-gb-eng-crystal-palace added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-manchester-city-gb-eng-nottingham-forest added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-newcastle-united-gb-eng-fulham added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-aston-villa-gb-eng-manchester-united added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-bournemouth-gb-eng-ipswich-town added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-tottenham-hotspur-gb-eng-leeds-united added
+  - ✓ fixture epl-2026-27-regular-r21-gb-eng-brentford-gb-eng-brighton added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-fulham-gb-eng-aston-villa added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-ipswich-town-gb-eng-hull-city added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-arsenal-gb-eng-newcastle-united added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-brighton-gb-eng-manchester-city added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-crystal-palace-gb-eng-tottenham-hotspur added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-everton-gb-eng-brentford added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-nottingham-forest-gb-eng-bournemouth added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-sunderland-gb-eng-coventry-city added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-manchester-united-gb-eng-liverpool added
+  - ✓ fixture epl-2026-27-regular-r22-gb-eng-leeds-united-gb-eng-chelsea added

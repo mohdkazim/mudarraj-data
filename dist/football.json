@@ -1,10 +1,10 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-25T18:37:01.864Z",
+ "generatedAt": "2026-12-26T01:41:18.867Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
-  "matches": 953,
+  "matches": 979,
   "results": 775,
   "pending": 0
  },
@@ -56373,7 +56373,11 @@
    "status": "FT",
    "score": {
     "home": 2,
-    "away": 2
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
    },
    "venue": {
     "name": {
@@ -56389,9 +56393,38 @@
    "sources": [
     "https://www.uaeproleague.ae/ar",
     "https://www.uaeproleague.ae/ar/fixtures/6a7a7134-761b-11f1-b32b-0289588efdb9",
-    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83"
+    "https://www.alkhaleej.ae/2026-12-23/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%87%D8%AF%D9%81-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%82%D8%A7%D8%AA%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%AF%D9%86%D9%88%D9%83",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/ajman-3",
+    "https://www.365scores.com/football/match/uae-pro-league-549/ajman-club-al-wasl-8346-8652-549"
    ],
    "updatedAt": "2026-12-25T01:49:33.281Z",
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Anas Mittache",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "Nicolás Giménez",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Cameron Puertas",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "side": "home",
+     "player": "Yuri Matias",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -56618,9 +56651,30 @@
    "neutral": false,
    "sources": [
     "https://www.emaratalyoum.com/sports/local/NLLD2UPECJHBXLJG4CY3DHITKQ/",
-    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574332"
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1574332",
+    "https://www.uaeproleague.ae/ar/fixtures/22e17fb2-7604-11f1-b32b-0289588efdb9"
    ],
    "updatedAt": "2026-12-25T18:37:01.712Z",
+   "goals": [
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Facundo Daniel",
+     "type": "goal"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "Christian Benteke",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "home",
+     "player": "Kauan Santos",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -57599,6 +57653,40 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-brighton-gb-eng-manchester-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T12:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-brighton",
+   "away": "gb-eng-manchester-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "American Express Stadium",
+     "ar": "ملعب أمريكان إكسبريس"
+    },
+    "city": {
+     "en": "Brighton",
+     "ar": "برايتون"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "laliga",
    "season": "2026-27",
    "id": "laliga-2026-27-regular-r18-es-rayo-vallecano-es-atletico-madrid",
@@ -57630,6 +57718,176 @@
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
     "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-arsenal-gb-eng-ipswich-town",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-arsenal",
+   "away": "gb-eng-ipswich-town",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Emirates Stadium",
+     "ar": "ملعب الإمارات"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-brentford-gb-eng-crystal-palace",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-brentford",
+   "away": "gb-eng-crystal-palace",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Gtech Community Stadium",
+     "ar": "ملعب جيتك كوميونيتي"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-liverpool-gb-eng-coventry-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-liverpool",
+   "away": "gb-eng-coventry-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Anfield",
+     "ar": "ملعب أنفيلد"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-nottingham-forest-gb-eng-fulham",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-nottingham-forest",
+   "away": "gb-eng-fulham",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "City Ground",
+     "ar": "ملعب سيتي غراوند"
+    },
+    "city": {
+     "en": "Nottingham",
+     "ar": "نوتينغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r19-gb-eng-sunderland-gb-eng-hull-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 19
+   },
+   "kickoff": "2027-01-02T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-sunderland",
+   "away": "gb-eng-hull-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadium of Light",
+     "ar": "ملعب النور"
+    },
+    "city": {
+     "en": "Sunderland",
+     "ar": "سندرلاند"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
    ],
    "venueFrom": "home-ground"
   },
@@ -59253,6 +59511,40 @@
    ]
   },
   {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-coventry-city-gb-eng-everton",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T12:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-coventry-city",
+   "away": "gb-eng-everton",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Coventry Building Society Arena",
+     "ar": "ملعب كوفنتري بيلدينغ سوسايتي أرينا"
+    },
+    "city": {
+     "en": "Coventry",
+     "ar": "كوفنتري"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gF-nt-th-nt-jp",
@@ -59287,6 +59579,176 @@
    ]
   },
   {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-chelsea-gb-eng-sunderland",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-chelsea",
+   "away": "gb-eng-sunderland",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stamford Bridge",
+     "ar": "ملعب ستامفورد بريدج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-hull-city-gb-eng-arsenal",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-hull-city",
+   "away": "gb-eng-arsenal",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "MKM Stadium",
+     "ar": "ملعب إم كيه إم"
+    },
+    "city": {
+     "en": "Hull",
+     "ar": "هال"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-liverpool-gb-eng-crystal-palace",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-liverpool",
+   "away": "gb-eng-crystal-palace",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Anfield",
+     "ar": "ملعب أنفيلد"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-manchester-city-gb-eng-nottingham-forest",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-manchester-city",
+   "away": "gb-eng-nottingham-forest",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Etihad Stadium",
+     "ar": "ملعب الاتحاد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-newcastle-united-gb-eng-fulham",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-newcastle-united",
+   "away": "gb-eng-fulham",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "St James' Park",
+     "ar": "ملعب سانت جيمس بارك"
+    },
+    "city": {
+     "en": "Newcastle",
+     "ar": "نيوكاسل"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gF-nt-id-nt-qa",
@@ -59319,6 +59781,74 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-aston-villa-gb-eng-manchester-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-16T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-aston-villa",
+   "away": "gb-eng-manchester-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Villa Park",
+     "ar": "ملعب فيلا بارك"
+    },
+    "city": {
+     "en": "Birmingham",
+     "ar": "برمنغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-bournemouth-gb-eng-ipswich-town",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-17T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-bournemouth",
+   "away": "gb-eng-ipswich-town",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Vitality Stadium",
+     "ar": "ملعب فيتاليتي"
+    },
+    "city": {
+     "en": "Bournemouth",
+     "ar": "بورنموث"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "asian-cup",
@@ -59387,6 +59917,40 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-tottenham-hotspur-gb-eng-leeds-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-17T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-tottenham-hotspur",
+   "away": "gb-eng-leeds-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Tottenham Hotspur Stadium",
+     "ar": "ملعب توتنهام هوتسبير"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "asian-cup",
@@ -59523,6 +60087,40 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r21-gb-eng-brentford-gb-eng-brighton",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-18T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-brentford",
+   "away": "gb-eng-brighton",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Gtech Community Stadium",
+     "ar": "ملعب جيتك كوميونيتي"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "asian-cup",
@@ -60519,6 +61117,278 @@
    ]
   },
   {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-fulham-gb-eng-aston-villa",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-23T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-fulham",
+   "away": "gb-eng-aston-villa",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Craven Cottage",
+     "ar": "ملعب كرافن كوتيج"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-ipswich-town-gb-eng-hull-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-23T15:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-ipswich-town",
+   "away": "gb-eng-hull-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Portman Road",
+     "ar": "ملعب بورتمان رود"
+    },
+    "city": {
+     "en": "Ipswich",
+     "ar": "إيبسويتش"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-arsenal-gb-eng-newcastle-united",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-23T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-arsenal",
+   "away": "gb-eng-newcastle-united",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Emirates Stadium",
+     "ar": "ملعب الإمارات"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-brighton-gb-eng-manchester-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-23T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-brighton",
+   "away": "gb-eng-manchester-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "American Express Stadium",
+     "ar": "ملعب أمريكان إكسبريس"
+    },
+    "city": {
+     "en": "Brighton",
+     "ar": "برايتون"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-crystal-palace-gb-eng-tottenham-hotspur",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-24T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-crystal-palace",
+   "away": "gb-eng-tottenham-hotspur",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Selhurst Park",
+     "ar": "ملعب سيلهرست بارك"
+    },
+    "city": {
+     "en": "London",
+     "ar": "لندن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-everton-gb-eng-brentford",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-24T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-everton",
+   "away": "gb-eng-brentford",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Hill Dickinson Stadium",
+     "ar": "ملعب هيل ديكنسون"
+    },
+    "city": {
+     "en": "Liverpool",
+     "ar": "ليفربول"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-nottingham-forest-gb-eng-bournemouth",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-24T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-nottingham-forest",
+   "away": "gb-eng-bournemouth",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "City Ground",
+     "ar": "ملعب سيتي غراوند"
+    },
+    "city": {
+     "en": "Nottingham",
+     "ar": "نوتينغهام"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-sunderland-gb-eng-coventry-city",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-24T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-sunderland",
+   "away": "gb-eng-coventry-city",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadium of Light",
+     "ar": "ملعب النور"
+    },
+    "city": {
+     "en": "Sunderland",
+     "ar": "سندرلاند"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-m41",
@@ -60599,6 +61469,40 @@
    ]
   },
   {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-manchester-united-gb-eng-liverpool",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-24T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-manchester-united",
+   "away": "gb-eng-liverpool",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Old Trafford",
+     "ar": "ملعب أولد ترافورد"
+    },
+    "city": {
+     "en": "Manchester",
+     "ar": "مانشستر"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-m43",
@@ -60677,6 +61581,40 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "epl",
+   "season": "2026-27",
+   "id": "epl-2026-27-regular-r22-gb-eng-leeds-united-gb-eng-chelsea",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 22
+   },
+   "kickoff": "2027-01-25T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "gb-eng-leeds-united",
+   "away": "gb-eng-chelsea",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Elland Road",
+     "ar": "ملعب إيلاند رود"
+    },
+    "city": {
+     "en": "Leeds",
+     "ar": "ليدز"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "ucl",
