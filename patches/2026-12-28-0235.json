@@ -1,0 +1,21 @@
+{
+  "run": "2026-12-27T22:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "epl-2026-27-regular-r17-gb-eng-crystal-palace-gb-eng-arsenal",
+      "status": "FT",
+      "score": [1, 1],
+      "ht": [0, 0],
+      "goals": [
+        { "minute": 71, "side": "away", "player": "Kai Havertz", "type": "goal" },
+        { "minute": 80, "side": "home", "player": "Axel Disasi", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.skysports.com/football/crystal-palace-vs-arsenal/7008379296317574232",
+        "https://www.365scores.com/pt-br/news/magazine/arsenal-empata-crystal-palace-ingles/"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}

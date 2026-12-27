@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-27T21:41:47.173Z",
+ "generatedAt": "2026-12-27T22:36:33.400Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2092,
-  "results": 1322,
-  "pending": 1
+  "results": 1323,
+  "pending": 0
  },
  "teams": [
   {
@@ -89960,8 +89960,15 @@
    "away": "gb-eng-arsenal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Selhurst Park",
@@ -89974,8 +89981,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/football/crystal-palace-vs-arsenal/7008379296317574232",
+    "https://www.365scores.com/pt-br/news/magazine/arsenal-empata-crystal-palace-ingles/"
    ],
+   "goals": [
+    {
+     "minute": 71,
+     "side": "away",
+     "player": "Kai Havertz",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "home",
+     "player": "Axel Disasi",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-27T22:36:33.218Z",
    "venueFrom": "home-ground"
   },
   {
