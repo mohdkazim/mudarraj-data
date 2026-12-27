@@ -7853,13 +7853,18 @@
    "away": "gb-eng-chelsea",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.365scores.com/pt-br/news/magazine/joao-pedro-tres-gols-chelsea-coventry-lesao/",
+    "https://www.skysports.com/football/video/13627883/coventry-1-3-chelsea-premier-league-highlights"
+   ],
+   "updatedAt": "2026-12-27T16:37:26.514Z"
   },
   {
    "id": "epl-2026-27-regular-r17-gb-eng-manchester-united-gb-eng-nottingham-forest",
