@@ -6136,3 +6136,6 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-27 (2026-12-27T19:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result epl-2026-27-regular-r17-gb-eng-manchester-united-gb-eng-nottingham-forest 2-0 FT
+
+## 2026-12-28 (2026-12-27T21:35:41Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
