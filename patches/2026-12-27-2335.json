@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-27T19:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "epl-2026-27-regular-r17-gb-eng-manchester-united-gb-eng-nottingham-forest",
+      "status": "FT",
+      "score": [2, 0],
+      "goals": [
+        { "minute": 47, "side": "home", "player": "Youri Tielemans", "type": "goal" },
+        { "minute": 51, "side": "home", "player": "Marcus Rashford", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
+        "https://www.alkhaleej.ae/2026-12-27/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D9%87%D8%B2%D9%85-%D9%86%D9%88%D8%AA%D9%86%D8%BA%D9%87%D8%A7%D9%85-%D9%88%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}
