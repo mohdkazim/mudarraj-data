@@ -1,0 +1,27 @@
+{
+  "run": "2026-12-27T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-newcastle-united-gb-eng-manchester-city", "status": "FT", "score": [1,2],
+      "goals": [
+        { "minute": 17, "side": "away", "player": "Erling Haaland", "type": "goal" },
+        { "minute": 41, "side": "home", "player": "Jacob Murphy", "type": "goal" },
+        { "minute": 44, "side": "away", "player": "Jeremy Doku", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/es/football/match/premier-league-7/manchester-city-newcastle-110-116-7",
+                  "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+                  "https://www.skysports.com/football/news/13626806/newcastle-1-2-man-city-gianluigi-donnarumma-makes-another-error-but-erling-haaland-and-jeremy-doku-fire-enzo-marescas-side-to-victory"] },
+    { "op": "result", "match": "epl-2026-27-regular-r17-gb-eng-hull-city-gb-eng-liverpool", "status": "FT", "score": [1,1],
+      "goals": [
+        { "minute": 45, "extra": 1, "side": "away", "player": "Alexis Mac Allister", "type": "goal" },
+        { "minute": 60, "side": "home", "player": "John Egan", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/hull-city-vs-liverpool/8435814897537915232"] },
+    { "op": "fixture", "match": "uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr", "kickoff": "2026-12-29T12:55:00Z", "timeConfirmed": true, "sources": ["https://www.uaeproleague.ae/ar"] },
+    { "op": "fixture", "match": "uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan", "kickoff": "2026-12-29T12:55:00Z", "timeConfirmed": true, "sources": ["https://www.uaeproleague.ae/ar"] },
+    { "op": "fixture", "match": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman", "kickoff": "2026-12-29T15:45:00Z", "timeConfirmed": true, "sources": ["https://www.uaeproleague.ae/ar/fixtures/22e17f69-7604-11f1-b32b-0289588efdb9", "https://www.uaeproleague.ae/ar"] },
+    { "op": "fixture", "match": "uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba", "kickoff": "2026-12-30T12:55:00Z", "timeConfirmed": true, "sources": ["https://www.uaeproleague.ae/ar"] },
+    { "op": "fixture", "match": "uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta", "kickoff": "2026-12-30T12:55:00Z", "timeConfirmed": true, "sources": ["https://www.uaeproleague.ae/ar"] },
+    { "op": "fixture", "match": "uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas", "kickoff": "2026-12-30T15:45:00Z", "timeConfirmed": true, "sources": ["https://www.uaeproleague.ae/ar"] }
+  ],
+  "unconfirmed": []
+}

@@ -7771,9 +7771,25 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/football-scores-fixtures/2026-12-26",
-    "https://www.arabnews.com/football/liverpool-rage-as-hull-rescue-controversial-draw-3017871"
+    "https://www.arabnews.com/football/liverpool-rage-as-hull-rescue-controversial-draw-3017871",
+    "https://www.skysports.com/football/hull-city-vs-liverpool/8435814897537915232"
    ],
-   "updatedAt": "2026-12-26T20:36:25.205Z"
+   "updatedAt": "2026-12-26T20:36:25.205Z",
+   "goals": [
+    {
+     "minute": 45,
+     "extra": 1,
+     "side": "away",
+     "player": "Alexis Mac Allister",
+     "type": "goal"
+    },
+    {
+     "minute": 60,
+     "side": "home",
+     "player": "John Egan",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r17-gb-eng-newcastle-united-gb-eng-manchester-city",
@@ -7789,13 +7805,39 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.365scores.com/es/football/match/premier-league-7/manchester-city-newcastle-110-116-7",
+    "https://www.skysports.com/football-scores-fixtures/2026-12-26",
+    "https://www.skysports.com/football/news/13626806/newcastle-1-2-man-city-gianluigi-donnarumma-makes-another-error-but-erling-haaland-and-jeremy-doku-fire-enzo-marescas-side-to-victory"
+   ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "away",
+     "player": "Erling Haaland",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Jacob Murphy",
+     "type": "goal"
+    },
+    {
+     "minute": 44,
+     "side": "away",
+     "player": "Jeremy Doku",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-27T01:40:29.190Z"
   },
   {
    "id": "epl-2026-27-regular-r17-gb-eng-coventry-city-gb-eng-chelsea",

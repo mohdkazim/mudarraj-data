@@ -6117,3 +6117,14 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2026-12-27 (2026-12-26T22:35:00Z)
 - 0 change(s) applied, 0 rejected, 1 waiting for a second source
+
+## 2026-12-27 (2026-12-27T01:36:00Z)
+- 8 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r17-gb-eng-newcastle-united-gb-eng-manchester-city 1-2 FT
+  - ✓ result epl-2026-27-regular-r17-gb-eng-hull-city-gb-eng-liverpool added scorers to the confirmed result
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr kick-off 2026-12-29T12:55:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan kick-off 2026-12-29T12:55:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman kick-off 2026-12-29T15:45:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba kick-off 2026-12-30T12:55:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta kick-off 2026-12-30T12:55:00Z
+  - ✓ fixture uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas kick-off 2026-12-30T15:45:00Z
