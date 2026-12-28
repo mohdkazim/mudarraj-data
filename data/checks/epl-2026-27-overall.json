@@ -2,7 +2,7 @@
  "competition": "epl",
  "season": "2026-27",
  "table": "overall",
- "asOf": "2026-12-20T17:42:00Z",
+ "asOf": "2026-12-27T15:36:00Z",
  "rows": [
   {
    "team": "gb-eng-arsenal",
@@ -11,58 +11,58 @@
   },
   {
    "team": "gb-eng-manchester-city",
-   "played": 16,
-   "points": 31
+   "played": 17,
+   "points": 34
   },
   {
    "team": "gb-eng-brighton",
-   "played": 16,
-   "points": 30
+   "played": 17,
+   "points": 33
   },
   {
    "team": "gb-eng-liverpool",
-   "played": 16,
-   "points": 29
+   "played": 17,
+   "points": 30
+  },
+  {
+   "team": "gb-eng-aston-villa",
+   "played": 17,
+   "points": 28
   },
   {
    "team": "gb-eng-leeds-united",
-   "played": 16,
+   "played": 17,
    "points": 27
   },
   {
    "team": "gb-eng-brentford",
-   "played": 16,
+   "played": 17,
+   "points": 26
+  },
+  {
+   "team": "gb-eng-chelsea",
+   "played": 17,
+   "points": 26
+  },
+  {
+   "team": "gb-eng-hull-city",
+   "played": 17,
    "points": 25
   },
   {
    "team": "gb-eng-newcastle-united",
-   "played": 16,
+   "played": 17,
    "points": 25
   },
   {
-   "team": "gb-eng-hull-city",
-   "played": 16,
-   "points": 24
-  },
-  {
-   "team": "gb-eng-chelsea",
-   "played": 15,
+   "team": "gb-eng-tottenham-hotspur",
+   "played": 17,
    "points": 23
   },
   {
    "team": "gb-eng-bournemouth",
-   "played": 16,
+   "played": 17,
    "points": 23
-  },
-  {
-   "team": "gb-eng-aston-villa",
-   "played": 15,
-   "points": 22
-  },
-  {
-   "team": "gb-eng-tottenham-hotspur",
-   "played": 16,
-   "points": 20
   },
   {
    "team": "gb-eng-nottingham-forest",
@@ -71,31 +71,31 @@
   },
   {
    "team": "gb-eng-everton",
-   "played": 16,
+   "played": 17,
    "points": 18
   },
   {
+   "team": "gb-eng-sunderland",
+   "played": 17,
+   "points": 17
+  },
+  {
    "team": "gb-eng-coventry-city",
-   "played": 16,
+   "played": 17,
    "points": 16
   },
   {
-   "team": "gb-eng-sunderland",
-   "played": 16,
-   "points": 14
+   "team": "gb-eng-fulham",
+   "played": 17,
+   "points": 13
   },
   {
-   "team": "gb-eng-fulham",
-   "played": 16,
+   "team": "gb-eng-ipswich-town",
+   "played": 17,
    "points": 13
   },
   {
    "team": "gb-eng-crystal-palace",
-   "played": 16,
-   "points": 12
-  },
-  {
-   "team": "gb-eng-ipswich-town",
    "played": 16,
    "points": 12
   },
@@ -106,6 +106,6 @@
   }
  ],
  "sources": [
-  "https://www.skysports.com/premier-league-table"
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/table/7925064469202080232"
  ]
 }

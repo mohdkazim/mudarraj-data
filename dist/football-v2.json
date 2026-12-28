@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-27T22:36:33.400Z",
+ "generatedAt": "2026-12-28T01:39:15.663Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2092,
-  "results": 1323,
+  "results": 1324,
   "pending": 0
  },
  "teams": [
@@ -72826,6 +72826,82 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 7
+   },
+   "kickoff": "2026-11-28T15:30:00Z",
+   "timeConfirmed": false,
+   "home": "ae-al-wasl",
+   "away": "ae-al-dhafra",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 2
+   },
+   "venue": {
+    "name": {
+     "en": "Zabeel Stadium",
+     "ar": "استاد زعبيل"
+    },
+    "city": {
+     "en": "Dubai",
+     "ar": "دبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.albayan.ae/sports/uae-stadiums/1568225",
+    "https://sharjah24.ae/en/Articles/2026/11/28/a14"
+   ],
+   "goals": [
+    {
+     "minute": 20,
+     "side": "home",
+     "player": "Mehdi Taremi",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "home",
+     "player": "Sergio Pereira",
+     "type": "goal"
+    },
+    {
+     "minute": 43,
+     "side": "home",
+     "player": "Sergio Pereira",
+     "type": "goal"
+    },
+    {
+     "minute": 48,
+     "side": "home",
+     "player": "Sergio Pereira",
+     "type": "goal"
+    },
+    {
+     "minute": 73,
+     "side": "away",
+     "player": "Dramane Coumaré",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "away",
+     "player": "Dominique Mendy",
+     "type": "penalty"
+    }
+   ],
+   "updatedAt": "2026-12-28T01:39:15.503Z"
+  },
+  {
    "competition": "serie-a",
    "season": "2026-27",
    "id": "serie-a-2026-27-regular-r13-it-torino-it-lazio",
@@ -90075,43 +90151,6 @@
     "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
     "https://www.albayan.ae/sports/uae-stadiums/1562418",
     "https://www.uaeproleague.ae/ar"
-   ]
-  },
-  {
-   "competition": "uae-pro-league",
-   "season": "2026-27",
-   "id": "uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 7
-   },
-   "kickoff": "2026-12-29T15:30:00Z",
-   "timeConfirmed": false,
-   "home": "ae-al-wasl",
-   "away": "ae-al-dhafra",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Zabeel Stadium",
-     "ar": "استاد زعبيل"
-    },
-    "city": {
-     "en": "Dubai",
-     "ar": "دبي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f72-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418"
    ]
   },
   {
