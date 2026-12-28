@@ -1,0 +1,8 @@
+{
+  "run": "2026-12-28T01:55:00Z",
+  "changes": [
+    { "op": "fixture", "competition": "uae-pro-league", "season": "2026-27", "stage": {"key":"regular","type":"league","round":13},
+      "home": "ae-al-wahda", "away": "ae-al-jazira", "kickoff": "2027-01-03T16:00:00Z", "timeConfirmed": true,
+      "sources": ["https://www.albayan.ae/sports/uae-stadiums/1574254"] }
+  ]
+}

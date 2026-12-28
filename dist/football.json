@@ -1,10 +1,10 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-28T01:39:15.663Z",
+ "generatedAt": "2026-12-28T01:40:26.740Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
-  "matches": 979,
+  "matches": 980,
   "results": 786,
   "pending": 0
  },
@@ -58363,6 +58363,40 @@
    "sources": [
     "https://www.laliga.com/en-GB/laliga-easports/results",
     "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "uae-pro-league",
+   "season": "2026-27",
+   "id": "uae-pro-league-2026-27-regular-r13-ae-al-wahda-ae-al-jazira",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2027-01-03T16:00:00Z",
+   "timeConfirmed": true,
+   "home": "ae-al-wahda",
+   "away": "ae-al-jazira",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Al Nahyan Stadium",
+     "ar": "استاد آل نهيان"
+    },
+    "city": {
+     "en": "Abu Dhabi",
+     "ar": "أبوظبي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://www.albayan.ae/sports/uae-stadiums/1574254"
    ],
    "venueFrom": "home-ground"
   },

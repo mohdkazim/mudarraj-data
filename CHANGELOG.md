@@ -6150,3 +6150,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result uae-pro-league-2026-27-regular-r07-ae-al-wasl-ae-al-dhafra 4-2 FT
   - ✓ table-check epl overall reference table epl overall (20 rows)
   - ✓ table-check laliga overall reference table laliga overall (20 rows)
+
+## 2026-12-28 (2026-12-28T01:55:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ fixture uae-pro-league-2026-27-regular-r13-ae-al-wahda-ae-al-jazira added

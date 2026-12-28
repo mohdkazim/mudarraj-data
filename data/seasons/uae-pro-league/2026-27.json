@@ -4226,6 +4226,28 @@
     "https://www.albayan.ae/sports/uae-stadiums/1562418",
     "https://www.uaeproleague.ae/ar"
    ]
+  },
+  {
+   "id": "uae-pro-league-2026-27-regular-r13-ae-al-wahda-ae-al-jazira",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 13
+   },
+   "kickoff": "2027-01-03T16:00:00Z",
+   "timeConfirmed": true,
+   "home": "ae-al-wahda",
+   "away": "ae-al-jazira",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.albayan.ae/sports/uae-stadiums/1574254"
+   ]
   }
  ]
 }
