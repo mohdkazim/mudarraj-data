@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-29T19:35:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman", "status": "FT", "score": [3, 0], "ht": [1, 0],
+      "goals": [
+        { "minute": 7, "side": "home", "player": "Abdulrahman Rakan", "type": "own-goal" },
+        { "minute": 59, "side": "home", "player": "Ismail Moumene", "type": "own-goal" },
+        { "minute": 84, "side": "home", "player": "Matias Palacios", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.uaeproleague.ae/en/fixtures/22e17f69-7604-11f1-b32b-0289588efdb9",
+        "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575044",
+        "https://www.emaratalyoum.com/sports/local/UTZGTKF6YVGB5LNRWWZFH5KT4U/"
+      ] }
+  ]
+}

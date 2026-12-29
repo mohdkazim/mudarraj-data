@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-29T15:43:23.426Z",
+ "generatedAt": "2026-12-29T19:37:09.375Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 980,
-  "results": 788,
+  "results": 789,
   "pending": 0
  },
  "teams": [
@@ -57445,8 +57445,15 @@
    "away": "ae-ajman",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Hazza bin Zayed Stadium",
@@ -57459,13 +57466,31 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4678&r=7&s=2026-2027",
-    "https://www.365scores.com/en-uk/football/match/uae-pro-league-549/ajman-club-al-ain-8353-8652-549#id=4866922",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418",
-    "https://www.uaeproleague.ae/ar/fixtures/22e17f69-7604-11f1-b32b-0289588efdb9",
-    "https://www.uaeproleague.ae/ar"
+    "https://www.uaeproleague.ae/en/fixtures/22e17f69-7604-11f1-b32b-0289588efdb9",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575044",
+    "https://www.emaratalyoum.com/sports/local/UTZGTKF6YVGB5LNRWWZFH5KT4U/"
    ],
+   "goals": [
+    {
+     "minute": 7,
+     "side": "home",
+     "player": "Abdulrahman Rakan",
+     "type": "own-goal"
+    },
+    {
+     "minute": 59,
+     "side": "home",
+     "player": "Ismail Moumene",
+     "type": "own-goal"
+    },
+    {
+     "minute": 84,
+     "side": "home",
+     "player": "Matias Palacios",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T19:37:09.143Z",
    "venueFrom": "home-ground"
   },
   {
