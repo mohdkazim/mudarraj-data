@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-29T22:35:00Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-hull-city-gb-eng-leeds-united", "status": "FT", "score": [0,5],
+      "goals": [
+        { "minute": 5, "side": "away", "player": "D Calvert-Lewin", "type": "penalty" },
+        { "minute": 37, "side": "away", "player": "J Justin", "type": "goal" },
+        { "minute": 40, "side": "away", "player": "N Elvedi", "type": "goal" },
+        { "minute": 80, "side": "away", "player": "A Stach", "type": "goal" },
+        { "minute": 87, "side": "away", "player": "A Stach", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures", "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228", "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-tottenham-hotspur-gb-eng-brighton", "status": "FT", "score": [1,1],
+      "goals": [
+        { "minute": 4, "side": "home", "player": "Omar Marmoush", "type": "goal" },
+        { "minute": 33, "side": "away", "player": "C Kostoulas", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures", "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228", "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r18-gb-eng-everton-gb-eng-manchester-city", "claim": "0-0", "sources": ["https://www.skysports.com/premier-league-scores-fixtures"] }
+  ]
+}

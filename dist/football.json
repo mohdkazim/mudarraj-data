@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-29T19:37:09.375Z",
+ "generatedAt": "2026-12-29T22:37:12.227Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 980,
-  "results": 789,
-  "pending": 0
+  "results": 791,
+  "pending": 1
  },
  "teams": [
   {
@@ -57509,8 +57509,11 @@
    "away": "gb-eng-leeds-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "MKM Stadium",
@@ -57523,8 +57526,43 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228",
+    "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619"
    ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "D Calvert-Lewin",
+     "type": "penalty"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "J Justin",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "N Elvedi",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "A Stach",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "A Stach",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T22:37:12.002Z",
    "venueFrom": "home-ground"
   },
   {
@@ -57543,8 +57581,11 @@
    "away": "gb-eng-brighton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": {
     "name": {
      "en": "Tottenham Hotspur Stadium",
@@ -57557,8 +57598,25 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228",
+    "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623"
    ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Omar Marmoush",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "C Kostoulas",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T22:37:12.002Z",
    "venueFrom": "home-ground"
   },
   {

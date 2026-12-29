@@ -6167,3 +6167,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-29 (2026-12-29T19:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman 3-0 FT
+
+## 2026-12-30 (2026-12-29T22:35:00Z)
+- 2 change(s) applied, 0 rejected, 1 waiting for a second source
+  - ✓ result epl-2026-27-regular-r18-gb-eng-hull-city-gb-eng-leeds-united 0-5 FT
+  - ✓ result epl-2026-27-regular-r18-gb-eng-tottenham-hotspur-gb-eng-brighton 1-1 FT

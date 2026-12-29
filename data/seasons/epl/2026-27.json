@@ -7997,13 +7997,51 @@
    "away": "gb-eng-leeds-united",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 5
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228",
+    "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619"
+   ],
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "D Calvert-Lewin",
+     "type": "penalty"
+    },
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "J Justin",
+     "type": "goal"
+    },
+    {
+     "minute": 40,
+     "side": "away",
+     "player": "N Elvedi",
+     "type": "goal"
+    },
+    {
+     "minute": 80,
+     "side": "away",
+     "player": "A Stach",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "A Stach",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T22:37:12.002Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-tottenham-hotspur-gb-eng-brighton",
@@ -8019,13 +8057,33 @@
    "away": "gb-eng-brighton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.arabnews.com/football/leeds-go-fourth-with-big-win-at-hull-brighton-draw-at-spurs-3018228",
+    "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623"
+   ],
+   "goals": [
+    {
+     "minute": 4,
+     "side": "home",
+     "player": "Omar Marmoush",
+     "type": "goal"
+    },
+    {
+     "minute": 33,
+     "side": "away",
+     "player": "C Kostoulas",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T22:37:12.002Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-everton-gb-eng-manchester-city",
