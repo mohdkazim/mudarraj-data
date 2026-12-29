@@ -4034,8 +4034,15 @@
    "away": "ae-al-nasr",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Sharjah Stadium",
@@ -4048,13 +4055,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f74-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418",
-    "https://www.uaeproleague.ae/ar"
-   ]
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1064",
+    "https://www.emaratalyoum.com/sports/local/GUO3TSOKGJHL3APQIBIIVDPPSQ/"
+   ],
+   "goals": [
+    {
+     "minute": 17,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "home",
+     "player": "Igor Coronado",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "extra": 3,
+     "side": "home",
+     "player": "Ramon Mierez",
+     "type": "own-goal"
+    },
+    {
+     "minute": 70,
+     "side": "home",
+     "player": "Kodjo Laba",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T15:43:23.199Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan",
@@ -4070,8 +4101,15 @@
    "away": "ae-khorfakkan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "ht": [
+     0,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Maktoum Stadium",
@@ -4084,13 +4122,18 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f6a-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418",
-    "https://www.uaeproleague.ae/ar"
-   ]
+    "https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1063",
+    "https://www.emaratalyoum.com/sports/local/TEZGFKZLEJG4NJFHZAGNMCBP3Q/"
+   ],
+   "goals": [
+    {
+     "minute": 51,
+     "side": "away",
+     "player": "Ailton Felipe",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-29T15:43:23.199Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r07-ae-al-ain-ae-ajman",

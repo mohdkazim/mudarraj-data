@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-29T15:35:00Z",
+  "changes": [
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr", "status": "FT", "score": [4,0], "ht": [3,0],
+      "goals": [
+        { "minute": 17, "side": "home", "player": "Kodjo Laba", "type": "goal" },
+        { "minute": 45, "side": "home", "player": "Igor Coronado", "type": "goal" },
+        { "minute": 45, "extra": 3, "side": "home", "player": "Ramon Mierez", "type": "own-goal" },
+        { "minute": 70, "side": "home", "player": "Kodjo Laba", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1064", "https://www.emaratalyoum.com/sports/local/GUO3TSOKGJHL3APQIBIIVDPPSQ/"] },
+    { "op": "result", "match": "uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan", "status": "FT", "score": [0,1], "ht": [0,0],
+      "goals": [
+        { "minute": 51, "side": "away", "player": "Ailton Felipe", "type": "goal" }
+      ],
+      "sources": ["https://www.uaeproleague.ae/ar/news-and-gallery/adnoc-pro-league-1063", "https://www.emaratalyoum.com/sports/local/TEZGFKZLEJG4NJFHZAGNMCBP3Q/"] }
+  ],
+  "unconfirmed": []
+}

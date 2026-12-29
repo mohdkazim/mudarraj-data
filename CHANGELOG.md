@@ -6158,3 +6158,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-29 (2026-12-29T01:36:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result epl-2026-27-regular-r17-gb-eng-coventry-city-gb-eng-chelsea added half-time and scorers to the confirmed result
+
+## 2026-12-29 (2026-12-29T15:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r07-ae-sharjah-ae-al-nasr 4-0 FT
+  - ✓ result uae-pro-league-2026-27-regular-r07-ae-united-ae-khorfakkan 0-1 FT
