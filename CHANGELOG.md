@@ -6154,3 +6154,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-28 (2026-12-28T01:55:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ fixture uae-pro-league-2026-27-regular-r13-ae-al-wahda-ae-al-jazira added
+
+## 2026-12-29 (2026-12-29T01:36:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r17-gb-eng-coventry-city-gb-eng-chelsea added half-time and scorers to the confirmed result

@@ -1,6 +1,6 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-28T01:40:26.740Z",
+ "generatedAt": "2026-12-29T01:39:25.667Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
@@ -57149,7 +57149,11 @@
    "status": "FT",
    "score": {
     "home": 1,
-    "away": 3
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
    },
    "venue": {
     "name": {
@@ -57164,9 +57168,36 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/pt-br/news/magazine/joao-pedro-tres-gols-chelsea-coventry-lesao/",
-    "https://www.skysports.com/football/video/13627883/coventry-1-3-chelsea-premier-league-highlights"
+    "https://www.skysports.com/football/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+    "https://www.365scores.com/en-us/football/match/premier-league-7/chelsea-coventry-24-106-7"
    ],
    "updatedAt": "2026-12-27T16:37:26.514Z",
+   "goals": [
+    {
+     "minute": 7,
+     "side": "away",
+     "player": "João Pedro",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "away",
+     "player": "João Pedro",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "João Pedro",
+     "type": "goal"
+    },
+    {
+     "minute": 76,
+     "side": "home",
+     "player": "Ephron Mason-Clark",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
