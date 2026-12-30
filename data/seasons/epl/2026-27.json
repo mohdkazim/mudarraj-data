@@ -8216,13 +8216,21 @@
    "away": "gb-eng-nottingham-forest",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"
+   ],
+   "updatedAt": "2026-12-30T21:38:27.887Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-aston-villa-gb-eng-liverpool",

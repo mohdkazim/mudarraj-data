@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-30T21:38:27Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest", "status": "FT", "score": [2,2], "ht": [2,0], "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford", "claim": "1-3", "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"] },
+    { "match": "epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth", "claim": "0-2", "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"] },
+    { "match": "epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal", "claim": "1-2", "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"] },
+    { "match": "epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland", "claim": "2-0", "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"] }
+  ]
+}

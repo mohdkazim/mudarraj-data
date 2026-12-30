@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-30T18:43:00.633Z",
+ "generatedAt": "2026-12-30T21:38:28.048Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 980,
-  "results": 795,
-  "pending": 0
+  "results": 796,
+  "pending": 4
  },
  "teams": [
   {
@@ -58016,8 +58016,15 @@
    "away": "gb-eng-nottingham-forest",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "St James' Park",
@@ -58030,8 +58037,9 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"
    ],
+   "updatedAt": "2026-12-30T21:38:27.887Z",
    "venueFrom": "home-ground"
   },
   {

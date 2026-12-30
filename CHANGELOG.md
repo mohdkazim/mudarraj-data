@@ -6214,3 +6214,7 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas 4-1 FT
   - ✓ result uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba added scorers to the confirmed result
+
+## 2026-12-31 (2026-12-30T21:38:27Z)
+- 1 change(s) applied, 0 rejected, 4 waiting for a second source
+  - ✓ result epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest 2-2 FT
