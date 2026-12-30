@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-30T01:39:25.290Z",
+ "generatedAt": "2026-12-30T16:37:25.687Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2093,
-  "results": 1330,
+  "results": 1332,
   "pending": 0
  },
  "teams": [
@@ -90474,8 +90474,15 @@
    "away": "ae-hatta",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Al Nahyan Stadium",
@@ -90488,13 +90495,24 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f6c-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418",
-    "https://www.uaeproleague.ae/ar"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575206",
+    "https://www.emaratalyoum.com/sports/local/WU7MKH3EAZDJVEYYM5RPDQ7EUQ/"
+   ],
+   "goals": [
+    {
+     "minute": 30,
+     "side": "home",
+     "player": "Christian Benteke",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "home",
+     "player": "Christian Benteke",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-30T16:37:25.544Z"
   },
   {
    "competition": "uae-pro-league",
@@ -90512,8 +90530,15 @@
    "away": "ae-kalba",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 3,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Rashid Stadium",
@@ -90526,13 +90551,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f70-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418",
-    "https://www.uaeproleague.ae/ar"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575207",
+    "https://www.emaratalyoum.com/sports/local/QIADTJSTB5D2ZPWKH3ADWVO36A/"
+   ],
+   "updatedAt": "2026-12-30T16:37:25.544Z"
   },
   {
    "competition": "uae-pro-league",
