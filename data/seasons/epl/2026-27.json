@@ -8128,13 +8128,18 @@
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": null,
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+   ],
+   "updatedAt": "2026-12-30T22:37:33.963Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth",
@@ -8150,13 +8155,18 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+   ],
+   "updatedAt": "2026-12-30T22:37:33.963Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal",
@@ -8172,13 +8182,18 @@
    "away": "gb-eng-arsenal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": null,
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+   ],
+   "updatedAt": "2026-12-30T22:37:33.963Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland",
@@ -8194,13 +8209,18 @@
    "away": "gb-eng-sunderland",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+   ],
+   "updatedAt": "2026-12-30T22:37:33.963Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest",

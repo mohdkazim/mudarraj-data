@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-30T21:38:28.048Z",
+ "generatedAt": "2026-12-30T22:37:34.081Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 980,
-  "results": 796,
-  "pending": 4
+  "results": 800,
+  "pending": 2
  },
  "teams": [
   {
@@ -57880,8 +57880,11 @@
    "away": "gb-eng-brentford",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3
+   },
    "venue": {
     "name": {
      "en": "Coventry Building Society Arena",
@@ -57894,8 +57897,10 @@
    },
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-30T22:37:33.963Z",
    "venueFrom": "home-ground"
   },
   {
@@ -57914,8 +57919,11 @@
    "away": "gb-eng-bournemouth",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Selhurst Park",
@@ -57928,8 +57936,10 @@
    },
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-30T22:37:33.963Z",
    "venueFrom": "home-ground"
   },
   {
@@ -57948,8 +57958,11 @@
    "away": "gb-eng-arsenal",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
    "venue": {
     "name": {
      "en": "Craven Cottage",
@@ -57962,8 +57975,10 @@
    },
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-30T22:37:33.963Z",
    "venueFrom": "home-ground"
   },
   {
@@ -57982,8 +57997,11 @@
    "away": "gb-eng-sunderland",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Old Trafford",
@@ -57996,8 +58014,10 @@
    },
    "neutral": false,
    "sources": [
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
     "https://www.skysports.com/premier-league-scores-fixtures"
    ],
+   "updatedAt": "2026-12-30T22:37:33.963Z",
    "venueFrom": "home-ground"
   },
   {

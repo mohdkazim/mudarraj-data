@@ -1,0 +1,13 @@
+{
+  "run": "2026-12-30T22:37:33Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford", "status": "FT", "score": [1,3], "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7", "https://www.skysports.com/premier-league-scores-fixtures"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth", "status": "FT", "score": [0,2], "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7", "https://www.skysports.com/premier-league-scores-fixtures"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal", "status": "FT", "score": [1,2], "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7", "https://www.skysports.com/premier-league-scores-fixtures"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland", "status": "FT", "score": [2,0], "sources": ["https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7", "https://www.skysports.com/premier-league-scores-fixtures"] }
+  ],
+  "unconfirmed": [
+    { "match": "epl-2026-27-regular-r18-gb-eng-aston-villa-gb-eng-liverpool", "claim": "2-5", "sources": ["https://www.skysports.com/premier-league-scores-fixtures"] },
+    { "match": "epl-2026-27-regular-r18-gb-eng-ipswich-town-gb-eng-chelsea", "claim": "0-4", "sources": ["https://www.skysports.com/premier-league-scores-fixtures"] }
+  ]
+}

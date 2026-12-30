@@ -6218,3 +6218,10 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2026-12-31 (2026-12-30T21:38:27Z)
 - 1 change(s) applied, 0 rejected, 4 waiting for a second source
   - ✓ result epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest 2-2 FT
+
+## 2026-12-31 (2026-12-30T22:37:33Z)
+- 4 change(s) applied, 0 rejected, 2 waiting for a second source
+  - ✓ result epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford 1-3 FT
+  - ✓ result epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth 0-2 FT
+  - ✓ result epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal 1-2 FT
+  - ✓ result epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland 2-0 FT
