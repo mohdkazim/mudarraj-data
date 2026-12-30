@@ -4279,7 +4279,39 @@
     "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575207",
     "https://www.emaratalyoum.com/sports/local/QIADTJSTB5D2ZPWKH3ADWVO36A/"
    ],
-   "updatedAt": "2026-12-30T16:37:25.544Z"
+   "updatedAt": "2026-12-30T16:37:25.544Z",
+   "goals": [
+    {
+     "minute": 10,
+     "side": "away",
+     "player": "Carlos Filho",
+     "type": "goal"
+    },
+    {
+     "minute": 15,
+     "side": "home",
+     "player": "Kauan Santos",
+     "type": "penalty"
+    },
+    {
+     "minute": 70,
+     "side": "away",
+     "player": "Guilherme Cunha",
+     "type": "goal"
+    },
+    {
+     "minute": 81,
+     "side": "away",
+     "player": "Neto",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "side": "home",
+     "player": "Matheus Lima",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas",
@@ -4295,8 +4327,15 @@
    "away": "ae-bani-yas",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Mohammed bin Zayed Stadium",
@@ -4309,13 +4348,42 @@
    },
    "neutral": false,
    "sources": [
-    "https://uaeproleague.ae/en/fixtures/22e17f6e-7604-11f1-b32b-0289588efdb9",
-    "https://www.365scores.com/en-us/football/match/uae-pro-league-549/al-dhafra-al-wasl-8346-8352-549",
-    "https://www.ysscores.com/ar/match/6366041/Al-Wasl-FC-vs-Al-Dhafra-FC",
-    "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4703286/-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86--%D8%AA%D9%85%D9%84%D8%A3-%D9%81%D8%B1%D8%A7%D8%BA%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85",
-    "https://www.albayan.ae/sports/uae-stadiums/1562418",
-    "https://www.uaeproleague.ae/ar"
-   ]
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575241",
+    "https://www.emaratalyoum.com/sports/local/NS46IVG3HNARFJDJMPNL2S2JW4/"
+   ],
+   "goals": [
+    {
+     "minute": 33,
+     "side": "home",
+     "player": "Anderson Talisca",
+     "type": "goal"
+    },
+    {
+     "minute": 42,
+     "side": "home",
+     "player": "Anderson Talisca",
+     "type": "goal"
+    },
+    {
+     "minute": 47,
+     "side": "home",
+     "player": "Vinicius Mello",
+     "type": "goal"
+    },
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "Fawaz Awana",
+     "type": "goal"
+    },
+    {
+     "minute": 86,
+     "side": "home",
+     "player": "Malcom",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-30T18:43:00.421Z"
   },
   {
    "id": "uae-pro-league-2026-27-regular-r13-ae-al-wahda-ae-al-jazira",

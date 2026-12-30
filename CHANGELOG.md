@@ -6209,3 +6209,8 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result uae-pro-league-2026-27-regular-r07-ae-al-wahda-ae-hatta 2-0 FT
   - ✓ result uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba 2-3 FT
+
+## 2026-12-30 (2026-12-30T18:35:00Z)
+- 2 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas 4-1 FT
+  - ✓ result uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba added scorers to the confirmed result

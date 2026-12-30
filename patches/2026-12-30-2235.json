@@ -1,0 +1,41 @@
+{
+  "run": "2026-12-30T18:35:00Z",
+  "changes": [
+    {
+      "op": "result",
+      "match": "uae-pro-league-2026-27-regular-r07-ae-al-jazira-ae-bani-yas",
+      "status": "FT",
+      "score": [4, 1],
+      "ht": [2, 0],
+      "goals": [
+        { "minute": 33, "side": "home", "player": "Anderson Talisca", "type": "goal" },
+        { "minute": 42, "side": "home", "player": "Anderson Talisca", "type": "goal" },
+        { "minute": 47, "side": "home", "player": "Vinicius Mello", "type": "goal" },
+        { "minute": 72, "side": "away", "player": "Fawaz Awana", "type": "goal" },
+        { "minute": 86, "side": "home", "player": "Malcom", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575241",
+        "https://www.emaratalyoum.com/sports/local/NS46IVG3HNARFJDJMPNL2S2JW4/"
+      ]
+    },
+    {
+      "op": "result",
+      "match": "uae-pro-league-2026-27-regular-r07-ae-shabab-al-ahli-ae-kalba",
+      "status": "FT",
+      "score": [2, 3],
+      "ht": [1, 1],
+      "goals": [
+        { "minute": 10, "side": "away", "player": "Carlos Filho", "type": "goal" },
+        { "minute": 15, "side": "home", "player": "Kauan Santos", "type": "penalty" },
+        { "minute": 70, "side": "away", "player": "Guilherme Cunha", "type": "goal" },
+        { "minute": 81, "side": "away", "player": "Neto", "type": "goal" },
+        { "minute": 90, "side": "home", "player": "Matheus Lima", "type": "goal" }
+      ],
+      "sources": [
+        "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575207"
+      ]
+    }
+  ],
+  "unconfirmed": []
+}
