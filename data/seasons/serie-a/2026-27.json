@@ -8284,17 +8284,17 @@
    ]
   },
   {
-   "id": "serie-a-2026-27-regular-r20-it-ac-milan-it-torino",
+   "id": "serie-a-2026-27-regular-r20-it-parma-it-inter-milan",
    "stage": {
     "key": "regular",
     "type": "league",
     "group": null,
     "round": 20
    },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-ac-milan",
-   "away": "it-torino",
+   "kickoff": "2027-01-15T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "it-parma",
+   "away": "it-inter-milan",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -8302,7 +8302,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8313,8 +8314,8 @@
     "group": null,
     "round": 20
    },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-15T19:45:00Z",
+   "timeConfirmed": true,
    "home": "it-atalanta",
    "away": "it-roma",
    "homePlaceholder": null,
@@ -8324,7 +8325,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8335,8 +8337,8 @@
     "group": null,
     "round": 20
    },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-16T14:00:00Z",
+   "timeConfirmed": true,
    "home": "it-cagliari",
    "away": "it-como",
    "homePlaceholder": null,
@@ -8346,29 +8348,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r20-it-juventus-it-genoa",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-juventus",
-   "away": "it-genoa",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8379,8 +8360,8 @@
     "group": null,
     "round": 20
    },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-16T17:00:00Z",
+   "timeConfirmed": true,
    "home": "it-lazio",
    "away": "it-bologna",
    "homePlaceholder": null,
@@ -8390,7 +8371,31 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r20-it-napoli-it-fiorentina",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-16T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-napoli",
+   "away": "it-fiorentina",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8416,50 +8421,6 @@
    ]
   },
   {
-   "id": "serie-a-2026-27-regular-r20-it-napoli-it-fiorentina",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-napoli",
-   "away": "it-fiorentina",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r20-it-parma-it-inter-milan",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-parma",
-   "away": "it-inter-milan",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ]
-  },
-  {
    "id": "serie-a-2026-27-regular-r20-it-sassuolo-it-monza",
    "stage": {
     "key": "regular",
@@ -8468,7 +8429,7 @@
     "round": 20
    },
    "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "it-sassuolo",
    "away": "it-monza",
    "homePlaceholder": null,
@@ -8478,7 +8439,54 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r20-it-ac-milan-it-torino",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-17T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-ac-milan",
+   "away": "it-torino",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r20-it-juventus-it-genoa",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-17T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-juventus",
+   "away": "it-genoa",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8489,8 +8497,8 @@
     "group": null,
     "round": 20
    },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-18T19:45:00Z",
+   "timeConfirmed": true,
    "home": "it-venezia",
    "away": "it-frosinone",
    "homePlaceholder": null,
@@ -8500,7 +8508,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8511,8 +8520,8 @@
     "group": null,
     "round": 21
    },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-22T19:45:00Z",
+   "timeConfirmed": true,
    "home": "it-bologna",
    "away": "it-atalanta",
    "homePlaceholder": null,
@@ -8522,7 +8531,123 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r21-it-genoa-it-parma",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-genoa",
+   "away": "it-parma",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r21-it-lecce-it-torino",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-lecce",
+   "away": "it-torino",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r21-it-roma-it-udinese",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": false,
+   "home": "it-roma",
+   "away": "it-udinese",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r21-it-inter-milan-it-venezia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-inter-milan",
+   "away": "it-venezia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "id": "serie-a-2026-27-regular-r21-it-fiorentina-it-sassuolo",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-24T11:30:00Z",
+   "timeConfirmed": true,
+   "home": "it-fiorentina",
+   "away": "it-sassuolo",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8534,7 +8659,7 @@
     "round": 21
    },
    "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "it-como",
    "away": "it-napoli",
    "homePlaceholder": null,
@@ -8544,29 +8669,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r21-it-fiorentina-it-sassuolo",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-fiorentina",
-   "away": "it-sassuolo",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8577,8 +8681,8 @@
     "group": null,
     "round": 21
    },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-24T17:00:00Z",
+   "timeConfirmed": true,
    "home": "it-frosinone",
    "away": "it-ac-milan",
    "homePlaceholder": null,
@@ -8588,51 +8692,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r21-it-genoa-it-parma",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-genoa",
-   "away": "it-parma",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r21-it-inter-milan-it-venezia",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-inter-milan",
-   "away": "it-venezia",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8643,8 +8704,8 @@
     "group": null,
     "round": 21
    },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-24T19:45:00Z",
+   "timeConfirmed": true,
    "home": "it-juventus",
    "away": "it-cagliari",
    "homePlaceholder": null,
@@ -8654,29 +8715,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r21-it-lecce-it-torino",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-lecce",
-   "away": "it-torino",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {
@@ -8687,7 +8727,7 @@
     "group": null,
     "round": 21
    },
-   "kickoff": "2027-01-24T14:00:00Z",
+   "kickoff": "2027-01-25T14:00:00Z",
    "timeConfirmed": false,
    "home": "it-monza",
    "away": "it-lazio",
@@ -8698,29 +8738,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ]
-  },
-  {
-   "id": "serie-a-2026-27-regular-r21-it-roma-it-udinese",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-roma",
-   "away": "it-udinese",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ]
   },
   {

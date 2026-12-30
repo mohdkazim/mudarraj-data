@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-29T22:37:12.227Z",
+ "generatedAt": "2026-12-30T01:39:25.290Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2093,
-  "results": 1329,
-  "pending": 1
+  "results": 1330,
+  "pending": 0
  },
  "teams": [
   {
@@ -90433,8 +90433,11 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Hill Dickinson Stadium",
@@ -90447,8 +90450,12 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+    "https://gulfnews.com/sport/football/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs-1.500800017"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-30T01:39:25.175Z",
    "venueFrom": "home-ground"
   },
   {
@@ -95361,6 +95368,111 @@
    ]
   },
   {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-parma-it-inter-milan",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-15T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "it-parma",
+   "away": "it-inter-milan",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Ennio Tardini",
+     "ar": "ملعب إنيو تارديني"
+    },
+    "city": {
+     "en": "Parma",
+     "ar": "بارما"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r17-de-vfb-stuttgart-de-mainz-05",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-15T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-vfb-stuttgart",
+   "away": "de-mainz-05",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "MHPArena",
+     "ar": "إم إتش بي أرينا"
+    },
+    "city": {
+     "en": "Stuttgart",
+     "ar": "شتوتغارت"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-atalanta-it-roma",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-15T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-atalanta",
+   "away": "it-roma",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Gewiss Stadium",
+     "ar": "ملعب جيويس"
+    },
+    "city": {
+     "en": "Bergamo",
+     "ar": "بيرغامو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r21-gb-eng-coventry-city-gb-eng-everton",
@@ -95391,6 +95503,41 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-cagliari-it-como",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-16T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-cagliari",
+   "away": "it-como",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Unipol Domus",
+     "ar": "ملعب أونيبول دوموس"
+    },
+    "city": {
+     "en": "Cagliari",
+     "ar": "كالياري"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },
@@ -95431,40 +95578,6 @@
   {
    "competition": "bundesliga",
    "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r17-de-bayer-leverkusen-de-schalke-04",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-bayer-leverkusen",
-   "away": "de-schalke-04",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "BayArena",
-     "ar": "باي أرينا"
-    },
-    "city": {
-     "en": "Leverkusen",
-     "ar": "ليفركوزن"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
    "id": "bundesliga-2026-27-regular-r17-de-borussia-dortmund-de-sc-freiburg",
    "stage": {
     "key": "regular",
@@ -95473,7 +95586,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-borussia-dortmund",
    "away": "de-sc-freiburg",
    "homePlaceholder": null,
@@ -95492,7 +95605,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ],
    "venueFrom": "home-ground"
   },
@@ -95507,7 +95621,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-borussia-monchengladbach",
    "away": "de-union-berlin",
    "homePlaceholder": null,
@@ -95526,41 +95640,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r17-de-eintracht-frankfurt-de-bayern-munich",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-eintracht-frankfurt",
-   "away": "de-bayern-munich",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Deutsche Bank Park",
-     "ar": "دويتشه بنك بارك"
-    },
-    "city": {
-     "en": "Frankfurt",
-     "ar": "فرانكفورت"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ],
    "venueFrom": "home-ground"
   },
@@ -95575,7 +95656,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-hamburger-sv",
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
@@ -95594,7 +95675,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ],
    "venueFrom": "home-ground"
   },
@@ -95609,7 +95691,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sc-paderborn",
    "away": "de-fc-koln",
    "homePlaceholder": null,
@@ -95619,7 +95701,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -95633,7 +95716,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-tsg-hoffenheim",
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
@@ -95652,75 +95735,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r17-de-vfb-stuttgart-de-mainz-05",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-vfb-stuttgart",
-   "away": "de-mainz-05",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "MHPArena",
-     "ar": "إم إتش بي أرينا"
-    },
-    "city": {
-     "en": "Stuttgart",
-     "ar": "شتوتغارت"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "bundesliga",
-   "season": "2026-27",
-   "id": "bundesliga-2026-27-regular-r17-de-werder-bremen-de-sv-elversberg",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-werder-bremen",
-   "away": "de-sv-elversberg",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Weserstadion",
-     "ar": "ويسير-ستاديون"
-    },
-    "city": {
-     "en": "Bremen",
-     "ar": "بريمن"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ],
    "venueFrom": "home-ground"
   },
@@ -95895,6 +95911,41 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-lazio-it-bologna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-16T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-lazio",
+   "away": "it-bologna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Olimpico",
+     "ar": "الملعب الأولمبي"
+    },
+    "city": {
+     "en": "Rome",
+     "ar": "روما"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gF-nt-id-nt-qa",
@@ -95929,6 +95980,41 @@
    ]
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r17-de-eintracht-frankfurt-de-bayern-munich",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-16T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-eintracht-frankfurt",
+   "away": "de-bayern-munich",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Deutsche Bank Park",
+     "ar": "دويتشه بنك بارك"
+    },
+    "city": {
+     "en": "Frankfurt",
+     "ar": "فرانكفورت"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r21-gb-eng-aston-villa-gb-eng-manchester-united",
@@ -95959,6 +96045,41 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-napoli-it-fiorentina",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-16T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-napoli",
+   "away": "it-fiorentina",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Diego Armando Maradona",
+     "ar": "ملعب دييغو أرماندو مارادونا"
+    },
+    "city": {
+     "en": "Naples",
+     "ar": "نابولي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },
@@ -95999,176 +96120,6 @@
   {
    "competition": "serie-a",
    "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-ac-milan-it-torino",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-ac-milan",
-   "away": "it-torino",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "San Siro",
-     "ar": "سان سيرو"
-    },
-    "city": {
-     "en": "Milan",
-     "ar": "ميلانو"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-atalanta-it-roma",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-atalanta",
-   "away": "it-roma",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Gewiss Stadium",
-     "ar": "ملعب جيويس"
-    },
-    "city": {
-     "en": "Bergamo",
-     "ar": "بيرغامو"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-cagliari-it-como",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-cagliari",
-   "away": "it-como",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Unipol Domus",
-     "ar": "ملعب أونيبول دوموس"
-    },
-    "city": {
-     "en": "Cagliari",
-     "ar": "كالياري"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-juventus-it-genoa",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-juventus",
-   "away": "it-genoa",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Allianz Stadium",
-     "ar": "ملعب أليانز"
-    },
-    "city": {
-     "en": "Turin",
-     "ar": "تورينو"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-lazio-it-bologna",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-lazio",
-   "away": "it-bologna",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Olimpico",
-     "ar": "الملعب الأولمبي"
-    },
-    "city": {
-     "en": "Rome",
-     "ar": "روما"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
    "id": "serie-a-2026-27-regular-r20-it-lecce-it-udinese",
    "stage": {
     "key": "regular",
@@ -96203,74 +96154,6 @@
   {
    "competition": "serie-a",
    "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-napoli-it-fiorentina",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-napoli",
-   "away": "it-fiorentina",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Diego Armando Maradona",
-     "ar": "ملعب دييغو أرماندو مارادونا"
-    },
-    "city": {
-     "en": "Naples",
-     "ar": "نابولي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-parma-it-inter-milan",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-parma",
-   "away": "it-inter-milan",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Ennio Tardini",
-     "ar": "ملعب إنيو تارديني"
-    },
-    "city": {
-     "en": "Parma",
-     "ar": "بارما"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
    "id": "serie-a-2026-27-regular-r20-it-sassuolo-it-monza",
    "stage": {
     "key": "regular",
@@ -96279,7 +96162,7 @@
     "round": 20
    },
    "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "it-sassuolo",
    "away": "it-monza",
    "homePlaceholder": null,
@@ -96298,41 +96181,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r20-it-venezia-it-frosinone",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 20
-   },
-   "kickoff": "2027-01-17T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-venezia",
-   "away": "it-frosinone",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Pier Luigi Penzo",
-     "ar": "ملعب بيير لويجي بينزو"
-    },
-    "city": {
-     "en": "Venice",
-     "ar": "البندقية"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },
@@ -96405,6 +96255,76 @@
    ]
   },
   {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r17-de-werder-bremen-de-sv-elversberg",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-17T14:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-werder-bremen",
+   "away": "de-sv-elversberg",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Weserstadion",
+     "ar": "ويسير-ستاديون"
+    },
+    "city": {
+     "en": "Bremen",
+     "ar": "بريمن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "bundesliga",
+   "season": "2026-27",
+   "id": "bundesliga-2026-27-regular-r17-de-bayer-leverkusen-de-schalke-04",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-17T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-bayer-leverkusen",
+   "away": "de-schalke-04",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "BayArena",
+     "ar": "باي أرينا"
+    },
+    "city": {
+     "en": "Leverkusen",
+     "ar": "ليفركوزن"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r21-gb-eng-tottenham-hotspur-gb-eng-leeds-united",
@@ -96435,6 +96355,41 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-ac-milan-it-torino",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-17T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-ac-milan",
+   "away": "it-torino",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "San Siro",
+     "ar": "سان سيرو"
+    },
+    "city": {
+     "en": "Milan",
+     "ar": "ميلانو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },
@@ -96507,6 +96462,41 @@
    ]
   },
   {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-juventus-it-genoa",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-17T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-juventus",
+   "away": "it-genoa",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Allianz Stadium",
+     "ar": "ملعب أليانز"
+    },
+    "city": {
+     "en": "Turin",
+     "ar": "تورينو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-gC-nt-ir-nt-sy",
@@ -96573,6 +96563,41 @@
     "https://www.the-afc.com/",
     "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2"
    ]
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r20-it-venezia-it-frosinone",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-18T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-venezia",
+   "away": "it-frosinone",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Pier Luigi Penzo",
+     "ar": "ملعب بيير لويجي بينزو"
+    },
+    "city": {
+     "en": "Venice",
+     "ar": "البندقية"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270117&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
   },
   {
    "competition": "epl",
@@ -97523,6 +97548,146 @@
    ]
   },
   {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-bologna-it-atalanta",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-22T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-bologna",
+   "away": "it-atalanta",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Renato Dall'Ara",
+     "ar": "ملعب ريناتو دالارا"
+    },
+    "city": {
+     "en": "Bologna",
+     "ar": "بولونيا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-genoa-it-parma",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-genoa",
+   "away": "it-parma",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Luigi Ferraris",
+     "ar": "ملعب لويجي فيراريس"
+    },
+    "city": {
+     "en": "Genoa",
+     "ar": "جنوة"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-lecce-it-torino",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-lecce",
+   "away": "it-torino",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Via del Mare",
+     "ar": "ملعب فيا ديل ماري"
+    },
+    "city": {
+     "en": "Lecce",
+     "ar": "ليتشي"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-roma-it-udinese",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": false,
+   "home": "it-roma",
+   "away": "it-udinese",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Olimpico",
+     "ar": "الملعب الأولمبي"
+    },
+    "city": {
+     "en": "Rome",
+     "ar": "روما"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "asian-cup",
    "season": "2027",
    "id": "asian-cup-2027-m39",
@@ -97967,6 +98132,41 @@
    "venueFrom": "home-ground"
   },
   {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-inter-milan-it-venezia",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-23T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-inter-milan",
+   "away": "it-venezia",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "San Siro",
+     "ar": "سان سيرو"
+    },
+    "city": {
+     "en": "Milan",
+     "ar": "ميلانو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
    "competition": "epl",
    "season": "2026-27",
    "id": "epl-2026-27-regular-r22-gb-eng-arsenal-gb-eng-newcastle-united",
@@ -98031,6 +98231,41 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-fiorentina-it-sassuolo",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-24T11:30:00Z",
+   "timeConfirmed": true,
+   "home": "it-fiorentina",
+   "away": "it-sassuolo",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Artemio Franchi",
+     "ar": "ملعب أرتيميو فرانتشي"
+    },
+    "city": {
+     "en": "Florence",
+     "ar": "فلورنسا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },
@@ -98173,40 +98408,6 @@
   {
    "competition": "serie-a",
    "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-bologna-it-atalanta",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-bologna",
-   "away": "it-atalanta",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Renato Dall'Ara",
-     "ar": "ملعب ريناتو دالارا"
-    },
-    "city": {
-     "en": "Bologna",
-     "ar": "بولونيا"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
    "id": "serie-a-2026-27-regular-r21-it-como-it-napoli",
    "stage": {
     "key": "regular",
@@ -98215,7 +98416,7 @@
     "round": 21
    },
    "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "it-como",
    "away": "it-napoli",
    "homePlaceholder": null,
@@ -98234,279 +98435,8 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-fiorentina-it-sassuolo",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-fiorentina",
-   "away": "it-sassuolo",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Artemio Franchi",
-     "ar": "ملعب أرتيميو فرانتشي"
-    },
-    "city": {
-     "en": "Florence",
-     "ar": "فلورنسا"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-frosinone-it-ac-milan",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-frosinone",
-   "away": "it-ac-milan",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Benito Stirpe",
-     "ar": "ملعب بينيتو ستيرب"
-    },
-    "city": {
-     "en": "Frosinone",
-     "ar": "فروزينوني"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-genoa-it-parma",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-genoa",
-   "away": "it-parma",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Luigi Ferraris",
-     "ar": "ملعب لويجي فيراريس"
-    },
-    "city": {
-     "en": "Genoa",
-     "ar": "جنوة"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-inter-milan-it-venezia",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-inter-milan",
-   "away": "it-venezia",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "San Siro",
-     "ar": "سان سيرو"
-    },
-    "city": {
-     "en": "Milan",
-     "ar": "ميلانو"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-juventus-it-cagliari",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-juventus",
-   "away": "it-cagliari",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Allianz Stadium",
-     "ar": "ملعب أليانز"
-    },
-    "city": {
-     "en": "Turin",
-     "ar": "تورينو"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-lecce-it-torino",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-lecce",
-   "away": "it-torino",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Via del Mare",
-     "ar": "ملعب فيا ديل ماري"
-    },
-    "city": {
-     "en": "Lecce",
-     "ar": "ليتشي"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-monza-it-lazio",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-monza",
-   "away": "it-lazio",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Brianteo",
-     "ar": "ملعب بريانتيو"
-    },
-    "city": {
-     "en": "Monza",
-     "ar": "مونزا"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
-   ],
-   "venueFrom": "home-ground"
-  },
-  {
-   "competition": "serie-a",
-   "season": "2026-27",
-   "id": "serie-a-2026-27-regular-r21-it-roma-it-udinese",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 21
-   },
-   "kickoff": "2027-01-24T14:00:00Z",
-   "timeConfirmed": false,
-   "home": "it-roma",
-   "away": "it-udinese",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": {
-    "name": {
-     "en": "Stadio Olimpico",
-     "ar": "الملعب الأولمبي"
-    },
-    "city": {
-     "en": "Rome",
-     "ar": "روما"
-    }
-   },
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },
@@ -98621,6 +98551,111 @@
    "neutral": false,
    "sources": [
     "https://www.skysports.com/premier-league-scores-fixtures/2027-01-01"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-frosinone-it-ac-milan",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-24T17:00:00Z",
+   "timeConfirmed": true,
+   "home": "it-frosinone",
+   "away": "it-ac-milan",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Benito Stirpe",
+     "ar": "ملعب بينيتو ستيرب"
+    },
+    "city": {
+     "en": "Frosinone",
+     "ar": "فروزينوني"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-juventus-it-cagliari",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-24T19:45:00Z",
+   "timeConfirmed": true,
+   "home": "it-juventus",
+   "away": "it-cagliari",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Allianz Stadium",
+     "ar": "ملعب أليانز"
+    },
+    "city": {
+     "en": "Turin",
+     "ar": "تورينو"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ],
+   "venueFrom": "home-ground"
+  },
+  {
+   "competition": "serie-a",
+   "season": "2026-27",
+   "id": "serie-a-2026-27-regular-r21-it-monza-it-lazio",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 21
+   },
+   "kickoff": "2027-01-25T14:00:00Z",
+   "timeConfirmed": false,
+   "home": "it-monza",
+   "away": "it-lazio",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": {
+    "name": {
+     "en": "Stadio Brianteo",
+     "ar": "ملعب بريانتيو"
+    },
+    "city": {
+     "en": "Monza",
+     "ar": "مونزا"
+    }
+   },
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270124&limit=37",
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
    ],
    "venueFrom": "home-ground"
   },

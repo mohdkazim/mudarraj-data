@@ -8099,13 +8099,20 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
-   ]
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+    "https://gulfnews.com/sport/football/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs-1.500800017"
+   ],
+   "goals": [],
+   "updatedAt": "2026-12-30T01:39:25.175Z"
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford",

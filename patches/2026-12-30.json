@@ -1,0 +1,273 @@
+{
+ "run": "2026-12-30T01:36:00Z",
+ "changes": [
+  {
+   "op": "result",
+   "match": "epl-2026-27-regular-r18-gb-eng-everton-gb-eng-manchester-city",
+   "status": "FT",
+   "score": [
+    0,
+    0
+   ],
+   "goals": [],
+   "sources": [
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+    "https://gulfnews.com/sport/football/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs-1.500800017"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-bayer-leverkusen-de-schalke-04",
+   "kickoff": "2027-01-17T16:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-borussia-dortmund-de-sc-freiburg",
+   "kickoff": "2027-01-16T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-borussia-monchengladbach-de-union-berlin",
+   "kickoff": "2027-01-16T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-eintracht-frankfurt-de-bayern-munich",
+   "kickoff": "2027-01-16T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-hamburger-sv-de-fc-augsburg",
+   "kickoff": "2027-01-16T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-sc-paderborn-de-fc-koln",
+   "kickoff": "2027-01-16T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-tsg-hoffenheim-de-rb-leipzig",
+   "kickoff": "2027-01-16T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-vfb-stuttgart-de-mainz-05",
+   "kickoff": "2027-01-15T19:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "bundesliga-2026-27-regular-r17-de-werder-bremen-de-sv-elversberg",
+   "kickoff": "2027-01-17T14:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-parma-it-inter-milan",
+   "kickoff": "2027-01-15T17:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-atalanta-it-roma",
+   "kickoff": "2027-01-15T19:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-cagliari-it-como",
+   "kickoff": "2027-01-16T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-lazio-it-bologna",
+   "kickoff": "2027-01-16T17:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-napoli-it-fiorentina",
+   "kickoff": "2027-01-16T19:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-sassuolo-it-monza",
+   "kickoff": "2027-01-17T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-ac-milan-it-torino",
+   "kickoff": "2027-01-17T17:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-juventus-it-genoa",
+   "kickoff": "2027-01-17T19:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r20-it-venezia-it-frosinone",
+   "kickoff": "2027-01-18T19:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-bologna-it-atalanta",
+   "kickoff": "2027-01-22T19:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-genoa-it-parma",
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-lecce-it-torino",
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-inter-milan-it-venezia",
+   "kickoff": "2027-01-23T17:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-roma-it-udinese",
+   "kickoff": "2027-01-23T14:00:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-fiorentina-it-sassuolo",
+   "kickoff": "2027-01-24T11:30:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-como-it-napoli",
+   "kickoff": "2027-01-24T14:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-frosinone-it-ac-milan",
+   "kickoff": "2027-01-24T17:00:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-juventus-it-cagliari",
+   "kickoff": "2027-01-24T19:45:00Z",
+   "timeConfirmed": true,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  },
+  {
+   "op": "fixture",
+   "match": "serie-a-2026-27-regular-r21-it-monza-it-lazio",
+   "kickoff": "2027-01-25T14:00:00Z",
+   "timeConfirmed": false,
+   "sources": [
+    "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+   ]
+  }
+ ],
+ "unconfirmed": []
+}

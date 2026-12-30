@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-29T22:37:12.227Z",
+ "generatedAt": "2026-12-30T01:39:25.290Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 980,
-  "results": 791,
-  "pending": 1
+  "results": 792,
+  "pending": 0
  },
  "teams": [
   {
@@ -57635,8 +57635,11 @@
    "away": "gb-eng-manchester-city",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
    "venue": {
     "name": {
      "en": "Hill Dickinson Stadium",
@@ -57649,8 +57652,12 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+    "https://gulfnews.com/sport/football/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs-1.500800017"
    ],
+   "goals": [],
+   "updatedAt": "2026-12-30T01:39:25.175Z",
    "venueFrom": "home-ground"
   },
   {

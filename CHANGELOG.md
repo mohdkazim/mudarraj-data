@@ -6172,3 +6172,35 @@ One entry per run: what was added or corrected, what was rejected and why.
 - 2 change(s) applied, 0 rejected, 1 waiting for a second source
   - ✓ result epl-2026-27-regular-r18-gb-eng-hull-city-gb-eng-leeds-united 0-5 FT
   - ✓ result epl-2026-27-regular-r18-gb-eng-tottenham-hotspur-gb-eng-brighton 1-1 FT
+
+## 2026-12-30 (2026-12-30T01:36:00Z)
+- 29 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r18-gb-eng-everton-gb-eng-manchester-city 0-0 FT
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-bayer-leverkusen-de-schalke-04 kick-off 2027-01-17T16:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-borussia-dortmund-de-sc-freiburg kick-off 2027-01-16T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-borussia-monchengladbach-de-union-berlin kick-off 2027-01-16T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-eintracht-frankfurt-de-bayern-munich kick-off 2027-01-16T17:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-hamburger-sv-de-fc-augsburg kick-off 2027-01-16T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-sc-paderborn-de-fc-koln kick-off 2027-01-16T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-tsg-hoffenheim-de-rb-leipzig kick-off 2027-01-16T14:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-vfb-stuttgart-de-mainz-05 kick-off 2027-01-15T19:30:00Z
+  - ✓ fixture bundesliga-2026-27-regular-r17-de-werder-bremen-de-sv-elversberg kick-off 2027-01-17T14:30:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-parma-it-inter-milan kick-off 2027-01-15T17:30:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-atalanta-it-roma kick-off 2027-01-15T19:45:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-cagliari-it-como kick-off 2027-01-16T14:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-lazio-it-bologna kick-off 2027-01-16T17:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-napoli-it-fiorentina kick-off 2027-01-16T19:45:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-sassuolo-it-monza kick-off 2027-01-17T14:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-ac-milan-it-torino kick-off 2027-01-17T17:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-juventus-it-genoa kick-off 2027-01-17T19:45:00Z
+  - ✓ fixture serie-a-2026-27-regular-r20-it-venezia-it-frosinone kick-off 2027-01-18T19:45:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-bologna-it-atalanta kick-off 2027-01-22T19:45:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-genoa-it-parma kick-off 2027-01-23T14:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-lecce-it-torino kick-off 2027-01-23T14:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-inter-milan-it-venezia kick-off 2027-01-23T17:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-roma-it-udinese kick-off 2027-01-23T14:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-fiorentina-it-sassuolo kick-off 2027-01-24T11:30:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-como-it-napoli kick-off 2027-01-24T14:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-frosinone-it-ac-milan kick-off 2027-01-24T17:00:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-juventus-it-cagliari kick-off 2027-01-24T19:45:00Z
+  - ✓ fixture serie-a-2026-27-regular-r21-it-monza-it-lazio kick-off 2027-01-25T14:00:00Z

@@ -7280,17 +7280,17 @@
    ]
   },
   {
-   "id": "bundesliga-2026-27-regular-r17-de-bayer-leverkusen-de-schalke-04",
+   "id": "bundesliga-2026-27-regular-r17-de-vfb-stuttgart-de-mainz-05",
    "stage": {
     "key": "regular",
     "type": "league",
     "group": null,
     "round": 17
    },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-bayer-leverkusen",
-   "away": "de-schalke-04",
+   "kickoff": "2027-01-15T19:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-vfb-stuttgart",
+   "away": "de-mainz-05",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -7298,7 +7298,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -7310,7 +7311,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-borussia-dortmund",
    "away": "de-sc-freiburg",
    "homePlaceholder": null,
@@ -7320,7 +7321,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -7332,7 +7334,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-borussia-monchengladbach",
    "away": "de-union-berlin",
    "homePlaceholder": null,
@@ -7342,29 +7344,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
-   ]
-  },
-  {
-   "id": "bundesliga-2026-27-regular-r17-de-eintracht-frankfurt-de-bayern-munich",
-   "stage": {
-    "key": "regular",
-    "type": "league",
-    "group": null,
-    "round": 17
-   },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-eintracht-frankfurt",
-   "away": "de-bayern-munich",
-   "homePlaceholder": null,
-   "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
-   "venue": null,
-   "neutral": false,
-   "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -7376,7 +7357,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-hamburger-sv",
    "away": "de-fc-augsburg",
    "homePlaceholder": null,
@@ -7386,7 +7367,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -7398,7 +7380,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-sc-paderborn",
    "away": "de-fc-koln",
    "homePlaceholder": null,
@@ -7408,7 +7390,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -7420,7 +7403,7 @@
     "round": 17
    },
    "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "home": "de-tsg-hoffenheim",
    "away": "de-rb-leipzig",
    "homePlaceholder": null,
@@ -7430,21 +7413,22 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
-   "id": "bundesliga-2026-27-regular-r17-de-vfb-stuttgart-de-mainz-05",
+   "id": "bundesliga-2026-27-regular-r17-de-eintracht-frankfurt-de-bayern-munich",
    "stage": {
     "key": "regular",
     "type": "league",
     "group": null,
     "round": 17
    },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
-   "home": "de-vfb-stuttgart",
-   "away": "de-mainz-05",
+   "kickoff": "2027-01-16T17:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-eintracht-frankfurt",
+   "away": "de-bayern-munich",
    "homePlaceholder": null,
    "awayPlaceholder": null,
    "status": "NS",
@@ -7452,7 +7436,8 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
@@ -7463,8 +7448,8 @@
     "group": null,
     "round": 17
    },
-   "kickoff": "2027-01-16T14:30:00Z",
-   "timeConfirmed": false,
+   "kickoff": "2027-01-17T14:30:00Z",
+   "timeConfirmed": true,
    "home": "de-werder-bremen",
    "away": "de-sv-elversberg",
    "homePlaceholder": null,
@@ -7474,7 +7459,31 @@
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37"
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
+   ]
+  },
+  {
+   "id": "bundesliga-2026-27-regular-r17-de-bayer-leverkusen-de-schalke-04",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 17
+   },
+   "kickoff": "2027-01-17T16:30:00Z",
+   "timeConfirmed": true,
+   "home": "de-bayer-leverkusen",
+   "away": "de-schalke-04",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270116&limit=37",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/17"
    ]
   },
   {
