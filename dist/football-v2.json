@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-31T18:37:21.130Z",
+ "generatedAt": "2026-12-31T20:37:30.359Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2093,
-  "results": 1342,
+  "results": 1343,
   "pending": 0
  },
  "teams": [
@@ -91193,8 +91193,15 @@
    "away": "sa-al-taawoun",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "King Abdullah Sports City Stadium",
@@ -91207,10 +91214,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/es/football/match/saudi-league-649/al-taawoun-ittihad-jeddah-8593-8941-649",
-    "https://www.365scores.com/football/league/saudi-league-649"
+    "https://sabq.org/article/wuzrwkb",
+    "https://www.okaz.com.sa/sport/na/2283772"
    ],
+   "updatedAt": "2026-12-31T20:37:30.231Z",
    "venueFrom": "home-ground"
   },
   {
