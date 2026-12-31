@@ -6233,3 +6233,6 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal added scorers to the confirmed result
   - ✓ result epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth added scorers to the confirmed result
   - ✓ result epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest added scorers to the confirmed result
+
+## 2026-12-31 (2026-12-31T15:35:00Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
