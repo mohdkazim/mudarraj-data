@@ -6545,15 +6545,21 @@
    "away": "sa-al-hazem",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 1,
+    "away": 3,
+    "ht": [
+     0,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.spl.com.sa/en/news/1080572/title-duels-derbies-debutants-10-matches-to-watch",
-    "https://www.365scores.com/en-us/football/team/al-hazm-14895/matches"
-   ]
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-hazm-al-khlood-14895-55800-649"
+   ],
+   "updatedAt": "2026-12-31T17:36:44.687Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r17-sa-al-ittihad-sa-al-taawoun",
