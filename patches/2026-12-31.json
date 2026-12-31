@@ -1,0 +1,46 @@
+{
+  "run": "2026-12-31T01:36:39Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-aston-villa-gb-eng-liverpool", "status": "FT", "score": [2,5],
+      "goals": [
+        { "minute": 21, "side": "home", "player": "P Torres", "type": "goal" },
+        { "minute": 26, "side": "home", "player": "J McGinn", "type": "penalty" },
+        { "minute": 45, "extra": 8, "side": "away", "player": "T Nyoni", "type": "goal" },
+        { "minute": 62, "side": "away", "player": "A Mac Allister", "type": "goal" },
+        { "minute": 71, "side": "away", "player": "F Chiesa", "type": "goal" },
+        { "minute": 87, "side": "away", "player": "L Koumas", "type": "goal" },
+        { "minute": 89, "side": "away", "player": "F Wirtz", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures", "https://www.skysports.com/football/aston-villa-vs-liverpool/559614", "https://gulfnews.com/sport/football/five-star-liverpool-hit-back-to-rout-10-man-villa-1.500801096"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-ipswich-town-gb-eng-chelsea", "status": "FT", "score": [0,4],
+      "goals": [
+        { "minute": 37, "side": "away", "player": "M Caicedo", "type": "goal" },
+        { "minute": 50, "side": "away", "player": "M Caicedo", "type": "goal" },
+        { "minute": 79, "side": "away", "player": "M Rogers", "type": "goal" },
+        { "minute": 83, "side": "away", "player": "João Pedro", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/premier-league-scores-fixtures", "https://www.skysports.com/football/ipswich-town-vs-chelsea/559620", "https://www.arabnews.com/football/alonso-salutes-serious-chelsea-after-ipswich-rout-3018358"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-fulham-gb-eng-arsenal", "status": "FT", "score": [1,2],
+      "goals": [
+        { "minute": 12, "side": "home", "player": "C Bassey", "type": "goal" },
+        { "minute": 20, "side": "away", "player": "P Hincapié", "type": "goal" },
+        { "minute": 41, "side": "away", "player": "C Tzolis", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/fulham-vs-arsenal/report/559618"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth", "status": "FT", "score": [0,2],
+      "goals": [
+        { "minute": 72, "side": "away", "player": "D Brooks", "type": "goal" },
+        { "minute": 90, "extra": 2, "side": "away", "player": "J Kluivert", "type": "penalty" }
+      ],
+      "sources": ["https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/5643816490175822232"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest", "status": "FT", "score": [2,2], "ht": [2,0],
+      "goals": [
+        { "minute": 10, "side": "home", "player": "H Barnes", "type": "goal" },
+        { "minute": 20, "side": "home", "player": "H Barnes", "type": "goal" },
+        { "minute": 49, "side": "away", "player": "L Delap", "type": "goal" },
+        { "minute": 62, "side": "away", "player": "M Gibbs-White", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622"] }
+  ],
+  "unconfirmed": []
+}

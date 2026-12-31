@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2026-12-30T22:37:34.081Z",
+ "generatedAt": "2026-12-31T01:40:44.280Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2093,
-  "results": 1338,
-  "pending": 2
+  "results": 1340,
+  "pending": 0
  },
  "teams": [
   {
@@ -90735,9 +90735,25 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/5643816490175822232"
    ],
    "updatedAt": "2026-12-30T22:37:33.963Z",
+   "goals": [
+    {
+     "minute": 72,
+     "side": "away",
+     "player": "D Brooks",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "side": "away",
+     "player": "J Kluivert",
+     "type": "penalty"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -90774,9 +90790,30 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/fulham-vs-arsenal/report/559618"
    ],
    "updatedAt": "2026-12-30T22:37:33.963Z",
+   "goals": [
+    {
+     "minute": 12,
+     "side": "home",
+     "player": "C Bassey",
+     "type": "goal"
+    },
+    {
+     "minute": 20,
+     "side": "away",
+     "player": "P Hincapié",
+     "type": "goal"
+    },
+    {
+     "minute": 41,
+     "side": "away",
+     "player": "C Tzolis",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -90855,9 +90892,36 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7"
+    "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
+    "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622"
    ],
    "updatedAt": "2026-12-30T21:38:27.887Z",
+   "goals": [
+    {
+     "minute": 10,
+     "side": "home",
+     "player": "H Barnes",
+     "type": "goal"
+    },
+    {
+     "minute": 20,
+     "side": "home",
+     "player": "H Barnes",
+     "type": "goal"
+    },
+    {
+     "minute": 49,
+     "side": "away",
+     "player": "L Delap",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "M Gibbs-White",
+     "type": "goal"
+    }
+   ],
    "venueFrom": "home-ground"
   },
   {
@@ -90876,8 +90940,11 @@
    "away": "gb-eng-liverpool",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 5
+   },
    "venue": {
     "name": {
      "en": "Villa Park",
@@ -90890,8 +90957,56 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/aston-villa-vs-liverpool/559614",
+    "https://gulfnews.com/sport/football/five-star-liverpool-hit-back-to-rout-10-man-villa-1.500801096"
    ],
+   "goals": [
+    {
+     "minute": 21,
+     "side": "home",
+     "player": "P Torres",
+     "type": "goal"
+    },
+    {
+     "minute": 26,
+     "side": "home",
+     "player": "J McGinn",
+     "type": "penalty"
+    },
+    {
+     "minute": 45,
+     "extra": 8,
+     "side": "away",
+     "player": "T Nyoni",
+     "type": "goal"
+    },
+    {
+     "minute": 62,
+     "side": "away",
+     "player": "A Mac Allister",
+     "type": "goal"
+    },
+    {
+     "minute": 71,
+     "side": "away",
+     "player": "F Chiesa",
+     "type": "goal"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "L Koumas",
+     "type": "goal"
+    },
+    {
+     "minute": 89,
+     "side": "away",
+     "player": "F Wirtz",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-31T01:40:44.107Z",
    "venueFrom": "home-ground"
   },
   {
@@ -90910,8 +91025,11 @@
    "away": "gb-eng-chelsea",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
    "venue": {
     "name": {
      "en": "Portman Road",
@@ -90924,8 +91042,37 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/ipswich-town-vs-chelsea/559620",
+    "https://www.arabnews.com/football/alonso-salutes-serious-chelsea-after-ipswich-rout-3018358"
    ],
+   "goals": [
+    {
+     "minute": 37,
+     "side": "away",
+     "player": "M Caicedo",
+     "type": "goal"
+    },
+    {
+     "minute": 50,
+     "side": "away",
+     "player": "M Caicedo",
+     "type": "goal"
+    },
+    {
+     "minute": 79,
+     "side": "away",
+     "player": "M Rogers",
+     "type": "goal"
+    },
+    {
+     "minute": 83,
+     "side": "away",
+     "player": "João Pedro",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-31T01:40:44.107Z",
    "venueFrom": "home-ground"
   },
   {
