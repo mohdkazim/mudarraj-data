@@ -1,0 +1,13 @@
+{
+  "run": "2026-12-31T18:35:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r17-sa-al-ettifaq-sa-al-fayha", "status": "FT", "score": [2,1],
+      "goals": [
+        { "minute": 3, "side": "home", "player": "Jordan Larsson", "type": "goal" },
+        { "minute": 56, "side": "home", "player": "Moussa Dembélé", "type": "goal" },
+        { "minute": 90, "extra": 1, "side": "away", "player": "Fashion Sakala", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/en-us/football/league/saudi-league-649", "https://sabq.org/article/rf7wjg2"] }
+  ],
+  "unconfirmed": []
+}

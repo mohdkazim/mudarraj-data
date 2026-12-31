@@ -6521,15 +6521,39 @@
    "away": "sa-al-fayha",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/team/al-feiha-20733/matches",
-    "https://www.365scores.com/en-us/football/team/al-ettifaq-8943/matches"
-   ]
+    "https://www.365scores.com/en-us/football/league/saudi-league-649",
+    "https://sabq.org/article/rf7wjg2"
+   ],
+   "goals": [
+    {
+     "minute": 3,
+     "side": "home",
+     "player": "Jordan Larsson",
+     "type": "goal"
+    },
+    {
+     "minute": 56,
+     "side": "home",
+     "player": "Moussa Dembélé",
+     "type": "goal"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "side": "away",
+     "player": "Fashion Sakala",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2026-12-31T18:37:20.992Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r17-sa-al-kholood-sa-al-hazem",
