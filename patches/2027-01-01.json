@@ -1,0 +1,24 @@
+{
+  "run": "2027-01-01T01:36:42Z",
+  "changes": [
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford", "status": "FT", "score": [1, 3],
+      "goals": [
+        { "minute": 5, "side": "away", "player": "J Anthony", "type": "goal" },
+        { "minute": 27, "side": "home", "player": "J Rudoni", "type": "goal" },
+        { "minute": 45, "side": "away", "player": "I Thiago", "type": "penalty" },
+        { "minute": 87, "side": "away", "player": "F Carvalho", "type": "goal" }
+      ],
+      "sources": ["https://www.skysports.com/football/coventry-city-vs-brentford/8944323174295239232", "https://www.skysports.com/football/video/13628697/goal-i-thiago-45-pen-coventry-1-2-brentford"] },
+    { "op": "result", "match": "epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland", "status": "FT", "score": [2, 0],
+      "goals": [
+        { "minute": 2, "side": "home", "player": "M Rashford", "type": "goal" },
+        { "minute": 67, "side": "home", "player": "B Fernandes", "type": "goal" }
+      ],
+      "sources": ["https://www.365scores.com/es/news/manchester-united-posicion-tabla-premier/", "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621", "https://www.skysports.com/football/video/13628706/goal-b-fernandes-67-manchester-utd-2-0-sunderland"] },
+    { "op": "fixture", "competition": "laliga", "season": "2026-27", "stage": {"key":"regular","type":"league","round":20}, "home": "es-levante", "away": "es-espanyol",
+      "kickoff": "2027-01-15T20:00:00Z", "timeConfirmed": true, "sources": ["https://www.laliga.com/noticias/horarios-de-la-jornada-20-de-laliga-ea-sports-2026-27"] },
+    { "op": "fixture", "competition": "laliga", "season": "2026-27", "stage": {"key":"regular","type":"league","round":20}, "home": "es-racing-santander", "away": "es-osasuna",
+      "kickoff": "2027-01-18T20:00:00Z", "timeConfirmed": true, "sources": ["https://www.laliga.com/noticias/horarios-de-la-jornada-20-de-laliga-ea-sports-2026-27"] }
+  ],
+  "unconfirmed": []
+}

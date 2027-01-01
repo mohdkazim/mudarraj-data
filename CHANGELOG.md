@@ -6248,3 +6248,10 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2027-01-01 (2026-12-31T20:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r17-sa-al-ittihad-sa-al-taawoun 2-2 FT
+
+## 2027-01-01 (2027-01-01T01:36:42Z)
+- 4 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result epl-2026-27-regular-r18-gb-eng-coventry-city-gb-eng-brentford added scorers to the confirmed result
+  - ✓ result epl-2026-27-regular-r18-gb-eng-manchester-united-gb-eng-sunderland added scorers to the confirmed result
+  - ✓ fixture laliga-2026-27-regular-r20-es-levante-es-espanyol added
+  - ✓ fixture laliga-2026-27-regular-r20-es-racing-santander-es-osasuna added

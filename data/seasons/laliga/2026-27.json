@@ -8829,6 +8829,50 @@
    "sources": [
     "https://www.laliga.com/noticias/horarios-de-la-jornada-19-de-laliga-ea-sports-2026-27"
    ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r20-es-levante-es-espanyol",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-15T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-levante",
+   "away": "es-espanyol",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-20-de-laliga-ea-sports-2026-27"
+   ]
+  },
+  {
+   "id": "laliga-2026-27-regular-r20-es-racing-santander-es-osasuna",
+   "stage": {
+    "key": "regular",
+    "type": "league",
+    "group": null,
+    "round": 20
+   },
+   "kickoff": "2027-01-18T20:00:00Z",
+   "timeConfirmed": true,
+   "home": "es-racing-santander",
+   "away": "es-osasuna",
+   "homePlaceholder": null,
+   "awayPlaceholder": null,
+   "status": "NS",
+   "score": null,
+   "venue": null,
+   "neutral": false,
+   "sources": [
+    "https://www.laliga.com/noticias/horarios-de-la-jornada-20-de-laliga-ea-sports-2026-27"
+   ]
   }
  ]
 }

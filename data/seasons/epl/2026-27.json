@@ -8137,9 +8137,37 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.skysports.com/football/coventry-city-vs-brentford/8944323174295239232",
+    "https://www.skysports.com/football/video/13628697/goal-i-thiago-45-pen-coventry-1-2-brentford"
    ],
-   "updatedAt": "2026-12-30T22:37:33.963Z"
+   "updatedAt": "2026-12-30T22:37:33.963Z",
+   "goals": [
+    {
+     "minute": 5,
+     "side": "away",
+     "player": "J Anthony",
+     "type": "goal"
+    },
+    {
+     "minute": 27,
+     "side": "home",
+     "player": "J Rudoni",
+     "type": "goal"
+    },
+    {
+     "minute": 45,
+     "side": "away",
+     "player": "I Thiago",
+     "type": "penalty"
+    },
+    {
+     "minute": 87,
+     "side": "away",
+     "player": "F Carvalho",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-crystal-palace-gb-eng-bournemouth",
@@ -8255,9 +8283,26 @@
    "neutral": false,
    "sources": [
     "https://www.365scores.com/en-us/football/match/premier-league-7/newcastle-nottingham-forest-29-116-7",
-    "https://www.skysports.com/premier-league-scores-fixtures"
+    "https://www.skysports.com/premier-league-scores-fixtures",
+    "https://www.365scores.com/es/news/manchester-united-posicion-tabla-premier/",
+    "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
+    "https://www.skysports.com/football/video/13628706/goal-b-fernandes-67-manchester-utd-2-0-sunderland"
    ],
-   "updatedAt": "2026-12-30T22:37:33.963Z"
+   "updatedAt": "2026-12-30T22:37:33.963Z",
+   "goals": [
+    {
+     "minute": 2,
+     "side": "home",
+     "player": "M Rashford",
+     "type": "goal"
+    },
+    {
+     "minute": 67,
+     "side": "home",
+     "player": "B Fernandes",
+     "type": "goal"
+    }
+   ]
   },
   {
    "id": "epl-2026-27-regular-r18-gb-eng-newcastle-united-gb-eng-nottingham-forest",
