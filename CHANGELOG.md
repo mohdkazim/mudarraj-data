@@ -6263,3 +6263,6 @@ One entry per run: what was added or corrected, what was rejected and why.
 ## 2027-01-01 (2027-01-01T18:35:00Z)
 - 1 change(s) applied, 0 rejected, 0 waiting for a second source
   - ✓ result saudi-pro-league-2026-27-regular-r17-sa-neom-sa-al-ahli-saudi 2-2 FT
+
+## 2027-01-01 (2027-01-01T19:42:39Z)
+- 0 change(s) applied, 0 rejected, 1 waiting for a second source
