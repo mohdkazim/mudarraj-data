@@ -6266,3 +6266,6 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2027-01-01 (2027-01-01T19:42:39Z)
 - 0 change(s) applied, 0 rejected, 1 waiting for a second source
+
+## 2027-01-02 (2027-01-01T22:35:00Z)
+- 0 change(s) applied, 0 rejected, 2 waiting for a second source
