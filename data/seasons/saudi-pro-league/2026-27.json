@@ -6660,15 +6660,22 @@
    "away": "sa-al-ahli-saudi",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/en-us/football/match/saudi-league-649/al-ahli-jeddah-neom-sc-8946-55793-649",
-    "https://www.365scores.com/football/league/saudi-league-649"
-   ]
+    "https://www.arabnews.com/sport/resilient-neom-come-back-twice-to-draw-2-2-with-al-ahli-3018509",
+    "https://sabq.org/article/buy2qug"
+   ],
+   "updatedAt": "2027-01-01T18:37:31.491Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal",
