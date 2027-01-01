@@ -6630,14 +6630,21 @@
    "away": "sa-al-fateh",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "ht": [
+     2,
+     0
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261210&limit=100",
-    "https://www.365scores.com/football/team/al-fateh-8942/matches"
-   ]
+    "https://www.365scores.com/en-us/football/match/saudi-league-649/abha-club-al-fateh-8942-14898-649"
+   ],
+   "updatedAt": "2027-01-01T15:36:32.361Z"
   },
   {
    "id": "saudi-pro-league-2026-27-regular-r17-sa-neom-sa-al-ahli-saudi",
