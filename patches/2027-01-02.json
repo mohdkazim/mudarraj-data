@@ -1,0 +1,15 @@
+{
+  "run": "2027-01-02T01:36:00Z",
+  "changes": [
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal", "status": "FT", "score": [0,1],
+      "goals": [ { "minute": 29, "side": "away", "player": "Sultan Mandash", "type": "goal" } ],
+      "sources": ["https://www.arabnews.com/sport/al-hilal-beat-al-nassr-to-move-6-points-clear-at-top-of-spl-3018512", "https://www.alriyadh.com/2221933"] },
+    { "op": "result", "match": "epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton", "status": "FT", "score": [3,1], "ht": [3,0],
+      "sources": ["https://www.skysports.com/football/leeds-united-vs-everton/report/559629", "https://www.arabnews.com/football/leeds-eases-past-struggling-everton-3-1-to-climb-into-fourth-place-in-premier-league-3018526"] },
+    { "op": "result", "match": "saudi-pro-league-2026-27-regular-r17-sa-abha-sa-al-fateh", "status": "FT", "score": [2,0], "ht": [2,0],
+      "goals": [ { "minute": 5, "side": "home", "player": "Michy Batshuayi", "type": "goal" },
+                 { "minute": 12, "side": "home", "player": "Michy Batshuayi", "type": "goal" } ],
+      "sources": ["https://www.365scores.com/en-us/football/match/saudi-league-649/abha-club-al-fateh-8942-14898-649"] }
+  ],
+  "unconfirmed": []
+}

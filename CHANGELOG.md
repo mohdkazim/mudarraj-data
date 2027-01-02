@@ -6269,3 +6269,9 @@ One entry per run: what was added or corrected, what was rejected and why.
 
 ## 2027-01-02 (2027-01-01T22:35:00Z)
 - 0 change(s) applied, 0 rejected, 2 waiting for a second source
+
+## 2027-01-02 (2027-01-02T01:36:00Z)
+- 3 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal 0-1 FT
+  - ✓ result epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton 3-1 FT
+  - ✓ result saudi-pro-league-2026-27-regular-r17-sa-abha-sa-al-fateh added scorers to the confirmed result

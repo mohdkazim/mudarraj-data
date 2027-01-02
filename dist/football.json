@@ -1,12 +1,12 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2027-01-01T22:37:09.640Z",
+ "generatedAt": "2027-01-02T01:39:14.018Z",
  "counts": {
   "teams": 317,
   "competitions": 11,
   "matches": 982,
-  "results": 802,
-  "pending": 2
+  "results": 803,
+  "pending": 0
  },
  "teams": [
   {
@@ -58338,8 +58338,15 @@
    "away": "gb-eng-everton",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "ht": [
+     3,
+     0
+    ]
+   },
    "venue": {
     "name": {
      "en": "Elland Road",
@@ -58352,9 +58359,10 @@
    },
    "neutral": false,
    "sources": [
-    "https://www.skysports.com/football/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
-    "https://www.skysports.com/football/news/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
+    "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+    "https://www.arabnews.com/football/leeds-eases-past-struggling-everton-3-1-to-climb-into-fourth-place-in-premier-league-3018526"
    ],
+   "updatedAt": "2027-01-02T01:39:13.872Z",
    "venueFrom": "home-ground"
   },
   {
