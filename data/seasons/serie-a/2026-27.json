@@ -7637,13 +7637,41 @@
    "away": "it-genoa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": null,
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=37"
-   ]
+    "https://www.365scores.com/it/news/serie-a/cagliari-genoa-2-1-doppietta-di-sugamele/"
+   ],
+   "goals": [
+    {
+     "minute": 24,
+     "side": "away",
+     "player": "Djibril Sow",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "Alessandro Sugamele",
+     "type": "goal"
+    },
+    {
+     "minute": 47,
+     "side": "home",
+     "player": "Alessandro Sugamele",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2027-01-02T13:37:13.380Z"
   },
   {
    "id": "serie-a-2026-27-regular-r17-it-fiorentina-it-lazio",

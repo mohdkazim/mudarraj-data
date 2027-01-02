@@ -6275,3 +6275,7 @@ One entry per run: what was added or corrected, what was rejected and why.
   - ✓ result saudi-pro-league-2026-27-regular-r17-sa-al-nassr-sa-al-hilal 0-1 FT
   - ✓ result epl-2026-27-regular-r19-gb-eng-leeds-united-gb-eng-everton 3-1 FT
   - ✓ result saudi-pro-league-2026-27-regular-r17-sa-abha-sa-al-fateh added scorers to the confirmed result
+
+## 2027-01-02 (2027-01-02T13:35:00Z)
+- 1 change(s) applied, 0 rejected, 0 waiting for a second source
+  - ✓ result serie-a-2026-27-regular-r17-it-cagliari-it-genoa 2-1 FT

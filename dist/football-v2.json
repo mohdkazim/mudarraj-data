@@ -1,11 +1,11 @@
 {
  "format": "mudarraj-football@1",
- "generatedAt": "2027-01-02T01:39:14.018Z",
+ "generatedAt": "2027-01-02T13:37:13.526Z",
  "counts": {
   "teams": 317,
   "competitions": 18,
   "matches": 2095,
-  "results": 1347,
+  "results": 1348,
   "pending": 0
  },
  "teams": [
@@ -91470,8 +91470,15 @@
    "away": "it-genoa",
    "homePlaceholder": null,
    "awayPlaceholder": null,
-   "status": "NS",
-   "score": null,
+   "status": "FT",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "ht": [
+     1,
+     1
+    ]
+   },
    "venue": {
     "name": {
      "en": "Unipol Domus",
@@ -91484,8 +91491,29 @@
    },
    "neutral": false,
    "sources": [
-    "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102&limit=37"
+    "https://www.365scores.com/it/news/serie-a/cagliari-genoa-2-1-doppietta-di-sugamele/"
    ],
+   "goals": [
+    {
+     "minute": 24,
+     "side": "away",
+     "player": "Djibril Sow",
+     "type": "goal"
+    },
+    {
+     "minute": 28,
+     "side": "home",
+     "player": "Alessandro Sugamele",
+     "type": "goal"
+    },
+    {
+     "minute": 47,
+     "side": "home",
+     "player": "Alessandro Sugamele",
+     "type": "goal"
+    }
+   ],
+   "updatedAt": "2027-01-02T13:37:13.380Z",
    "venueFrom": "home-ground"
   },
   {
